@@ -1,0 +1,84 @@
+{
+  "id": "pg-153",
+  "name": "Luminous Morphing Search Pill",
+  "name_en": "Luminous Morphing Search Pill",
+  "name_zh": "浮光伸缩玻璃搜索胶囊",
+  "slug": "luminous-morphing-search-pill",
+  "category": "Forms",
+  "category_en": "Forms",
+  "category_zh": "表单输入",
+  "categories": [
+    "forms"
+  ],
+  "platforms": [
+    "web",
+    "app"
+  ],
+  "description": "Frameless, oversized smoked frosted-glass search capsule sculpture (268x64px expanded, 999px radius) defaulting to expanded for an iconic, generous silhouette with zero outer card chrome. A lush pure monochrome volumetric glow (default Pure Amber Gold #F59E0B / #FBBF24) rests behind the left magnifier lens, softly washing the left inner glass wall, 1px specular rim, and a warm ambient floor light pool beneath. Supports real live text input (Search anything...) where every keystroke sends a delicate monochrome breathing ripple along the bottom rim and pressing Enter sweeps a silky light beam left-to-right across the capsule. Clicking the minimal × button (or tapping the magnifier when collapsed) springs the entire pill smoothly between the 268x64px capsule and a standalone 64x64px luminous frosted magnifier orb. Paired below with 4 pure monochrome dots (Amber, Cyan, Violet, Rose).",
+  "description_en": "Frameless, oversized smoked frosted-glass search capsule sculpture (268x64px expanded, 999px radius) defaulting to expanded for an iconic, generous silhouette with zero outer card chrome. A lush pure monochrome volumetric glow (default Pure Amber Gold #F59E0B / #FBBF24) rests behind the left magnifier lens, softly washing the left inner glass wall, 1px specular rim, and a warm ambient floor light pool beneath. Supports real live text input (Search anything...) where every keystroke sends a delicate monochrome breathing ripple along the bottom rim and pressing Enter sweeps a silky light beam left-to-right across the capsule. Clicking the minimal × button (or tapping the magnifier when collapsed) springs the entire pill smoothly between the 268x64px capsule and a standalone 64x64px luminous frosted magnifier orb. Paired below with 4 pure monochrome dots (Amber, Cyan, Violet, Rose).",
+  "description_zh": "无外框底板的厚润熏黑磨砂玻璃搜索胶囊雕塑（展开态 268×64px、全圆角，默认以饱满展开态呈现），边缘带 1px 细腻玻璃折光亮边。左侧放大镜后方封存一团柔和饱满的纯琥珀熔金（#F59E0B / #FBBF24）内部体积光晕，轻柔照亮胶囊左半边内壁、底边并在正下方投射同色环境光池。支持直接真实输入（占位提示 Search anything...），每敲击一次按键底边即泛起一道细腻的单色呼吸波纹，按回车触发从左至右的丝滑扫光反馈；点击右侧极简 × 或收起时点击放大镜，整个胶囊以弹簧物理平滑收缩/展开为一枚 64×64px 的独立发光玻璃放大镜圆球；下方仅置 4 颗纯单色切换点（Amber / Cyan / Violet / Rose）。",
+  "tags": [
+    "search",
+    "input",
+    "pill",
+    "morphing",
+    "glass",
+    "luminous",
+    "amber",
+    "搜索",
+    "胶囊",
+    "表单",
+    "磨砂玻璃"
+  ],
+  "params": [
+    {
+      "name": "expanded",
+      "label": "Expanded pill",
+      "label_en": "Expanded pill",
+      "label_zh": "展开/收起状态",
+      "type": "boolean",
+      "default": true
+    },
+    {
+      "name": "hue",
+      "label": "Light color",
+      "label_en": "Light color",
+      "label_zh": "光源纯色",
+      "type": "select",
+      "options": [
+        "amber",
+        "cyan",
+        "violet",
+        "rose"
+      ],
+      "default": "amber"
+    }
+  ],
+  "prompt": "Integrate the <pg-luminous-morphing-search-pill> Web Component from Peng Let for a frameless 268x64px smoked frosted-glass search capsule (999px radius, defaulting expanded) lit strictly by a pure monochrome volumetric glow behind the left magnifier lens (default Amber Gold #F59E0B/#FBBF24, optional Cyan, Violet, Rose) with a 1px specular glass rim and matching ambient floor glow pool. Supports native typing (Search anything...) with a delicate bottom-rim monochrome breathing ripple on every keystroke and a left-to-right light sweep on Enter. Clicking × or tapping the collapsed orb smoothly spring-morphs the capsule between 268x64px and a standalone 64x64px glowing frosted glass magnifier sphere. Configure expanded and hue attributes and listen for pg-search-toggle, pg-search-input, and pg-search-submit events.",
+  "prompt_sections": {
+    "en": {
+      "goal": "Distill a search input into a frameless smoked frosted-glass optical sculpture that spring-morphs effortlessly between an inviting 268px pill and a glowing 64px magnifier orb with zero visual clutter.",
+      "layout": "296x176px open stage with no outer card: a centered 64px-tall smoked frosted acrylic capsule (268px expanded / 64px collapsed orb, 1px top specular bevel, velvety left-side monochrome volumetric mist, matching floor pool) paired below with only 4 pure monochrome dots.",
+      "states": "Defaults expanded (expanded=true) in Pure Amber Gold (#F59E0B/#FBBF24); typing fires a delicate bottom-rim breathing ripple on each keystroke; pressing Enter sweeps a pure light beam left-to-right; clicking × collapses the pill with spring physics into a 64x64px glowing magnifier orb, and tapping the orb springs it open and focuses input.",
+      "motion": "460ms cubic-bezier(0.28, 1.30, 0.36, 1) elastic width morph between pill and orb, 380ms bottom-edge monochrome keystroke ripple, 540ms left-to-right Enter confirmation light sweep, and full prefers-reduced-motion compliance."
+    },
+    "zh": {
+      "goal": "将高频搜索输入框提纯为无底板的熏黑磨砂玻璃光学雕塑，以单色体积光晕、按键底边呼吸波纹与 268px⇄64px 弹簧伸缩形变呈现极致克制的极简手感。",
+      "layout": "296×176px 留白舞台零外框悬浮 64px 高熏黑磨砂玻璃胶囊（展开宽 268px / 收起为 64×64px 发光圆球，1px 顶边折光高光 + 左侧内部体积光雾 + 底部同色环境光池），下方仅排布 4 颗纯单色切换点。",
+      "states": "默认纯琥珀熔金（#F59E0B/#FBBF24）展开态；真实输入时每次敲键触发底边微光呼吸波纹，回车触发从左至右扫光确认；点击右侧 × 以弹簧收缩为 64×64px 发光放大镜圆球，再次点击圆球弹开并自动聚焦输入。",
+      "motion": "胶囊与圆球间采用 460ms cubic-bezier(0.28, 1.30, 0.36, 1) 真实弹簧宽度形变，敲键触发 380ms 底边单色波纹，回车执行 540ms 内部扫光，完整适配 prefers-reduced-motion。"
+    }
+  },
+  "use_cases": {
+    "en": [
+      "Minimalist command palettes, universal app search bars, and floating web header search triggers",
+      "Mobile bottom-bar or top-nav morphing search pills that tuck cleanly into a luminous orb",
+      "Frameless smoked-glass optical form components built to shine on light or dark canvases"
+    ],
+    "zh": [
+      "极简产品顶栏、全局搜索浮层与可收纳为发光圆球的导航搜索入口",
+      "移动端与 Web 端通用的高质感伸缩搜索胶囊组件",
+      "无底板熏黑磨砂光学风格、在浅色与暗色画布均极具视觉焦点的表单控件"
+    ]
+  }
+}

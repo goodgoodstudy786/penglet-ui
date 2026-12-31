@@ -1,0 +1,89 @@
+{
+  "id": "pg-163",
+  "name": "Luminous Peak Sync Stat Card",
+  "name_en": "Luminous Peak Sync Stat Card",
+  "name_zh": "浮光同步增长峰曲线卡",
+  "slug": "luminous-peak-sync-stat-card",
+  "category": "Data",
+  "category_en": "Data",
+  "category_zh": "数据进度",
+  "categories": [
+    "data"
+  ],
+  "platforms": [
+    "web",
+    "app"
+  ],
+  "description": "Sculpted 248x296px smoked obsidian mirror-glass metric card (38px radius, 1px specular silver rim) floating on a completely transparent stage with large-area pure-monochrome subsurface floor mist (default Mint Emerald #10B981/#2DD4BF, switchable via 4 bottom dots to Violet, Cyan, or Amber). Features crisp top-left editorial KPI typography (REVENUE, tabular 48%, growth vs last quarter) over a high-DPR Canvas (Math.max(devicePixelRatio, 2)) luminous Bezier curve that surges smoothly into a glowing summit topped by an incandescent white orb, subtle vertical micro-glow ticks dissolving downward, and a restrained area veil. Defaults directly to the full 48% peak state for immediate impact. Clicking the card or its Replay micro-trigger plays a 4-stage cinematic sync choreography—center typewriter 'Syncing revenue', brief 3-bar dark-glass skeleton shimmer, horizontal curve draw with laser plumb-line glide and elastic upward peak climb, and a crisp 0.45s character decode back to 48%. Hovering or dragging across the curve scrubs the orb and live percentage readout smoothly in real time, then glides back to the 48% summit on leave.",
+  "description_en": "Sculpted 248x296px smoked obsidian mirror-glass metric card (38px radius, 1px specular silver rim) floating on a completely transparent stage with large-area pure-monochrome subsurface floor mist (default Mint Emerald #10B981/#2DD4BF, switchable via 4 bottom dots to Violet, Cyan, or Amber). Features crisp top-left editorial KPI typography (REVENUE, tabular 48%, growth vs last quarter) over a high-DPR Canvas (Math.max(devicePixelRatio, 2)) luminous Bezier curve that surges smoothly into a glowing summit topped by an incandescent white orb, subtle vertical micro-glow ticks dissolving downward, and a restrained area veil. Defaults directly to the full 48% peak state for immediate impact. Clicking the card or its Replay micro-trigger plays a 4-stage cinematic sync choreography—center typewriter 'Syncing revenue', brief 3-bar dark-glass skeleton shimmer, horizontal curve draw with laser plumb-line glide and elastic upward peak climb, and a crisp 0.45s character decode back to 48%. Hovering or dragging across the curve scrubs the orb and live percentage readout smoothly in real time, then glides back to the 48% summit on leave.",
+  "description_zh": "248×296px 竖版大圆角（38px radius）熏黑镜面玻璃指标卡，悬浮于完全透明舞台之上，外圈配 1px 顶部/边角银白折光边，底部大面积柔和透出高饱和纯单色薄荷翡翠次表面光雾（默认 #10B981/#2DD4BF，底部 4 颗纯单色微点可一键切至电光紫 / 冰川青 / 琥珀金）。顶部左对齐排布 REVENUE、48% 等宽大号数字与 growth vs last quarter 副标；下方高 DPR（≥2×）Canvas 绘制柔和发亮的贝塞尔曲线，在偏右处拔高为标志性尖峰并驻留炽白光珠，搭配渐隐微光填充与等距垂直微光刻度线。默认静置即停在饱满的 48% 发光峰态；点击卡片或右上角 Replay 触发 4 段电影级同步动效（居中打字 Syncing revenue → 3 条暗玻璃骨架闪烁 → 曲线绘制与激光垂线滑行并弹性拔高尖峰 → 0.45 秒字符解码定格 48%）；鼠标/手指滑过曲线可实时刮擦联动百分比读数，移开后丝滑回峰。",
+  "tags": [
+    "data",
+    "stat",
+    "chart",
+    "curve",
+    "sparkline",
+    "sync",
+    "glass",
+    "canvas",
+    "mint",
+    "数据卡",
+    "增长曲线",
+    "浮光"
+  ],
+  "params": [
+    {
+      "name": "accent",
+      "label": "Light color",
+      "label_en": "Light color",
+      "label_zh": "单色光源",
+      "type": "select",
+      "options": [
+        "mint",
+        "violet",
+        "cyan",
+        "amber"
+      ],
+      "default": "mint"
+    },
+    {
+      "name": "state",
+      "label": "Display state",
+      "label_en": "Display state",
+      "label_zh": "展示状态",
+      "type": "select",
+      "options": [
+        "revealed",
+        "replay"
+      ],
+      "default": "revealed"
+    }
+  ],
+  "prompt": "Integrate the <pg-luminous-peak-sync-stat-card> Web Component from Peng Let for a zero-dependency Shadow DOM 248x296px smoked obsidian mirror-glass stat card (38px radius, 1px specular bevel, transparent stage) paired with a pure-monochrome bottom subsurface light mist (default Mint Emerald #10B981/#2DD4BF, optional violet/cyan/amber via 4 bottom dots). Renders top-left REVENUE / 48% (tabular-nums) / growth vs last quarter KPI typography above a high-DPR Canvas (Math.max(devicePixelRatio, 2)) luminous Bezier peak curve with a radiant white summit orb, restrained area wash, and equidistant vertical micro-glow ticks dissolving downward. Defaults to the fully revealed 48% summit state; clicking the card or Replay plays a 4-stage sync choreography (center typewriter 'Syncing revenue' -> 3-bar dark-glass skeleton -> smooth curve draw with 1px laser plumb-line glide & elastic upward peak climb -> crisp 0.45s character decode), and hovering/dragging along the curve scrubs the orb and live percentage readout smoothly. Configure accent ('mint' | 'violet' | 'cyan' | 'amber') and state ('revealed' | 'replay'), and listen for pg-stat-change and pg-param-change events.",
+  "prompt_sections": {
+    "en": {
+      "goal": "Elevate a SaaS revenue growth stat card into a sculptural obsidian-glass optical readout that pairs a glowing high-DPR Bezier peak curve and interactive scrubbing with a crisp 4-stage data-sync choreography.",
+      "layout": "276x354px completely transparent stage suspending a 248x296px 38px-radius smoked mirror-glass card (1px silver specular edge, bottom pure-monochrome ambient floor aura, top-left REVENUE / 48% / growth vs last quarter HUD, subtle top-right Replay trigger, full-bleed high-DPR peak curve Canvas with vertical micro-glow ticks) paired below with 4 monochrome accent dots.",
+      "states": "Defaults to state=revealed and accent=mint (#10B981/#2DD4BF) displaying the full 48% luminous summit; switching state to replay or clicking the card runs Syncing revenue typewriter -> 3-bar skeleton shimmer -> curve draw + elastic peak climb -> 0.45s crisp text decode before returning to revealed; hovering or dragging across the curve live-scrubs the orb and percentage readout before gliding back to 48%.",
+      "motion": "60fps high-DPR Canvas (Math.max(devicePixelRatio, 2)) drives smooth left-to-right curve draw, damped elastic upward peak morphing, spring-tracked pointer scrubbing with 1px vertical laser plumb line, and a 450ms left-to-right typographic decode; cleanly honors prefers-reduced-motion."
+    },
+    "zh": {
+      "goal": "将增长指标卡升华为熏黑镜面玻璃光学雕塑，以高 DPR 发光尖峰曲线、顺滑实时刮擦与四段式电影级数据同步编排呈现极具质感的数据视觉体验。",
+      "layout": "276×354px 完全透明舞台悬浮 248×296px、38px 大圆角熏黑镜面玻璃卡（1px 银白折光边、底部纯单色环境光晕、左上 REVENUE / 48% / growth vs last quarter 核心指标、右上克制 Replay 触发钮、全幅高 DPR 发光峰曲线与垂直微光刻度线 Canvas），正下方仅置 4 颗纯单色光源点。",
+      "states": "默认 state=revealed、accent=mint（#10B981/#2DD4BF）直接停驻于饱满的 48% 发光峰态；点击卡片或切至 replay 完整演示 Syncing revenue 打字 → 3 条骨架占位闪烁 → 曲线绘制与弹性拔高尖峰 → 0.45 秒字符解码定格后自动归位；指针滑过曲线可实时刮擦联动百分比并自动回峰。",
+      "motion": "高 DPR Canvas（Math.max(devicePixelRatio, 2)）以 60fps 驱动曲线平滑绘制、阻尼弹性尖峰拔高、1px 激光垂线跟手刮擦弹簧及 450ms 从左至右干脆字符解码；完整遵循 prefers-reduced-motion。"
+    }
+  },
+  "use_cases": {
+    "en": [
+      "SaaS revenue, ARR, conversion, and quarterly growth hero KPI cards on dashboards and mobile apps",
+      "Real-time financial or analytics sync widgets showcasing graceful loading-to-reveal transitions",
+      "Dark-glass optical data cards designed to pair harmoniously with spatial widgets on light or dark themes"
+    ],
+    "zh": [
+      "SaaS 营收、季度增长率、转化率与核心指标的仪表盘及移动端 App 焦点数据卡",
+      "需要优雅呈现数据实时同步、骨架过渡与交互式数值检视的金融/分析类控件",
+      "与浮光暗玻璃视觉家族呼应、在浅色与暗色画布均极具质感的纯单色数据雕塑卡片"
+    ]
+  }
+}

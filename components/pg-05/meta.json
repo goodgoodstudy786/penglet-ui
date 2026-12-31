@@ -1,0 +1,74 @@
+{
+  "id": "pg-05",
+  "name": "Citation Drawer",
+  "name_en": "Citation Drawer",
+  "name_zh": "引用来源抽屉",
+  "slug": "citation-drawer",
+  "category": "Feedback",
+  "category_en": "Feedback",
+  "category_zh": "弹窗反馈",
+  "categories": [
+    "feedback"
+  ],
+  "platforms": [
+    "web"
+  ],
+  "description": "Grounded answer with interactive [1][2][3] citation markers that slide open a warm ochre source drawer inside the card.",
+  "description_en": "Grounded answer with interactive [1][2][3] citation markers that slide open a warm ochre source drawer inside the card.",
+  "description_zh": "正文内嵌 [1][2][3] 引用角标，悬停或点击即可在卡片内滑出出处标题、域名、摘录与相关度条。",
+  "tags": [
+    "citations",
+    "rag",
+    "sources",
+    "drawer"
+  ],
+  "params": [
+    {
+      "name": "direction",
+      "label": "Drawer direction",
+      "label_en": "Drawer direction",
+      "label_zh": "抽屉滑出方向",
+      "type": "select",
+      "options": [
+        "bottom",
+        "right"
+      ],
+      "default": "bottom"
+    },
+    {
+      "name": "show-score",
+      "label": "Show relevance bar",
+      "label_en": "Show relevance bar",
+      "label_zh": "显示相关度条",
+      "type": "boolean",
+      "default": true
+    }
+  ],
+  "prompt": "Integrate the <pg-citation-drawer> Web Component from Penglet for inline RAG citations. Load component.js as an ES module with zero dependencies. Configure direction (bottom/right) and show-score (boolean). Hover or click [1][2][3] markers to open the source drawer; click outside or press Esc to dismiss.",
+  "prompt_sections": {
+    "en": {
+      "goal": "Let readers verify AI claims in context without breaking reading flow or jumping to external tabs.",
+      "layout": "Warm paper card (18px radius) displaying grounded prose with ochre inline citation badges; an internal sliding drawer docks at either the bottom or right edge with title, domain, quote excerpt, and relevance bar.",
+      "states": "Closed at rest; hovering, clicking, or focusing a marker activates its ochre highlight and slides open the matching source; clicking empty space or pressing Escape collapses cleanly.",
+      "motion": "220ms cubic-bezier(0.22, 1, 0.36, 1) transform and opacity slide along the configured axis with prefers-reduced-motion fallback."
+    },
+    "zh": {
+      "goal": "让用户在阅读 AI 回答时无需跳转外部标签页，悬停或点击角标即可就地核验来源依据与相关度。",
+      "layout": "暖纸色卡片（18px 圆角）内嵌赭石色 [1][2][3] 角标，抽屉支持从底部或右侧在卡片内部滑出，清晰呈现标题、域名、摘录与相关度进度条。",
+      "states": "静置时保持正文整洁；悬停、点击或键盘聚焦任意角标即高亮该角标并滑出对应来源，点击卡片空白处或按 Esc 即收起。",
+      "motion": "采用 220ms 物理缓出滑入与渐显动画，切换不同角标时无缝更新内容并尊重减弱动效设置。"
+    }
+  },
+  "use_cases": {
+    "en": [
+      "Knowledge-base Q&A answers backed by retrieved documentation chunks",
+      "Legal, policy, or financial research summaries requiring clickable evidence",
+      "AI search results displaying source confidence alongside inline citations"
+    ],
+    "zh": [
+      "企业知识库问答中直接关联内部文档片段的可信引用",
+      "法务、合规或研报总结里需要逐句核查出处的依据展示",
+      "AI 搜索结果中结合相关度评分的角标溯源抽屉"
+    ]
+  }
+}

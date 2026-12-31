@@ -1,0 +1,89 @@
+{
+  "id": "pg-128",
+  "name": "Hold-and-Slide Gesture Menu",
+  "name_en": "Hold-and-Slide Gesture Menu",
+  "name_zh": "按住纵向磁吸滑选菜单",
+  "slug": "hold-and-slide-gesture-menu",
+  "category": "Navigation",
+  "category_en": "Navigation",
+  "category_zh": "导航",
+  "categories": [
+    "navigation"
+  ],
+  "platforms": [
+    "app"
+  ],
+  "description": "Ultra-clean priority status capsule (Priority · Medium) with a color-synced left micro-bar, status dot, and minimal dual chevrons that supports both one-motion hold-and-slide selection and classic click selection. Holding down unfolds a 4-row vertical menu card in place (Urgent #F43F5E, High #F59E0B, Medium #2563EB, Low #10B981); sliding vertically glides a spring-magnetized theme-tinted highlight bar while subtly shifting and bolding the hovered label; releasing commits and collapses smoothly back into the capsule with a sheen flash. Quick-tapping keeps the menu open for secondary click selection.",
+  "description_en": "Ultra-clean priority status capsule (Priority · Medium) with a color-synced left micro-bar, status dot, and minimal dual chevrons that supports both one-motion hold-and-slide selection and classic click selection. Holding down unfolds a 4-row vertical menu card in place (Urgent #F43F5E, High #F59E0B, Medium #2563EB, Low #10B981); sliding vertically glides a spring-magnetized theme-tinted highlight bar while subtly shifting and bolding the hovered label; releasing commits and collapses smoothly back into the capsule with a sheen flash. Quick-tapping keeps the menu open for secondary click selection.",
+  "description_zh": "极度干净的状态选择胶囊（Priority · Medium，左侧微条与圆点随当前优先级变色，右侧双箭头），完美兼顾「一气呵成按住滑选」与「传统点击选择」两种手势。按住胶囊原地弹性展开 4 行垂直菜单（Urgent 珊瑚红 #F43F5E、High 琥珀橙 #F59E0B、Medium 克莱因蓝 #2563EB、Low 翡翠绿 #10B981），不松手上下滑动时主题色柔光高亮滑块紧随光标丝滑磁吸并轻盈右移加粗当前项，松手即带高阻尼弹簧收拢并闪过确认微光；短暂单击则保持展开供二次点击。",
+  "tags": [
+    "navigation",
+    "menu",
+    "dropdown",
+    "gesture",
+    "hold-and-slide",
+    "magnetic",
+    "priority",
+    "select",
+    "spring"
+  ],
+  "params": [
+    {
+      "name": "value",
+      "label": "Priority level",
+      "label_en": "Priority level",
+      "label_zh": "当前优先级",
+      "type": "select",
+      "options": [
+        "urgent",
+        "high",
+        "medium",
+        "low"
+      ],
+      "default": "medium"
+    },
+    {
+      "name": "label",
+      "label": "Prefix label",
+      "label_en": "Prefix label",
+      "label_zh": "前缀标签",
+      "type": "string",
+      "default": "Priority"
+    },
+    {
+      "name": "open",
+      "label": "Expanded menu",
+      "label_en": "Expanded menu",
+      "label_zh": "菜单展开态",
+      "type": "boolean",
+      "default": false
+    }
+  ],
+  "prompt": "Integrate the <pg-hold-and-slide-gesture-menu> Web Component from Peng Let for a dual-gesture priority selector capsule (Priority · Medium) supporting both single-motion hold-and-slide and classic click selection. Pressing down unfolds a 4-row vertical menu in place (Urgent #F43F5E, High #F59E0B, Medium #2563EB, Low #10B981) with a 60fps spring-magnetized color-tinted highlight slider; dragging vertically slides selection with subtle +4px label nudge and releasing commits with a confirmation light-sheen collapse, while a quick tap keeps the menu open for a second click. Configure value, label, and open, and listen for pg-priority-change events.",
+  "prompt_sections": {
+    "en": {
+      "goal": "Unify ultra-fast one-motion hold-and-slide iOS/Linear gesture menus with familiar click-to-select ergonomics inside a restrained Swiss status capsule.",
+      "layout": "264x214px open stage centering a 218x46px 15px-radius status pill (3px left color bar, 8px haloed dot, Priority · Medium text, dual chevrons) that unfolds in place into a 218x176px frosted 4-row menu card housing a continuous floating magnetic highlight slider.",
+      "states": "Collapsed pill reflects the active priority color; pointerdown immediately unfolds the menu—dragging vertically ≥8px or holding ≥240ms engages magnetic hold-and-slide and commits on pointerup with a confirmation sheen; short taps (<240ms, <8px) keep the menu open for hover-and-click selection or Escape/outside dismissal.",
+      "motion": "Menu unfolds over 280ms cubic-bezier(0.22, 1.24, 0.36, 1); magnetic highlight bar tracks via 60fps damped spring (k=380, c=25) plus ±3.2px cursor attraction while hovered rows glide +4px right over 200ms; confirmation sweeps a 520ms sheen and 280ms settle pop; zoom-safe Y mapping and honors prefers-reduced-motion."
+    },
+    "zh": {
+      "goal": "将高效顺手的「按住即滑、松手确认」单手势菜单与传统二次点击习惯无缝合二为一，呈现苹果与瑞士极简结合的状态选择器体验。",
+      "layout": "264×214px 留白舞台居中呈现 218×46px、15px 圆角状态胶囊（左侧 3px 主题微条、8px 色点、Priority · Medium 与双箭头），展开后原地变为 218×176px 四行磨砂菜单卡与底层连续磁吸高亮滑块。",
+      "states": "闭合态以细腻色条与色点标识当前优先级；按住立即原地展开，纵向滑动 ≥8px 或长按 ≥240ms 即为磁吸滑选并于松手瞬间确认收拢、闪过微光；短暂轻点（<240ms 且位移 <8px）则保持展开供二次点击或点击外部/Esc 关闭。",
+      "motion": "菜单展开以 280ms cubic-bezier(0.22, 1.24, 0.36, 1) 原地弹开；磁吸高亮滑块由 60fps 阻尼弹簧（k=380, c=25）叠加 ±3.2px 光标吸附微移驱动，焦点行以 200ms 右移 +4px；确认态触发 520ms 扫光与 280ms 轻弹归位；坐标兼容 CSS zoom，完整适配 prefers-reduced-motion。"
+    }
+  },
+  "use_cases": {
+    "en": [
+      "Issue tracker priority, status, and assignee pickers (Linear / Jira / Notion style)",
+      "Mobile filter pills, sort selectors, and quick environment switchers",
+      "Compact toolbar mode menus where one-gesture speed matters"
+    ],
+    "zh": [
+      "研发看板与任务管理系统的优先级、状态快速切换器（Linear / Notion 风格）",
+      "移动端筛选胶囊、排序选择器与环境快速切换菜单",
+      "追求一气呵成单手势操作效率的工具栏紧凑下拉菜单"
+    ]
+  }
+}

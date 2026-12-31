@@ -1,0 +1,101 @@
+{
+  "id": "pg-53",
+  "name": "Wallet Card Stack",
+  "name_en": "Wallet Card Stack",
+  "name_zh": "Apple Wallet 叠层卡包",
+  "slug": "wallet-card-stack",
+  "category": "Cards",
+  "category_en": "Cards",
+  "category_zh": "卡片",
+  "categories": [
+    "cards"
+  ],
+  "platforms": [
+    "app"
+  ],
+  "description": "Apple Wallet-inspired 3D layered card stack featuring three warm editorial cards (Anodized Black, Matte Studio Ceramic, and Luminous Amber) that glide smoothly to front focus with spring depth.",
+  "description_en": "Apple Wallet-inspired 3D layered card stack featuring three warm editorial cards (Anodized Black, Matte Studio Ceramic, and Luminous Amber) that glide smoothly to front focus with spring depth.",
+  "description_zh": "对标 Apple Wallet 质感的 3D 叠层卡包：三张高级暖调圆角卡（暖炭黑金属主卡、哑光陶瓷白卡、柔光暖橙会员卡）纵向微露标头叠放；点击后方任意卡片即以 340ms 弹簧纵深抽出聚焦至最前，其余两张自动退后微缩（scale 0.95 / 0.90）整齐叠放。",
+  "tags": [
+    "wallet",
+    "cards",
+    "stack",
+    "payment",
+    "membership",
+    "3d",
+    "spring",
+    "mobile"
+  ],
+  "params": [
+    {
+      "name": "active",
+      "label": "Front card",
+      "label_en": "Front card",
+      "label_zh": "当前前置卡片",
+      "type": "select",
+      "options": [
+        "0",
+        "1",
+        "2"
+      ],
+      "default": "0"
+    },
+    {
+      "name": "peek",
+      "label": "Stack spacing (px)",
+      "label_en": "Stack spacing (px)",
+      "label_zh": "叠放间距 (px)",
+      "type": "number",
+      "min": 18,
+      "max": 36,
+      "step": 2,
+      "default": 26
+    },
+    {
+      "name": "elevation",
+      "label": "Radius & shadow depth",
+      "label_en": "Radius & shadow depth",
+      "label_zh": "圆角与阴影强度",
+      "type": "number",
+      "min": 0.4,
+      "max": 1.6,
+      "step": 0.1,
+      "default": 1
+    },
+    {
+      "name": "auto-cycle",
+      "label": "Auto-cycle demo",
+      "label_en": "Auto-cycle demo",
+      "label_zh": "自动轮换演示",
+      "type": "boolean",
+      "default": false
+    }
+  ],
+  "prompt": "Integrate the <pg-wallet-card-stack> Web Component from Penglet for an Apple Wallet-style 3D layered card selector with spring-animated front-focus transitions and subtle rear-card hover peek. Load component.js as an ES module with zero dependencies. Configure active (0/1/2), peek (18-36), elevation (0.4-1.6), and auto-cycle attributes, and listen to pg-wallet-select events.",
+  "prompt_sections": {
+    "en": {
+      "goal": "Offer a tactile, spatial card switcher for payment methods, passes, and membership cards where every card's header peeks cleanly above the stack for effortless one-tap selection.",
+      "layout": "Borderless stage hosting a 266px 3D-perspective stack of three 146px rounded cards (Anodized Black •••• 4289, Matte Studio Ceramic •••• 8810, and Luminous Amber •••• 1024) offset vertically by 26px peek headers, paired with a compact pill indicator row (elongating active dot + Cycle key) underneath.",
+      "states": "The focused card occupies position 0 at full scale(1) with grounded shadow; rear cards sit at scale(0.95) and scale(0.90) with subtle upward hover peeks. Clicking any rear card, dot, or Cycle smoothly promotes it to front focus and re-indexes the remaining cards; enabling auto-cycle rotates every 2.4s.",
+      "motion": "340ms cubic-bezier(0.34, 1.32, 0.64, 1) 3D translate3d and scale spring promotion across positions 0/1/2, 5px tactile hover peek lift on rear cards, 240ms cubic-bezier(0.34, 1.4, 0.64, 1) active dot width elongation, 130ms scale(0.93) Cycle key press, and full prefers-reduced-motion compliance."
+    },
+    "zh": {
+      "goal": "为支付选卡、会员卡包与电子票券打造具备真实空间层次感的 3D 叠层切换器，每张卡片顶部微露清晰标头以便一眼识别、单手点选。",
+      "layout": "直接悬浮于微点阵展台的 266px 3D 透视卡堆，纵向微露 26px 标头叠放三张 146px 精工卡（暖炭黑金属主卡 Black •••• 4289、哑光陶瓷白卡 Studio •••• 8810、柔光暖橙会员卡 Amber •••• 1024），下方衬极简指示圆点与 Cycle 微键。",
+      "states": "前置聚焦卡呈满比例 scale(1) 与立体环境影，后方两张退至 scale(0.95) 与 scale(0.90) 并在悬停时微抬提示可抽取；点击任意后方卡片、圆点或 Cycle 均以弹簧曲线将其抽至最前，开启 auto-cycle 每 2.4s 自动轮换。",
+      "motion": "卡片层级切换执行 340ms cubic-bezier(0.34, 1.32, 0.64, 1) 的 3D 位移与缩放弹簧过渡，后方卡片悬停微抬 5px，底部指示点宽度形变 240ms cubic-bezier(0.34, 1.4, 0.64, 1)，Cycle 按压 130ms scale(0.93)，完整遵循 prefers-reduced-motion。"
+    }
+  },
+  "use_cases": {
+    "en": [
+      "Checkout payment card switchers and mobile wallet pass organizers",
+      "Loyalty membership tier cards, boarding passes, and event ticket stacks",
+      "Subscription billing portals letting users toggle default payment methods tactilely"
+    ],
+    "zh": [
+      "电商结账页支付银行卡切换与移动端电子卡包",
+      "会员等级卡、登机牌与活动电子门票的叠层浏览组件",
+      "SaaS 账单设置页的默认扣款方式可视化选卡器"
+    ]
+  }
+}

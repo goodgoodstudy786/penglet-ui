@@ -1,0 +1,83 @@
+{
+  "id": "pg-115",
+  "name": "Celestial Day-Night Toggle",
+  "name_en": "Celestial Day-Night Toggle",
+  "name_zh": "昼夜天穹微缩开关",
+  "slug": "celestial-day-night-toggle",
+  "category": "Toggles",
+  "category_en": "Toggles",
+  "category_zh": "开关滑块",
+  "categories": [
+    "controls"
+  ],
+  "platforms": [
+    "app"
+  ],
+  "description": "Oversized sculpted 148x72px celestial sky toggle housed inside a milled recessed bezel with a minimal Daylight / Midnight status caption. Daylight renders a luminous sky-blue gradient (#38BDF8 → #2563EB), two drifting layers of creamy 3D clouds, and a glowing warm-gold sun orb ringed by atmospheric halos. Toggling springs the orb smoothly across into a cratered silver-white full moon against a midnight indigo starry sky (#0F172A → #312E81) as clouds sink away and 7 staggered stars twinkle in. Features subtle horizontal jelly-stretch press feedback and interruptible rapid clicking.",
+  "description_en": "Oversized sculpted 148x72px celestial sky toggle housed inside a milled recessed bezel with a minimal Daylight / Midnight status caption. Daylight renders a luminous sky-blue gradient (#38BDF8 → #2563EB), two drifting layers of creamy 3D clouds, and a glowing warm-gold sun orb ringed by atmospheric halos. Toggling springs the orb smoothly across into a cratered silver-white full moon against a midnight indigo starry sky (#0F172A → #312E81) as clouds sink away and 7 staggered stars twinkle in. Features subtle horizontal jelly-stretch press feedback and interruptible rapid clicking.",
+  "description_zh": "大号精工 148×72px 昼夜天穹微缩开关，外圈配细腻凹槽机身质感，下方附极简 Daylight / Midnight 状态文字。白天态呈清澈天蓝渐变天空（#38BDF8 → #2563EB）、双层轻盈浮动的立体奶油白云与带三层光环的亮金太阳球钮；切换夜晚态后，球钮弹性滑向右侧并无缝变形为带精细环形山微纹的银白满月，背景渐变为深邃午夜靛蓝星空（#0F172A → #312E81），白云平滑下沉退场、7 颗错落星芒依次淡入微闪。按压带微妙横向果冻拉伸手感，支持快速连续点击打断。",
+  "tags": [
+    "controls",
+    "toggle",
+    "switch",
+    "theme",
+    "day-night",
+    "sun",
+    "moon",
+    "celestial",
+    "micro-interaction"
+  ],
+  "params": [
+    {
+      "name": "night",
+      "label": "Midnight mode",
+      "label_en": "Midnight mode",
+      "label_zh": "切换午夜星空态",
+      "type": "boolean",
+      "default": false
+    },
+    {
+      "name": "label",
+      "label": "Show status label",
+      "label_en": "Show status label",
+      "label_zh": "显示昼夜状态文字",
+      "type": "boolean",
+      "default": true
+    },
+    {
+      "name": "clouds",
+      "label": "Ambient sky motion",
+      "label_en": "Ambient sky motion",
+      "label_zh": "云层与星芒微动效",
+      "type": "boolean",
+      "default": true
+    }
+  ],
+  "prompt": "Integrate the <pg-celestial-day-night-toggle> Web Component from Peng Let for a tactile 148x72px day-to-night sky switch inside a recessed milled bezel with a minimal Daylight / Midnight caption. Daylight showcases a #38BDF8 → #2563EB sky, dual-layer floating creamy clouds, and a glowing warm-gold sun orb with concentric halos; Midnight springs the orb into a silver-white cratered full moon over a #0F172A → #312E81 starry indigo sky with 7 staggered twinkling stars. Includes horizontal jelly-stretch press feedback and interruptible transitions. Configure night, label, and clouds, and listen for pg-celestial-change events.",
+  "prompt_sections": {
+    "en": {
+      "goal": "Turn routine theme switching into an irresistibly tactile miniature diorama with rich daytime sky-blue depth and luminous midnight indigo starlight.",
+      "layout": "196px centered assembly featuring a recessed milled pill bezel cradling a 148x72px rounded sky chamber, a 56px celestial orb with 3 concentric atmospheric halo rings, dual-layer cloud puffs, 7 four-point and dot stars, and a quiet Daylight / Midnight status indicator below.",
+      "states": "Daylight (night=false) shows #38BDF8 → #2563EB sky, floating creamy clouds, warm-gold sun on left, and amber dot + Daylight caption; Midnight (night=true) slides the orb to the right while crossfading into a cratered silver moon, sinks the clouds, transitions the sky to #0F172A → #312E81, staggers 7 stars in, and rolls the caption to indigo Midnight.",
+      "motion": "Orb translates with 520ms damped spring overshoot (cubic-bezier(0.22, 1.16, 0.36, 1)) and stretches +10px horizontally on active press; sky crossfades over 500ms while stars stagger in at 90–260ms delays with gentle twinkle loops; fully interruptible on rapid clicks and honors prefers-reduced-motion."
+    },
+    "zh": {
+      "goal": "将日常深浅模式切换打造成一方充满质感与愉悦感的掌中昼夜天穹，兼具白天清澈天蓝与午夜靛蓝星空的饱满层次。",
+      "layout": "196px 居中构图：外层为细腻凹槽倒角机身，内嵌 148×72px 天穹胶囊，含 56px 立体日月球钮与三层通透大气光环、前后双层奶油白云、7 颗错落星芒，底部配极简状态圆点与 Daylight / Midnight 翻滚标签。",
+      "states": "白天态（night=false）呈现天蓝渐变、双层白云浮动与左侧暖金太阳；夜晚态（night=true）球钮向右弹性滑行并变形为带三处立体环形山的银白满月，白云下沉退场、背景切换为午夜靛蓝星空并依次点亮 7 颗微闪星芒，状态文字平滑切换为 Midnight。",
+      "motion": "球钮采用 520ms 弹性阻尼曲线（cubic-bezier(0.22, 1.16, 0.36, 1)），按压瞬间横向果冻拉伸 +10px；天空 500ms 顺滑渐变，7 颗星芒按 90–260ms 阶梯延迟淡入微闪；支持快速连续点击打断不卡顿，完整适配 prefers-reduced-motion。"
+    }
+  },
+  "use_cases": {
+    "en": [
+      "Hero theme switchers on consumer SaaS websites, reading apps, and personal portfolios",
+      "Smart-home lighting scenes and sleep-mode control panels on web and mobile",
+      "Onboarding preference pickers showcasing tactile polish and craft"
+    ],
+    "zh": [
+      "消费级 SaaS 官网、阅读应用与个人作品集中的高质感主题切换开关",
+      "智能家居场景面板、护眼/睡眠模式调节控件",
+      "新用户引导页中凸显产品细节工艺的昼夜偏好选择器"
+    ]
+  }
+}

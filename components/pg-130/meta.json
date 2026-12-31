@@ -1,0 +1,81 @@
+{
+  "id": "pg-130",
+  "name": "Fluid Morphing Live Activity Pill",
+  "name_en": "Fluid Morphing Live Activity Pill",
+  "name_zh": "流体变形灵动岛状态胶囊",
+  "slug": "fluid-morphing-live-activity",
+  "category": "Feedback",
+  "category_en": "Feedback",
+  "category_zh": "弹窗反馈",
+  "categories": [
+    "feedback"
+  ],
+  "platforms": [
+    "app"
+  ],
+  "description": "Obsidian specular glass Dynamic Island live-activity capsule (#111216 with 1px metallic top rim) that fluidly morphs width, height, and border-radius via cubic-bezier(0.32, 1.18, 0.36, 1). Opens expanded by default in the AI Agent Running state so thumbnails feel rich immediately, and folds/unfolds smoothly when clicking the header. Switches across four 2026 live activities via a minimalist frosted switcher rail: AI Agent (indigo-cyan orbital ring, live progress & Pause/Resume), Export Sync (SVG progress ring, PengLet-UI.zip & Cancel/Retry), Voice Note (5-bar violet-rose equalizer, Play/Pause & draggable scrub bar), and Verified (sapphire-emerald elastic checkmark bloom).",
+  "description_en": "Obsidian specular glass Dynamic Island live-activity capsule (#111216 with 1px metallic top rim) that fluidly morphs width, height, and border-radius via cubic-bezier(0.32, 1.18, 0.36, 1). Opens expanded by default in the AI Agent Running state so thumbnails feel rich immediately, and folds/unfolds smoothly when clicking the header. Switches across four 2026 live activities via a minimalist frosted switcher rail: AI Agent (indigo-cyan orbital ring, live progress & Pause/Resume), Export Sync (SVG progress ring, PengLet-UI.zip & Cancel/Retry), Voice Note (5-bar violet-rose equalizer, Play/Pause & draggable scrub bar), and Verified (sapphire-emerald elastic checkmark bloom).",
+  "description_zh": "通透黑曜石镜面玻璃灵动岛状态胶囊（#111216 配 1px 顶部高光金属边与柔和环境投影），以弹簧曲线 cubic-bezier(0.32, 1.18, 0.36, 1) 真实驱动 width、height 与 border-radius 流畅形变。默认直接展开呈现 AI Agent 运行态，点击顶部自由折叠或展开；下方极简磨砂切换栏覆盖 4 种 2026 真实场景：AI Agent（靛青双色轨道光环、实时进度与 Pause/Resume）、Export Sync（环形 SVG 进度、PengLet-UI.zip 与 Cancel）、Voice Note（5 根紫罗兰-玫瑰粉声柱与可拖拽进度条）以及 Verified（蓝宝石-翡翠绿弹性对勾绽放）。",
+  "tags": [
+    "feedback",
+    "dynamic-island",
+    "toast",
+    "status",
+    "morph",
+    "灵动岛",
+    "状态",
+    "ai",
+    "live-activity"
+  ],
+  "params": [
+    {
+      "name": "scene",
+      "label": "Activity scene",
+      "label_en": "Activity scene",
+      "label_zh": "当前场景",
+      "type": "select",
+      "options": [
+        "agent",
+        "sync",
+        "voice",
+        "verified"
+      ],
+      "default": "agent"
+    },
+    {
+      "name": "expanded",
+      "label": "Expanded view",
+      "label_en": "Expanded view",
+      "label_zh": "展开/折叠态",
+      "type": "boolean",
+      "default": true
+    }
+  ],
+  "prompt": "Integrate the <pg-fluid-morphing-live-activity> Web Component from Peng Let for an obsidian specular glass Dynamic Island capsule (#111216) that fluidly morphs width, height, and border-radius with cubic-bezier(0.32, 1.18, 0.36, 1). Defaults to expanded AI Agent Running mode (indigo-cyan orbital halo, live progress bar, Pause/Resume), toggles compact/expanded on header click, and switches across Agent, Export Sync (SVG ring + PengLet-UI.zip + Cancel/Retry), Voice Note (5-bar violet-rose equalizer + Play/Pause + zoom-safe draggable scrubber), and Verified (sapphire-emerald elastic checkmark bloom). Configure scene and expanded, and listen for pg-activity-scene and pg-activity-toggle events.",
+  "prompt_sections": {
+    "en": {
+      "goal": "Bring Apple-caliber fluid live-activity morphing to the web with a rich, default-expanded obsidian glass island housing four authentic 2026 background workflows.",
+      "layout": "316x186px stage centering a #111216 obsidian specular capsule (296x112px expanded, 218x40px compact; 1px top metallic rim, scene-tinted inner ambient glow) above a frosted 4-scene switcher capsule (Agent · Sync · Voice · Verified).",
+      "states": "Rests expanded on AI Agent (Analyzing 4 files + live progress + Pause/Resume); header click morphs cleanly to compact pill; Export Sync animates an SVG progress ring for PengLet-UI.zip with Cancel/Retry; Voice Note drives 5 violet-rose equalizer bars plus an interactive scrub bar; Verified blooms with a sapphire-emerald checkmark.",
+      "motion": "Container width, height, and border-radius morph continuously over 430ms cubic-bezier(0.32, 1.18, 0.36, 1); drawer content fades in after 80ms delay over 210ms; Verified triggers a 460ms scale(0.95) → scale(1.045) → scale(1) elastic bloom and 360ms stroke-dashoffset draw; zoom-safe scrubber and honors prefers-reduced-motion."
+    },
+    "zh": {
+      "goal": "以黑曜石镜面玻璃灵动岛形态承载 4 种 2026 高频后台实时任务，通过真实的容器尺寸弹簧形变与丰富展开态带来旗舰级反馈质感。",
+      "layout": "316×186px 舞台居中悬浮 #111216 黑曜石镜面胶囊（展开 296×112px / 折叠 218×40px，1px 顶边金属高光与场景柔光），底部配磨砂四态切换胶囊（Agent · Sync · Voice · Verified）。",
+      "states": "默认展开 AI Agent 运行态（Analyzing 4 files 进度条与 Pause/Resume）；点击顶部平滑折叠/展开；Export Sync 实时绘制环形进度并支持 Cancel/Retry；Voice Note 驱动 5 根声柱与可拖拽进度条；Verified 触发蓝绿光晕对勾绽放。",
+      "motion": "胶囊 width、height、border-radius 沿 430ms cubic-bezier(0.32, 1.18, 0.36, 1) 同步弹性形变；内页内容延迟 80ms 于 210ms 淡入；Verified 切换自动触发 460ms 弹性微缩放与 360ms 对勾描边动画；进度条拖拽兼容 CSS zoom，完整适配 prefers-reduced-motion。"
+    }
+  },
+  "use_cases": {
+    "en": [
+      "Persistent AI agent execution monitors, file export trackers, and background job islands",
+      "Inline voice-note mini players and passkey/biometric verification banners",
+      "Floating top-center status hubs for desktop and mobile web apps"
+    ],
+    "zh": [
+      "AI Agent 后台任务监控岛、文件打包导出与云端同步状态胶囊",
+      "轻量语音便签迷你播放器与 Passkey 生物认证成功反馈条",
+      "桌面端与移动端 Web 应用顶部居中悬浮状态中枢"
+    ]
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "id": "pg-108",
+  "name": "Corner Wrap Tabs",
+  "name_en": "Corner Wrap Tabs",
+  "name_zh": "圆角环绕标签卡",
+  "slug": "corner-wrap-tabs",
+  "category": "Navigation",
+  "category_en": "Navigation",
+  "category_zh": "导航",
+  "categories": [
+    "navigation"
+  ],
+  "platforms": [
+    "web"
+  ],
+  "description": "Pure-white rounded content card (28px radius) hugged by a continuous translucent orbital rail wrapping seamlessly around its top edge, 90° top-right circular corner bend, and right edge. Distributes 4 tabs along the single concentric path—2 horizontal top tabs, 1 genuinely curved corner tab rendered via SVG <textPath> without distortion, and 1 vertical right-edge tab—with a spring-animated highlight capsule that glides and bends smoothly around the 90° arc, full Left/Right keyboard navigation, and cross-fading minimal geometric editorial panels.",
+  "description_en": "Pure-white rounded content card (28px radius) hugged by a continuous translucent orbital rail wrapping seamlessly around its top edge, 90° top-right circular corner bend, and right edge. Distributes 4 tabs along the single concentric path—2 horizontal top tabs, 1 genuinely curved corner tab rendered via SVG <textPath> without distortion, and 1 vertical right-edge tab—with a spring-animated highlight capsule that glides and bends smoothly around the 90° arc, full Left/Right keyboard navigation, and cross-fading minimal geometric editorial panels.",
+  "description_zh": "纯白大圆角内容卡片（28px radius）外沿「顶部边缘 + 右上角 90° 同心大圆角弯道 + 右侧边缘」环绕一条连续半透明轨道。4 个标签沿同一条连续轨道精准排布：上方 2 个水平标签、右上角弯道处 1 个通过 SVG <textPath> 真实贴合圆角弧度弯曲的清晰标签、右侧 1 个 90° 竖排标签；点击或键盘左右方向键切换时，高亮指示胶囊沿圆角弯道丝滑弯曲滑行，卡片内同步淡入切换对应极简几何头图与精简图文内容。",
+  "tags": [
+    "navigation",
+    "tabs",
+    "corner-wrap",
+    "curved-text",
+    "textpath",
+    "svg",
+    "card",
+    "spring",
+    "keyboard",
+    "editorial"
+  ],
+  "params": [
+    {
+      "name": "active",
+      "label": "Active tab (0-3)",
+      "label_en": "Active tab (0-3)",
+      "label_zh": "当前标签 (0-3)",
+      "type": "select",
+      "options": [
+        "0",
+        "1",
+        "2",
+        "3"
+      ],
+      "default": "0"
+    },
+    {
+      "name": "accent",
+      "label": "Highlight tone",
+      "label_en": "Highlight tone",
+      "label_zh": "高亮色调",
+      "type": "select",
+      "options": [
+        "coral",
+        "ink",
+        "cobalt"
+      ],
+      "default": "coral"
+    },
+    {
+      "name": "track-style",
+      "label": "Rail finish",
+      "label_en": "Rail finish",
+      "label_zh": "轨道质感",
+      "type": "select",
+      "options": [
+        "frosted",
+        "tinted"
+      ],
+      "default": "frosted"
+    }
+  ],
+  "prompt": "Integrate the <pg-corner-wrap-tabs> Web Component from Peng Let for a pure-white 28px-radius editorial card wrapped along its top edge, 90° top-right corner arc, and right edge by a continuous concentric translucent tab rail. Renders 4 tabs along one SVG path—2 horizontal top tabs, 1 curved corner tab via SVG <textPath>, and 1 vertical right tab—with a spring-driven highlight capsule that smoothly bends around the 90° corner, full ArrowLeft/ArrowRight keyboard support, and cross-fading minimal geometric header panels. Configure active (0-3), accent (coral/ink/cobalt), and track-style (frosted/tinted), and listen to pg-corner-tab-change events.",
+  "prompt_sections": {
+    "en": {
+      "goal": "Turn a card's corner geometry into a sculptural continuous navigation rail where tabs flow naturally across the top edge, bend cleanly around a 90° arc, and continue down the right side.",
+      "layout": "320x224px concentric composition pairing a 282x186px pure-white card (28px corner radius, subtle hairline border and soft elevation shadow) with an outer 30px-wide translucent SVG orbital rail (49px centerline corner radius, 6px gap) carrying 4 labels along one shared path (Overview, Motion on top; curved Craft along the 90° arc via <textPath>; vertical Tokens on the right) backed by semantic role='tab' hit buttons.",
+      "states": "Defaults to active=0 (Overview), accent=coral, and track-style=frosted; clicking any tab or pressing Left/Right/Up/Down/Home/End arrow keys immediately updates selection, shifts the curved active capsule along the rail, updates label ink contrast, and reveals the matching geometric banner and editorial copy inside the card.",
+      "motion": "60fps requestAnimationFrame solves damped springs (k=260/c=24) for stroke-dasharray length and stroke-dashoffset position along the shared SVG path so the highlight capsule physically bends and glides around the 90° corner with instant interruptibility; card content transitions over 260ms cubic-bezier(0.22, 1, 0.36, 1) and honors prefers-reduced-motion."
+    },
+    "zh": {
+      "goal": "将卡片圆角几何转化为连续雕塑感导航轨道，让标签自然流经顶部、贴合 90° 圆角弧度弯曲并延续至右侧边缘，打造极高辨识度的卡片式导航组件。",
+      "layout": "320×224px 同心圆几何构图：主体为 282×186px 纯白圆角卡片（28px radius，细腻边框与柔和投影），外沿间隔 6px 环绕 30px 宽连续半透明 SVG 轨道（中线圆角半径 49px）；4 枚标签沿同一路径精准排布（顶部 Overview / Motion，右上角弯道以 <textPath> 真实弯曲呈现 Craft，右侧竖排 Tokens），并叠加语义化 role='tab' 交互热区。",
+      "states": "默认 active=0（Overview）、accent=coral、track-style=frosted；点击任意标签或使用键盘左右/上下/Home/End 方向键均可即时切换，高亮胶囊同步沿轨道弯道滑行，标签文字反色清晰，卡片内部优雅淡入对应极简几何视觉头图与精炼图文。",
+      "motion": "60fps requestAnimationFrame 求解高响应弹簧（k=260/c=24）驱动共享 SVG 路径的 stroke-dasharray 与 stroke-dashoffset，使高亮胶囊在经过右上角 90° 弯道时真实弯曲变形且随时可打断；卡片内容以 260ms cubic-bezier(0.22, 1, 0.36, 1) 轻盈上浮淡入，并完整适配 prefers-reduced-motion。"
+    }
+  },
+  "use_cases": {
+    "en": [
+      "Product feature showcase cards and design-system spec sheets with architectural navigation",
+      "Compact dashboard or companion app detail cards pairing corner tabs with focused visual previews",
+      "Editorial interactive stories and creative portfolio modules needing distinctive spatial navigation"
+    ],
+    "zh": [
+      "产品特性展示卡、设计规范速览卡与具备建筑几何美感的交互卡片",
+      "桌面端与移动端紧凑详情卡，将多维标签优雅收纳于卡片顶部与右侧圆角边缘",
+      "创意作品集、互动故事与品牌官网中高辨识度的空间环绕式标签导航"
+    ]
+  }
+}

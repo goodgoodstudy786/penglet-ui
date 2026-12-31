@@ -1,0 +1,89 @@
+{
+  "id": "pg-147",
+  "name": "Optical Date & Slot Picker",
+  "name_en": "Optical Date & Slot Picker",
+  "name_zh": "冰蓝光感微日程与时段选择器",
+  "slug": "optical-date-slot-picker",
+  "category": "Toggles",
+  "category_en": "Toggles",
+  "category_zh": "开关滑块",
+  "categories": [
+    "controls"
+  ],
+  "platforms": [
+    "app"
+  ],
+  "description": "Matte neutral obsidian glass booking card (296x196px, 24px radius) illuminated strictly by restrained corner subsurface pure Sky Blue light (#0EA5E9 / #38BDF8) with zero multi-color gradients. Pairs a live month header (December 2026) and functional 5-day pagination chevrons (< / >) above a 5-column date strip (Mon 28 to Fri 01, defaulting to Tue 29) where a frosted optical slider with a 1px sky-blue rim and inner glow pool glides via spring physics on selection. Below sit 4 equal-width time slot pills (09:30, 11:00, 14:30, 16:00; 14:30 active by default) and a live confirmation bar (✓ Selected · Tue 29, 14:30) that flashes a gentle monochrome sweep on every update. Includes 4 pure monochrome dots beneath (Sky Blue, Emerald, Amber, Leica Red).",
+  "description_en": "Matte neutral obsidian glass booking card (296x196px, 24px radius) illuminated strictly by restrained corner subsurface pure Sky Blue light (#0EA5E9 / #38BDF8) with zero multi-color gradients. Pairs a live month header (December 2026) and functional 5-day pagination chevrons (< / >) above a 5-column date strip (Mon 28 to Fri 01, defaulting to Tue 29) where a frosted optical slider with a 1px sky-blue rim and inner glow pool glides via spring physics on selection. Below sit 4 equal-width time slot pills (09:30, 11:00, 14:30, 16:00; 14:30 active by default) and a live confirmation bar (✓ Selected · Tue 29, 14:30) that flashes a gentle monochrome sweep on every update. Includes 4 pure monochrome dots beneath (Sky Blue, Emerald, Amber, Leica Red).",
+  "description_zh": "296×196px 深邃中性黑曜石玻璃预约卡（24px 圆角），边角透出克制纯粹的冰天蓝（#0EA5E9 / #38BDF8）单色次表面光感。顶部左侧展示动态月份（December 2026），右侧配 < / > 极简翻页键，点击可真实向前或向后切换 5 天日程窗口；中部为 5 列紧凑日期横条（Mon 28 至 Fri 01，默认选中 Tue 29），带 1px 冰蓝高光边与纯蓝光池的磨砂滑块随点击以弹簧物理横向滑移；底部为 4 枚等宽时段胶囊（09:30 / 11:00 / 14:30 / 16:00，默认选中 14:30）与实时确认条（✓ Selected · Tue 29, 14:30），每次点选均闪过一道柔和确认扫光；下方配 4 颗纯单色光源微点（Sky Blue / Emerald / Amber / Leica Red）。",
+  "tags": [
+    "date",
+    "calendar",
+    "booking",
+    "schedule",
+    "slot",
+    "picker",
+    "sky",
+    "日程",
+    "预约",
+    "表单",
+    "obsidian"
+  ],
+  "params": [
+    {
+      "name": "hue",
+      "label": "Optical light color",
+      "label_en": "Optical light color",
+      "label_zh": "单色光源",
+      "type": "select",
+      "options": [
+        "sky",
+        "emerald",
+        "amber",
+        "crimson"
+      ],
+      "default": "sky"
+    },
+    {
+      "name": "slot",
+      "label": "Selected time slot",
+      "label_en": "Selected time slot",
+      "label_zh": "默认选中时段",
+      "type": "select",
+      "options": [
+        "09:30",
+        "11:00",
+        "14:30",
+        "16:00"
+      ],
+      "default": "14:30"
+    }
+  ],
+  "prompt": "Integrate the <pg-optical-date-slot-picker> Web Component from Peng Let for a 296x196px matte neutral obsidian glass appointment card (24px radius) lit strictly in pure monochrome Sky Blue (#0EA5E9/#38BDF8, optional Emerald, Amber, Leica Red). Features a live month title (December 2026) with functional 5-day < / > pagination buttons, a 5-column compact date strip (Mon 28–Fri 01, defaulting to Tue 29) backed by a spring-gliding frosted optical slider with a 1px monochrome highlight rim and bottom glow pool, 4 equal-width time slot pills (09:30, 11:00, 14:30, 16:00; 14:30 active by default), a bottom live confirmation bar (✓ Selected · Tue 29, 14:30) with a gentle confirmation light sweep, and 4 monochrome light dots beneath. Configure hue and slot attributes and listen for pg-slot-select events.",
+  "prompt_sections": {
+    "en": {
+      "goal": "Craft a compact mobile booking card in neutral obsidian and pure monochrome Sky Blue optics where picking a date and time feels instantaneous, physical, and unmistakably clear.",
+      "layout": "312x242px stage floating a 296x196px 24px-radius neutral obsidian card (1px micro-metal top bevel, restrained corner monochrome subsurface glow): top month header + < / > pagination buttons, middle 5-column recessed date rail with spring-gliding frosted optical slider, lower 4-column equal-width slot capsules (09:30–16:00) + bottom live confirmation strip, and 4 pure monochrome dots beneath.",
+      "states": "Defaults to December 2026, Mon 28–Fri 01 with Tue 29 and 14:30 active in pure Sky Blue (#0EA5E9/#38BDF8); clicking < / > genuinely shifts the 5-day window backward or forward with month rollover; tapping any date glides the frosted optical slider into place; tapping any slot illuminates its pill and triggers a gentle confirmation light sweep across ✓ Selected · <Day>, <Time>.",
+      "motion": "320ms cubic-bezier(0.32, 1.32, 0.36, 1) spring horizontal glide for the active date slider, 190ms directional slide-fade on 5-day window pagination, 520ms monochrome confirmation sweep across the bottom status strip, and full prefers-reduced-motion compliance."
+    },
+    "zh": {
+      "goal": "将移动端高频的日期与时段预约控件打造成深邃黑曜石纯单色光学卡片，通过弹簧滑块与即时微光确认条呈现清晰克制的精密预约手感。",
+      "layout": "312×242px 舞台悬浮 296×196px、24px 圆角中性黑曜石预约卡（1px 顶边微金属高光与边角单色次表面透光）：顶部月份标题与 < / > 翻页键、中部 5 列内凹日期导轨与弹簧磨砂滑块、下部 4 等宽时段胶囊（09:30–16:00）与底部实时确认状态条，卡下配 4 颗纯单色切换点。",
+      "states": "默认冰天蓝（#0EA5E9/#38BDF8）、December 2026、Mon 28 至 Fri 01 中选中 Tue 29 与 14:30；点击 < / > 真实前翻或后翻 5 天并自动跨月更新标题；切换日期时磨砂光感滑块横向弹性滑移；点选任意时段即亮起对应胶囊并在底部状态条实时更新 ✓ Selected · Tue 29, 14:30 伴随柔和确认光晕。",
+      "motion": "日期滑块采用 320ms cubic-bezier(0.32, 1.32, 0.36, 1) 弹簧物理横向滑移，5 天翻页执行 190ms 方向位移淡入，底部确认条触发 520ms 单色柔和扫光，完整遵循 prefers-reduced-motion。"
+    }
+  },
+  "use_cases": {
+    "en": [
+      "Mobile consultation, clinic, salon, and table-reservation time-slot booking sheets",
+      "Calendar scheduling popovers and concierge handoff cards inside consumer or SaaS apps",
+      "High-contrast monochrome obsidian form cards engineered for light and dark interfaces"
+    ],
+    "zh": [
+      "移动端预约挂号、顾问咨询、会议排期与餐厅订座的微日程时段选择卡",
+      "应用内快速挑日选时的底部半屏弹窗与服务预约表单模块",
+      "严守纯单色光学美学、在浅色与暗色展馆均具高辨识度的黑曜石表单组件"
+    ]
+  }
+}

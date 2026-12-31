@@ -1,0 +1,91 @@
+{
+  "id": "pg-127",
+  "name": "Chargeable Super-Like Pill",
+  "name_en": "Chargeable Super-Like Pill",
+  "name_zh": "轻点 + 长按蓄力三连点赞",
+  "slug": "chargeable-super-like-pill",
+  "category": "Buttons",
+  "category_en": "Buttons",
+  "category_zh": "按钮",
+  "categories": [
+    "buttons"
+  ],
+  "platforms": [
+    "app"
+  ],
+  "description": "Precision 156x54px tactile pill button pairing a solid sculpted heart and vertical rolling tabular-nums counter (1,284) with dual-mode tap and press-and-hold charging physics. Short taps (< 300ms) snap the heart into coral rose (#F43F5E), emit 10 crisp geometric Canvas 2D micro-particles, and roll the odometer +1; holding (0.3s–1.2s) traces an amber-gold (#F59E0B) → coral-rose progress halo around the pill contour with accelerating micro-vibration and heart swell, culminating at 100% in a 28-particle starburst explosion, +10 odometer roll, and floating SUPER +10 badge.",
+  "description_en": "Precision 156x54px tactile pill button pairing a solid sculpted heart and vertical rolling tabular-nums counter (1,284) with dual-mode tap and press-and-hold charging physics. Short taps (< 300ms) snap the heart into coral rose (#F43F5E), emit 10 crisp geometric Canvas 2D micro-particles, and roll the odometer +1; holding (0.3s–1.2s) traces an amber-gold (#F59E0B) → coral-rose progress halo around the pill contour with accelerating micro-vibration and heart swell, culminating at 100% in a 28-particle starburst explosion, +10 odometer roll, and floating SUPER +10 badge.",
+  "description_zh": "精工微凸 156×54px 胶囊点赞按钮（实心精致心形 + 等宽垂直滚轮计数器 1,284）与底部极简提示。轻点（< 300ms）瞬间点亮高饱和珊瑚玫红 #F43F5E、高 DPR Canvas 绽放 10 颗极细几何微粒子并滚动 +1；长按蓄力（0.3s–1.2s）沿圆角轮廓推进琥珀金 #F59E0B → 珊瑚玫红光环并伴随微震与心形膨胀，蓄满 100% 瞬间清脆爆发金/玫红几何星芒粒子、连加 +10 并浮现柔和消散的 SUPER +10 徽章。",
+  "tags": [
+    "buttons",
+    "like",
+    "super-like",
+    "hold",
+    "charge",
+    "particles",
+    "odometer",
+    "canvas",
+    "micro-interaction"
+  ],
+  "params": [
+    {
+      "name": "count",
+      "label": "Initial count",
+      "label_en": "Initial count",
+      "label_zh": "初始点赞数",
+      "type": "number",
+      "min": 0,
+      "max": 9999,
+      "step": 1,
+      "default": 1284
+    },
+    {
+      "name": "charge-ms",
+      "label": "Charge duration (ms)",
+      "label_en": "Charge duration (ms)",
+      "label_zh": "蓄力时长 (ms)",
+      "type": "number",
+      "min": 600,
+      "max": 1500,
+      "step": 100,
+      "default": 900
+    },
+    {
+      "name": "burst",
+      "label": "Demo super-like",
+      "label_en": "Demo super-like",
+      "label_zh": "演示三连爆发",
+      "type": "action",
+      "action": "triggerSuperLike",
+      "button_en": "Super +10",
+      "button_zh": "三连爆发"
+    }
+  ],
+  "prompt": "Integrate the <pg-chargeable-super-like-pill> Web Component from Peng Let for a dual-mode tap and hold-to-charge super-like pill (156x54px) with a solid heart icon and vertical rolling tabular-nums counter (1,284). Short taps (< 300ms) light the heart in coral rose (#F43F5E), emit 10 high-DPR Canvas geometric particles, and roll +1; holding traces an amber-gold (#F59E0B) → coral-rose SVG stroke halo around the pill with accelerating micro-tremor and swelling heart until 100% explodes 28 gold/coral starbursts, rolls +10, and floats a SUPER +10 badge. Configure count and charge-ms, call triggerSuperLike() or reset(), and listen for pg-like and pg-super-like events.",
+  "prompt_sections": {
+    "en": {
+      "goal": "Combine effortless single-tap appreciation with a deeply rewarding hold-to-charge super-like climax inside one ultra-clean hardware-crafted pill button.",
+      "layout": "288x174px open stage layering a full-bleed high-DPR Canvas particle plane over a centered 156x54px matte ceramic/charcoal pill hugged by a 164x62px rounded SVG charging halo, with a top-floating SUPER +10 badge slot and subtle Tap to like · Hold to super-like caption beneath.",
+      "states": "Idle shows a sculpted neutral heart and 1,284 odometer; tapping (< 260ms) triggers Coral Rose #F43F5E fill, +1 digit roll, and 10 geometric sparks; holding past 260ms advances the Amber→Coral perimeter halo, tremors the pill, and swells the heart up to 1.36x; hitting 100% triggers a 28-particle starburst, dual pulse rings, +10 roll, and SUPER +10 badge.",
+      "motion": "Tap heart pops over 340ms cubic-bezier(0.22, 1.55, 0.36, 1) and changed digits roll vertically over 260ms; hold charge advances at 60fps with quadratic tremor growth (0.45px → 2.8px) and exponential particle drag (exp(-3.4*dt)); SUPER +10 floats and fades across 1280ms; DPR locked at Math.max(devicePixelRatio, 2) and honors prefers-reduced-motion."
+    },
+    "zh": {
+      "goal": "在一枚极度克制的精工胶囊按钮中融汇「轻点即赞」与「长按蓄力三连爆发」双模式微交互，兼顾高频实用与情绪爽感。",
+      "layout": "288×174px 留白舞台叠加全幅高 DPR Canvas 粒子层，居中悬浮 156×54px 陶瓷/炭黑微凸胶囊按钮与紧贴轮廓的 164×62px 圆角 SVG 蓄力光环，上方预留 SUPER +10 徽章浮现位，底部排布极简提示文案。",
+      "states": "静止态展示雕塑感心形与 1,284 等宽计数；轻点（< 260ms）点亮珊瑚玫红 #F43F5E、滚动 +1 并迸发 10 颗几何粒子；长按越过 260ms 沿外框推进琥珀金→珊瑚玫红进度环并加速微震、心形膨胀至 1.36×；蓄满 100% 瞬间触发 28 颗星芒粒子、双脉冲环、连加 +10 与 SUPER +10 徽章。",
+      "motion": "轻点心形以 340ms cubic-bezier(0.22, 1.55, 0.36, 1) 弹性缩放，变化数字 260ms 垂直滚轮翻页；长按蓄力 60fps 二次曲线加速微震（0.45px → 2.8px）与指数阻力粒子物理；SUPER +10 徽章 1280ms 上浮消散；Canvas 像素比下限为 Math.max(devicePixelRatio, 2)，完整适配 prefers-reduced-motion。"
+    }
+  },
+  "use_cases": {
+    "en": [
+      "Creator posts, design showcases, and community feeds supporting appreciation boosts",
+      "Live stream applause buttons, article claps, and interactive upvote pills",
+      "Gamified reaction widgets with single-tap and power-user hold tiers"
+    ],
+    "zh": [
+      "创作者内容社区、设计作品展示页与文章支持「轻点+三连」赞赏按钮",
+      "直播互动点赞、博客鼓掌计数与高情绪价值反馈胶囊",
+      "兼顾轻度点击与深度长按表达偏爱的双层级互动控件"
+    ]
+  }
+}

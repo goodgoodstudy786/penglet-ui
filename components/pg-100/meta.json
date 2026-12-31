@@ -1,0 +1,100 @@
+{
+  "id": "pg-100",
+  "name": "Optical Prism Dynamic Island",
+  "name_en": "Optical Prism Dynamic Island",
+  "name_zh": "光学棱镜灵动岛",
+  "slug": "optical-prism-dynamic-island",
+  "category": "Feedback",
+  "category_en": "Feedback",
+  "category_zh": "弹窗反馈",
+  "categories": [
+    "feedback"
+  ],
+  "platforms": [
+    "app"
+  ],
+  "description": "Milestone 100th standalone stage-floating obsidian Dynamic Island (#0B0B0E, no outer box) edged by a restrained 1.5px flowing optical prism dispersion rim. Rubber-springs width, height, and radius over 340ms cubic-bezier(0.34, 1.36, 0.64, 1) with 180ms soft blur cross-fades across four live modes: Idle (124x36px breathing dot), Music (default 256x58px with mini coral album art, 'Prism · Peng Let', and 5 live clickable equalizer bars), Timer (228x48px live 04:59 ring), and Done (268x64px emerald badge, '100 Parts Ready', and white 'Open' button) with crisp Web Audio liquid pops.",
+  "description_en": "Milestone 100th standalone stage-floating obsidian Dynamic Island (#0B0B0E, no outer box) edged by a restrained 1.5px flowing optical prism dispersion rim. Rubber-springs width, height, and radius over 340ms cubic-bezier(0.34, 1.36, 0.64, 1) with 180ms soft blur cross-fades across four live modes: Idle (124x36px breathing dot), Music (default 256x58px with mini coral album art, 'Prism · Peng Let', and 5 live clickable equalizer bars), Timer (228x48px live 04:59 ring), and Done (268x64px emerald badge, '100 Parts Ready', and white 'Open' button) with crisp Web Audio liquid pops.",
+  "description_zh": "Penglet 第 100 号里程碑镇站组件：无外框直接悬浮的黑曜石液态灵动岛（#0B0B0E 配自然地面投影），仅在 1.5px 边缘流转极克制的棱镜光学色散，下方排列 Idle / Music / Timer / Done 四枚微胶囊触发键。支持 340ms 橡胶弹簧曲线（cubic-bezier(0.34, 1.36, 0.64, 1)）弹性过冲伸缩与 180ms 轻度模糊交叉淡入：Idle（124×36px 呼吸光点）、Music 默认态（256×58px 暖橘珊瑚专辑微封 + Prism / Peng Let + 5 根可点击暂停/播放彩色声波柱）、Timer（228×48px 暖黄细环与实时 04:59 走秒）与 Done（268×64px 翡翠对勾 + 100 Parts Ready 纪念文案 + 纯白 Open 微按钮）。",
+  "tags": [
+    "dynamic-island",
+    "island",
+    "prism",
+    "navigation",
+    "pill",
+    "morph",
+    "music",
+    "timer",
+    "milestone",
+    "optical",
+    "canvas",
+    "audio"
+  ],
+  "params": [
+    {
+      "name": "mode",
+      "label": "Island mode",
+      "label_en": "Island mode",
+      "label_zh": "灵动岛形态",
+      "type": "select",
+      "options": [
+        "music",
+        "idle",
+        "timer",
+        "done"
+      ],
+      "default": "music"
+    },
+    {
+      "name": "prism-rim",
+      "label": "Prism edge rim",
+      "label_en": "Prism edge rim",
+      "label_zh": "边缘棱镜流光",
+      "type": "boolean",
+      "default": true
+    },
+    {
+      "name": "auto-cycle",
+      "label": "Auto cycle",
+      "label_en": "Auto cycle",
+      "label_zh": "自动循环演示",
+      "type": "boolean",
+      "default": false
+    },
+    {
+      "name": "sound",
+      "label": "Liquid pop audio",
+      "label_en": "Liquid pop audio",
+      "label_zh": "液态轻弹微音",
+      "type": "boolean",
+      "default": false
+    }
+  ],
+  "prompt": "Integrate the <pg-optical-prism-dynamic-island> Web Component (Penglet 100th milestone part) for a borderless stage-floating obsidian Dynamic Island (#0B0B0E) edged by a restrained 1.5px flowing optical prism dispersion border. Rubber-springs width, height, and border-radius over 340ms cubic-bezier(0.34, 1.36, 0.64, 1) with 180ms blur(3px)->blur(0) content cross-fades across Idle (124x36px), Music (default 256x58px with mini warm coral album art, 'Prism' / 'Peng Let', and 5 live clickable equalizer bars), Timer (228x48px live 04:59 countdown ring), and Done (268x64px emerald badge, '100 Parts Ready', and white 'Open' micro-button) with muted-by-default Web Audio liquid pops. Configure mode (music/idle/timer/done), prism-rim (default true), auto-cycle, and sound, and listen to pg-island-mode and pg-island-action events.",
+  "prompt_sections": {
+    "en": {
+      "goal": "Crown the 100-part Penglet library with a floating obsidian Dynamic Island that morphs like liquid mercury across ambient status, music playback, live focus timer, and milestone completion while tracing a whisper-thin optical prism dispersion rim.",
+      "layout": "Transparent frameless stage suspending a centered #0B0B0E obsidian capsule with grounded soft shadow and a masked 1.5px animated prism rim (toggleable), paired below with four stage-adaptive minimalist trigger pills (Idle / Music / Timer / Done) and a compact mute toggle: Music (256x58px) pairs a 34px coral-gradient cover, 'Prism' / 'Peng Let', and 5 colorful DPR Canvas equalizer bars; Idle (124x36px) holds a subtle breathing dot; Timer (228x48px) pairs a warm amber progress ring, 'Focus', and live '04:59'; Done (268x64px) displays an emerald check badge, '100 Parts Ready', and a crisp white 'Open' button.",
+      "states": "Defaults to mode=music (playing live), prism-rim=true, auto-cycle=false, and sound muted; clicking the Music island toggles play/pause smoothly; switching among Idle, Music, Timer, and Done interrupts active transitions cleanly; clicking 'Open' in Done mode flashes 'Opened ✓'; enabling auto-cycle steps through all four modes every 2800ms.",
+      "motion": "340ms rubber-spring morph on width, height, and border-radius (cubic-bezier(0.34, 1.36, 0.64, 1)) paired with 180ms blur(3px)->blur(0) opacity cross-fade; 60fps requestAnimationFrame animates the 5 colorful equalizer bars and rotates the restrained 1.5px optical prism rim (0.14 rev/s); mode switches emit distinct 90-240ms Web Audio liquid pops when unmuted; honors prefers-reduced-motion cleanly."
+    },
+    "zh": {
+      "goal": "以 Penglet 第 100 号镇站之作诠释无外框黑曜石液态灵动岛：1.5px 边缘流转极克制的棱镜色散光丝，在静息、音乐、倒计时与里程碑完成四种形态间如水银般弹性伸缩形变。",
+      "layout": "通透无框舞台居中悬浮 #0B0B0E 黑曜石灵动岛胶囊（自然地面投影 + 可开关 1.5px 流动棱镜描边），下方留白排列 Idle / Music / Timer / Done 四枚舞台自适应微胶囊触发键与静音微键：Idle（124×36px 呼吸光点）、Music 默认态（256×58px 34px 暖橘珊瑚专辑微封 + Prism / Peng Let + 5 根彩色声波柱）、Timer（228×48px 暖黄进度圈 + Focus + 实时 04:59）、Done（268×64px 翡翠对勾 + 100 Parts Ready + 纯白 Open 微按钮）。",
+      "states": "默认停驻 music 播放态（prism-rim=true、auto-cycle=false、默认静音）；Music 态点击岛体可直接暂停/播放声波；Timer 态真实逐秒倒计时；Done 态点击 Open 反馈 Opened ✓；四态支持高频连点无缝打断，开启 auto-cycle 每 2800ms 自动循环演示。",
+      "motion": "宽、高、圆角同步执行 340ms 橡胶弹簧曲线（cubic-bezier(0.34, 1.36, 0.64, 1)）弹性过冲形变，新旧内容以 180ms 轻度模糊交叉淡入（blur 3px→0）；60fps requestAnimationFrame 驱动 5 根彩色声波柱与 1.5px 棱镜边缘流光（0.14 圈/秒）；开启音效后切换伴随干脆 Web Audio 液态轻弹微音；prefers-reduced-motion 下关闭流光与声波抖动。"
+    }
+  },
+  "use_cases": {
+    "en": [
+      "Top-center unified live-activity islands for media playback, focus timers, and background completion alerts",
+      "Mobile web and desktop app floating status hubs replacing fragmented toasts and mini-players",
+      "Flagship navigation and motion showcase demonstrating spring morphing and restrained optical prism rims"
+    ],
+    "zh": [
+      "集音乐播放、专注倒计时与任务完成提醒于一体的顶部居中实时活动灵动岛",
+      "替代零散通知条与迷你播放器的移动端/桌面端悬浮状态中枢",
+      "展现橡胶弹簧形变、轻模糊淡入与克制棱镜描边工艺的里程碑交互组件"
+    ]
+  }
+}

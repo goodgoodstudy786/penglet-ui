@@ -1,0 +1,85 @@
+{
+  "id": "pg-117",
+  "name": "Tactile Spectrum Picker",
+  "name_en": "Tactile Spectrum Picker",
+  "name_zh": "精密光谱拾色胶囊",
+  "slug": "tactile-spectrum-picker",
+  "category": "Toggles",
+  "category_en": "Toggles",
+  "category_zh": "开关滑块",
+  "categories": [
+    "controls"
+  ],
+  "platforms": [
+    "web"
+  ],
+  "description": "Studio-grade 292px spectrum color picker designed for creative and design tools. Features a high-DPR Canvas 2D rounded saturation/brightness plane defaulting to electric indigo #4F46E5 with a floating dual-ring live-color reticle, a full 360° rainbow hue slider, and a bottom control dock uniting a live color swatch, click-to-copy monospace HEX pill (confirming with an emerald Copied badge), and 5 gemstone preset dots (#2563EB, #10B981, #7C3AED, #E11D48, #F59E0B) that smoothly interpolate both reticle and hue thumb along the shortest arc.",
+  "description_en": "Studio-grade 292px spectrum color picker designed for creative and design tools. Features a high-DPR Canvas 2D rounded saturation/brightness plane defaulting to electric indigo #4F46E5 with a floating dual-ring live-color reticle, a full 360° rainbow hue slider, and a bottom control dock uniting a live color swatch, click-to-copy monospace HEX pill (confirming with an emerald Copied badge), and 5 gemstone preset dots (#2563EB, #10B981, #7C3AED, #E11D48, #F59E0B) that smoothly interpolate both reticle and hue thumb along the shortest arc.",
+  "description_zh": "专为设计与创作工具打造的 292px 高颜值精密拾色卡片。上方以高 DPR Canvas 2D 呈现圆角 2D 饱和度/明度色板（默认落位电光靛蓝 #4F46E5）并悬浮双层白边实时取色准星；中部为 360° 圆润彩虹色相滑轨；底部汇集实时色块预览、点击一键复制并切换翠绿 Copied 反馈的等宽 HEX 胶囊，以及 5 颗宝石色快捷圆点（克莱因蓝 #2563EB、翡翠绿 #10B981、紫罗兰 #7C3AED、玫瑰莓 #E11D48、琥珀金 #F59E0B），点击即平滑联动准星与色相滑块过渡到位。",
+  "tags": [
+    "controls",
+    "color-picker",
+    "spectrum",
+    "hsv",
+    "canvas",
+    "hex",
+    "design-tool",
+    "swatches",
+    "forms"
+  ],
+  "params": [
+    {
+      "name": "value",
+      "label": "Initial HEX",
+      "label_en": "Initial HEX",
+      "label_zh": "初始色值（HEX）",
+      "type": "text",
+      "default": "#4F46E5"
+    },
+    {
+      "name": "show-presets",
+      "label": "Gemstone presets",
+      "label_en": "Gemstone presets",
+      "label_zh": "显示宝石色预设",
+      "type": "boolean",
+      "default": true
+    },
+    {
+      "name": "reset",
+      "label": "Reset color",
+      "label_en": "Reset color",
+      "label_zh": "恢复默认靛蓝",
+      "type": "action",
+      "action": "reset",
+      "button_en": "Reset",
+      "button_zh": "重置"
+    }
+  ],
+  "prompt": "Integrate the <pg-tactile-spectrum-picker> Web Component from Peng Let for a tactile 292px studio color picker. Renders a high-DPR Canvas 2D rounded saturation/value plane defaulting to #4F46E5 with a live-color dual-ring reticle, a 360° rainbow hue slider, a live swatch preview, a click-to-copy monospace HEX pill with emerald Copied confirmation, and 5 gemstone presets (#2563EB, #10B981, #7C3AED, #E11D48, #F59E0B) with smooth shortest-arc HSV transitions. Configure value and show-presets, and listen for pg-color-change and pg-color-copy events.",
+  "prompt_sections": {
+    "en": {
+      "goal": "Deliver a tactile, vibrant, Figma-caliber color picker in zero dependencies with crisp high-DPR gradients, instant HEX copy, and fluid gemstone preset morphing.",
+      "layout": "292px studio card composed of three clean tiers: a 264x114px rounded high-DPR 2D saturation/brightness Canvas topped by an 18px dual-ring reticle, a 360° rainbow hue rail with a pure-hue ceramic thumb, and a compact bottom dock pairing a 24px live swatch, clickable monospace HEX pill, and 5 glossy gemstone preset circles.",
+      "states": "Defaults to electric indigo #4F46E5; dragging the 2D plane or 360° hue rail scales the active handle and streams live HSV-to-HEX updates; clicking the HEX capsule copies to clipboard and morphs into an emerald #10B981 Copied pill for 1.4s; clicking any gemstone dot rings the active dot and sweeps the reticle and hue slider smoothly to the target color.",
+      "motion": "Preset transitions run a 340ms cubic ease-out requestAnimationFrame interpolation across the shortest circular hue arc and S/V coordinates; dragging tracks at native pointer rate with zoom-safe rect ratios; honors prefers-reduced-motion cleanly."
+    },
+    "zh": {
+      "goal": "零依赖复刻专业设计工具级的高颜值拾色手感，集高 DPR 细腻光谱色板、一键 HEX 复制反馈与宝石色快捷切换于一体。",
+      "layout": "292px 精密拾色卡片分三层排布：顶部 264×114px 圆角高 DPR 2D 饱和度/明度 Canvas 色板与 18px 双层白边实时取色准星，中部 360° 彩虹色相滑轨与陶瓷滑钮，底部为 24px 实时色块、可点击复制的等宽 HEX 胶囊以及 5 颗宝石色预设圆点。",
+      "states": "默认落位电光靛蓝 #4F46E5；拖拽色板或色相滑轨时放大当前准星并实时刷新色块与 HEX；点击 HEX 胶囊自动复制并在 1.4 秒内切换为翡翠绿 #10B981 勾选 Copied 反馈；点击任意宝石色圆点高亮外环并联动准星与色相滑块平滑过渡。",
+      "motion": "预设切换通过 340ms 三次缓出 requestAnimationFrame 沿最短色相圆弧同步插值 H/S/V；拖拽采用缩放无关的相对比例映射，兼容任意缩放舞台；完整适配 prefers-reduced-motion。"
+    }
+  },
+  "use_cases": {
+    "en": [
+      "Canvas editors, whiteboards, presentation builders, and theme customizers",
+      "Design-system token inspectors and brand palette configuration panels",
+      "SaaS workspace accent color pickers and profile personalization popovers"
+    ],
+    "zh": [
+      "在线画布编辑器、白板、演示文稿与 UI 主题定制工具中的核心拾色面板",
+      "设计系统 Token 调试器与品牌色板配置控件",
+      "SaaS 工作区主题强调色选择与个人空间外观个性化弹窗"
+    ]
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "id": "pg-06",
+  "name": "Token Usage Ring",
+  "name_en": "Token Usage Ring",
+  "name_zh": "Token 用量环",
+  "slug": "token-usage-ring",
+  "category": "Data",
+  "category_en": "Data",
+  "category_zh": "数据进度",
+  "categories": [
+    "data"
+  ],
+  "platforms": [
+    "app"
+  ],
+  "description": "Animated violet radial usage ring with rolling percentage count, hover input/output breakdown popover, and amber warning over 80%.",
+  "description_en": "Animated violet radial usage ring with rolling percentage count, hover input/output breakdown popover, and amber warning over 80%.",
+  "description_zh": "紫罗兰单色系环形 Token 用量计，支持平滑填充计数、悬停展示输入输出明细，超过 80% 自动切换琥珀预警。",
+  "tags": [
+    "tokens",
+    "usage",
+    "ring",
+    "quota"
+  ],
+  "params": [
+    {
+      "name": "percent",
+      "label": "Usage percentage (%)",
+      "label_en": "Usage percentage (%)",
+      "label_zh": "用量百分比 (%)",
+      "type": "number",
+      "min": 5,
+      "max": 100,
+      "step": 1,
+      "default": 64
+    },
+    {
+      "name": "stroke-width",
+      "label": "Ring thickness (px)",
+      "label_en": "Ring thickness (px)",
+      "label_zh": "圆环粗细 (px)",
+      "type": "number",
+      "min": 4,
+      "max": 12,
+      "step": 1,
+      "default": 7
+    }
+  ],
+  "prompt": "Integrate the <pg-token-usage-ring> Web Component from Penglet to visualize monthly AI token quota (128k / 200k). Load component.js as an ES module with zero dependencies. Configure percent (5-100) and stroke-width (4-12). Hover or focus the ring to inspect input/output split; ring switches to amber above 80%.",
+  "prompt_sections": {
+    "en": {
+      "goal": "Communicate monthly token budget consumption at a glance with clear warning feedback before users hit quota limits.",
+      "layout": "Clean white card (18px radius) pairing a monochrome violet SVG ring on the left with monthly quota readout on the right, plus an interactive hover/focus popover showing input and output split.",
+      "states": "Animates smoothly from 0 to target percentage on mount or parameter change; hovering or focusing reveals the token breakdown; crossing 80% transitions the ring and badge to warm amber.",
+      "motion": "650ms ease-out radial arc fill synchronized with requestAnimationFrame number counting and a 180ms popover reveal, honoring prefers-reduced-motion."
+    },
+    "zh": {
+      "goal": "帮助用户一眼掌握月度 Token 额度消耗进度，并在接近上限前及时通过配色变化发出预警。",
+      "layout": "纯白圆角卡片左侧放置紫罗兰单色系 SVG 环形进度条，右侧显示已用与总额度读数，悬停或聚焦圆环时浮出 Input/Output 细分小浮层。",
+      "states": "挂载或调参时从 0 平滑计数至目标百分比；悬停/聚焦弹出输入输出明细；超过 80% 时圆环与状态文字自动切换为琥珀警告色。",
+      "motion": "圆环弧线与中心数字同步在 650ms 内缓出填充，明细浮层 180ms 轻柔显隐，并尊重减弱动效设置。"
+    }
+  },
+  "use_cases": {
+    "en": [
+      "Workspace billing and monthly token allowance cards in AI SaaS settings",
+      "Compact usage widgets tucked inside an agent sidebar or header popover",
+      "Team quota monitors warning operators when spend crosses 80%"
+    ],
+    "zh": [
+      "AI SaaS 账户设置页中的月度 Token 额度与计费概览卡片",
+      "侧边栏或顶部弹出层里紧凑展示当前工作区消耗比例",
+      "团队额度超过 80% 时及时触发琥珀色提示的监控部件"
+    ]
+  }
+}

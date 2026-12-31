@@ -1,0 +1,100 @@
+{
+  "id": "pg-82",
+  "name": "Luminous Silk Audio Player",
+  "name_en": "Luminous Silk Audio Player",
+  "name_zh": "浮光丝绸光瓣播放器",
+  "slug": "luminous-silk-audio-player",
+  "category": "AI & Voice",
+  "category_en": "AI & Voice",
+  "category_zh": "AI 语音",
+  "categories": [
+    "ai"
+  ],
+  "platforms": [
+    "app"
+  ],
+  "description": "Obsidian 264x268px optical glass audio player featuring a 60fps DPR HTML5 Canvas luminous silk blossom (7 interlaced rotating translucent ribbons with lighter bloom and pure-white core), 32-bar precision scrubbable waveform with scale compensation, 40px glowing white transport control, 450ms track-mood morphing across Silk Bloom / Solar Drift / Nocturne Mist, and muted-by-default Web Audio glass chimes.",
+  "description_en": "Obsidian 264x268px optical glass audio player featuring a 60fps DPR HTML5 Canvas luminous silk blossom (7 interlaced rotating translucent ribbons with lighter bloom and pure-white core), 32-bar precision scrubbable waveform with scale compensation, 40px glowing white transport control, 450ms track-mood morphing across Silk Bloom / Solar Drift / Nocturne Mist, and muted-by-default Web Audio glass chimes.",
+  "description_zh": "264×268px 深黑曜石通透玻璃音频播放器：上半部由 60fps 高 DPR Canvas 绘制 7 层交错旋转的发光丝绸花瓣与纯白光核（播放舒展旋转、暂停平滑减速呼吸）；中部配备曲名与 32 根精密发光声波条（支持缩放补偿点击/连续拖拽精准跳播）及等宽时间戳；底部 40px 高对比纯白发光播放键与切歌键，450ms 平滑插值变换三首曲目（Silk Bloom / Solar Drift / Nocturne Mist）花瓣形态、色相与边缘溢光。",
+  "tags": [
+    "audio",
+    "player",
+    "waveform",
+    "silk",
+    "blossom",
+    "canvas",
+    "glass",
+    "luminous",
+    "voice"
+  ],
+  "params": [
+    {
+      "name": "track",
+      "label": "Track (0-2)",
+      "label_en": "Track (0-2)",
+      "label_zh": "曲目编号 (0-2)",
+      "type": "number",
+      "min": 0,
+      "max": 2,
+      "step": 1,
+      "default": 0
+    },
+    {
+      "name": "playing",
+      "label": "Playing",
+      "label_en": "Playing",
+      "label_zh": "播放状态",
+      "type": "boolean",
+      "default": true
+    },
+    {
+      "name": "hue",
+      "label": "Optical hue",
+      "label_en": "Optical hue",
+      "label_zh": "光影色相",
+      "type": "select",
+      "options": [
+        "auto",
+        "rose",
+        "amber",
+        "cyan"
+      ],
+      "default": "auto"
+    },
+    {
+      "name": "sound",
+      "label": "Glass chime",
+      "label_en": "Glass chime",
+      "label_zh": "切歌玻璃微音",
+      "type": "boolean",
+      "default": false
+    }
+  ],
+  "prompt": "Integrate the <pg-luminous-silk-audio-player> Web Component from Penglet for a 264x268px obsidian optical glass audio player with a 60fps DPR HTML5 Canvas 7-layer translucent luminous silk blossom, 32-bar scrubbable glowing waveform with scale compensation, 40px white luminous play/pause control, 450ms track-mood morphing (Silk Bloom / Solar Drift / Nocturne Mist), and muted-by-default Web Audio chimes. Load component.js as an ES module with zero dependencies. Configure track (0-2), playing (default true), hue (auto/rose/amber/cyan), and sound, and listen to pg-silk-player-track, pg-silk-player-state, and pg-silk-player-seek events.",
+  "prompt_sections": {
+    "en": {
+      "goal": "Elevate a compact audio player card into a breathing optical silk blossom whose layered translucent light petals and glass edge bleed morph seamlessly with every track and playback state.",
+      "layout": "264x268px deep obsidian rounded glass card (#06060A, 26px radius, 1px directional specular rim, live Ambient Edge Bleed) backed by a full-bleed DPR Canvas: upper zone floats a 7-layer rotating luminous silk blossom with a pure-white optical core; top-right holds a subtle mute/unmute micro-button; lower deck pairs the track title, 32 vertical glowing waveform bars flanked by tabular timestamps (0:12 / 2:48), and bottom Previous, 40px white glowing Play/Pause, and Next controls.",
+      "states": "Defaults to track 0 (Silk Bloom, rose hue) playing live with sound muted; clicking Play/Pause smoothly decelerates rotation into gentle idle breathing; clicking or dragging across the 32-bar waveform scrubs playback 1:1 regardless of CSS scaling; Previous/Next cycles across Silk Bloom (rose), Solar Drift (amber), and Nocturne Mist (cyan).",
+      "motion": "60fps requestAnimationFrame animates 7 polar sinusoidal silk layers with lighter optical blending, smoothly damps angular velocity (0.56->0.07 rad/s) and bloom scale (1.0->0.82) on pause, runs a 450ms cubic ease-out interpolation of petal lobe count, twist, RGB palette, and glass edge bleed when switching tracks, and fires a 280ms harmonic Web Audio glass chime when unmuted; prefers-reduced-motion locks static frames cleanly."
+    },
+    "zh": {
+      "goal": "将迷你音频播放器升维为悬浮于暗黑磨砂玻璃中的发光丝绸花瓣舞台，以 7 层通透光瓣旋转呼吸、精准声波拖拽与 450ms 切歌情绪插值呈现旗舰声光体验。",
+      "layout": "264×268px 深黑曜石圆角玻璃卡片（#06060A、26px radius、1px 方向高光描边与四边环境溢光），全幅高 DPR Canvas 于上半部绘制 7 层交错旋转的发光丝绸花瓣与纯白光核，右上角内置显性静音微按钮；下半区排布精炼曲名、32 根发光渐变声波条（两侧为等宽时间 0:12 / 2:48）与底部上一曲 / 40px 纯白发光播放暂停键 / 下一曲控栏。",
+      "states": "默认停驻曲目 0（Silk Bloom、丝绸粉光色、实时播放、默认静音）；点击播放/暂停平滑切换律动与轻呼吸态；支持在声波条上直接点击或连续拖拽精准跳播（自动补偿卡片缩放比）；切换曲目在 Silk Bloom（丝绸粉）、Solar Drift（暖阳橙）与 Nocturne Mist（冰川蓝）间平滑变换光景。",
+      "motion": "60fps requestAnimationFrame 驱动 7 层极坐标丝绸光带 lighter 光学叠加，暂停时角速度（0.56→0.07 rad/s）与花瓣舒展度（1.0→0.82）平滑阻尼减速；切歌执行 450ms 三次缓出全量插值（花瓣瓣数、扭转角、色相与玻璃溢光同步过渡），开启音效后伴随 280ms Web Audio 玻璃微音；prefers-reduced-motion 下呈现静态帧。"
+    }
+  },
+  "use_cases": {
+    "en": [
+      "AI voice assistant playback cards, ambient focus soundscapes, and podcast mini-players",
+      "Music streaming hero cards and generative audio demo widgets",
+      "Dark-mode creative studio showcases demonstrating procedural Canvas silk shaders"
+    ],
+    "zh": [
+      "AI 语音播报播放卡、白噪音专注氛围播放器与播客迷你卡片",
+      "音乐应用展示卡片与生成式音频预览小组件",
+      "展现程序化 Canvas 丝绸光效与精密声波拖拽的旗舰交互演示件"
+    ]
+  }
+}

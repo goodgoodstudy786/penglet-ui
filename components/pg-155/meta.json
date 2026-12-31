@@ -1,0 +1,87 @@
+{
+  "id": "pg-155",
+  "name": "Luminous Frosted Precision Slider",
+  "name_en": "Luminous Frosted Precision Slider",
+  "name_zh": "浮光磨砂精密滑块胶囊",
+  "slug": "luminous-frosted-precision-slider",
+  "category": "Toggles",
+  "category_en": "Toggles",
+  "category_zh": "开关滑块",
+  "categories": [
+    "controls"
+  ],
+  "platforms": [
+    "web",
+    "app"
+  ],
+  "description": "Monolithic, frameless smoked frosted-glass slider capsule sculpture (276x64px, 999px radius) with a 1px top specular refraction edge and zero surrounding card chrome. A velvety pure monochrome volumetric light ribbon (default Pure Emerald Laser Green #10B981 / #34D399) fills smoothly from the left edge to 72% and terminates at a crisp 3x28px incandescent luminous vertical handle bar, softly illuminating the inner glass cavity and casting a live matching ambient floor light pool beneath. Interior details stay ultra-minimal: a single linear fader icon on the left and a crisp tabular percentage readout (72%) on the right. Supports dragging anywhere along the capsule, mouse-wheel fine-tuning (0%–100%), subtle horizontal jelly-stretch feedback when pushing past the 0% or 100% bounds, and smooth spring double-click reset to 50%. Paired below with 4 pure monochrome dots (Emerald, Cyan, Violet, Amber).",
+  "description_en": "Monolithic, frameless smoked frosted-glass slider capsule sculpture (276x64px, 999px radius) with a 1px top specular refraction edge and zero surrounding card chrome. A velvety pure monochrome volumetric light ribbon (default Pure Emerald Laser Green #10B981 / #34D399) fills smoothly from the left edge to 72% and terminates at a crisp 3x28px incandescent luminous vertical handle bar, softly illuminating the inner glass cavity and casting a live matching ambient floor light pool beneath. Interior details stay ultra-minimal: a single linear fader icon on the left and a crisp tabular percentage readout (72%) on the right. Supports dragging anywhere along the capsule, mouse-wheel fine-tuning (0%–100%), subtle horizontal jelly-stretch feedback when pushing past the 0% or 100% bounds, and smooth spring double-click reset to 50%. Paired below with 4 pure monochrome dots (Emerald, Cyan, Violet, Amber).",
+  "description_zh": "无外框底板的一体式熏黑磨砂玻璃精密滑块胶囊（276×64px，全圆角），边缘带 1px 顶部折光亮边与深邃半透黑曜石质感。胶囊内部从左侧填充至 72%（默认）的纯翡翠激光绿（#10B981 / #34D399）丝绒体积光雾，末端衔接一道 3×28px 炽亮发光竖线推杆，轻柔照亮内壁并在正下方投射随数值实时明暗变化的翡翠环境光池。内部信息极度克制，仅保留左侧极简线性调节图标与右侧清晰等宽百分比读数（72%）。支持胶囊任意位置按住平滑拖拽、鼠标滚轮微调（0%–100%）、触及 0%/100% 边界时的横向果冻弹性拉伸反馈以及双击丝滑复位 50%；下方仅置 4 颗纯单色微点（Emerald / Cyan / Violet / Amber）。",
+  "tags": [
+    "slider",
+    "range",
+    "volume",
+    "dimmer",
+    "precision",
+    "glass",
+    "emerald",
+    "滑块",
+    "调节",
+    "胶囊",
+    "磨砂玻璃"
+  ],
+  "params": [
+    {
+      "name": "value",
+      "label": "Value",
+      "label_en": "Value",
+      "label_zh": "当前数值",
+      "type": "number",
+      "min": 0,
+      "max": 100,
+      "step": 1,
+      "default": 72
+    },
+    {
+      "name": "hue",
+      "label": "Light color",
+      "label_en": "Light color",
+      "label_zh": "光源纯色",
+      "type": "select",
+      "options": [
+        "emerald",
+        "cyan",
+        "violet",
+        "amber"
+      ],
+      "default": "emerald"
+    }
+  ],
+  "prompt": "Integrate the <pg-luminous-frosted-precision-slider> Web Component from Peng Let for a frameless 276x64px monolithic smoked frosted-glass slider capsule (999px radius) lit strictly by a pure monochrome velvety internal light ribbon (default Emerald Laser Green #10B981/#34D399, optional Cyan, Violet, Amber) filling to 72% and ending in a crisp 3x28px incandescent luminous vertical bar handle, with a live matching ambient floor glow pool beneath. Minimal interior displays only a linear fader icon on the left and tabular percentage (72%) on the right. Supports pointer/touch scrubbing anywhere across the capsule, mouse-wheel fine-tuning (0%–100%), elastic horizontal jelly-stretch feedback when pushing past 0% or 100%, and smooth spring double-click reset to 50%. Configure value (0–100) and hue attributes and listen for pg-slider-change events.",
+  "prompt_sections": {
+    "en": {
+      "goal": "Distill a continuous range slider into a frameless monolithic smoked frosted-glass capsule sculpture where velvety single-hue volumetric light fill, a razor-crisp 3x28px incandescent handle bar, and tactile boundary jelly-stretch carry the entire interaction.",
+      "layout": "296x176px open stage with zero outer card: a centered 276x64px pill-radius smoked frosted acrylic capsule (1px specular top edge, continuous pure monochrome internal light fill + 3x28px glowing vertical handle, left linear icon, right tabular % readout, live ambient floor light pool) paired below with only 4 pure monochrome dots.",
+      "states": "Defaults to 72% in Pure Emerald Laser Green (#10B981/#34D399); pointer dragging or wheel scrolling updates internal mist span, handle position, floor pool brightness, and percentage readout smoothly in real time (0%–100%); overscrolling or over-dragging past 0% or 100% stretches the capsule elastically along the horizontal axis; double-clicking glides smoothly back to 50%.",
+      "motion": "Instant 1:1 pointer scrubbing, elastic rubber-band horizontal jelly-stretch on 0%/100% boundary overscroll (320ms spring release), 360ms cubic-out smooth animated glide on double-click 50% reset, and full prefers-reduced-motion compliance."
+    },
+    "zh": {
+      "goal": "将连续数值滑块提纯为一体式熏黑磨砂玻璃光学雕塑，以单色丝绒体积光带、3×28px 炽亮竖线推杆与边界果冻拉伸反馈呈现极致纯净的高级操控手感。",
+      "layout": "296×176px 留白舞台零外框悬浮 276×64px 全圆角熏黑磨砂玻璃胶囊（1px 顶边折光高光、左侧填充纯色光雾 + 末端 3×28px 发光竖线推杆、左图标与右等宽百分比读数、底部随动环境光池），下方仅排布 4 颗纯单色切换点。",
+      "states": "默认纯翡翠激光绿（#10B981/#34D399）72%；任意位置按住拖拽或滚轮微调均实时线性驱动光带长度、底部环境光亮度与百分比读数（0%–100%）；拖至或滚至 0%/100% 边界时触发微妙的横向果冻弹性拉伸；双击丝滑缓动复位至 50%。",
+      "motion": "拖拽全程 1:1 丝滑跟手，0%/100% 边界过拉实时阻尼橡皮筋拉伸并 320ms 弹性回中，双击 50% 采用 360ms 缓动平滑滑移，完整遵循 prefers-reduced-motion。"
+    }
+  },
+  "use_cases": {
+    "en": [
+      "Master audio volume, display brightness, smart-home dimmer, and playback intensity controls",
+      "AI temperature, creativity, opacity, and zoom level precision sliders in modern web/app UIs",
+      "Frameless monolithic smoked-glass optical controls engineered for light and dark canvases"
+    ],
+    "zh": [
+      "音量调节、屏幕亮度、智能灯光调光与播放增益等高频连续数值控件",
+      "AI 参数温度、创意度、图层透明度或缩放比例的精密滑块胶囊",
+      "无底板一体式熏黑磨砂光学风格、在浅色与暗色画布均极具质感的交互滑块"
+    ]
+  }
+}

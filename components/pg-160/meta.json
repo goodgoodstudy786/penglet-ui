@@ -1,0 +1,84 @@
+{
+  "id": "pg-160",
+  "name": "Morphing AI Workspace Dock",
+  "name_en": "Morphing AI Workspace Dock",
+  "name_zh": "AI 多工具悬浮扩展坞",
+  "slug": "morphing-ai-workspace-dock",
+  "category": "Navigation",
+  "category_en": "Navigation",
+  "category_zh": "导航",
+  "categories": [
+    "navigation"
+  ],
+  "platforms": [
+    "web"
+  ],
+  "description": "Monolithic 308px smoked frosted-glass floating AI workspace dock (22px radius, 1px top specular refraction edge, completely transparent outer stage) anchoring three equal-width tool switchers at the base: Figma, Claude, and ChatGPT. A crisp solid pure-white capsule slider (14px radius) glides horizontally with spring physics between tabs, instantly illuminating the active brand icon in its signature monochrome hue while switching its label to charcoal (#111827). Defaults to an upward-expanded tray showing live recent items; switching between 3-row Figma (Sky Cyan #0EA5E9), 4-row Claude (Warm Terracotta Amber #D97757), and 4-row ChatGPT (Emerald Green #10B981) smoothly morphs the entire glass tray's height with spring damping while crossfading the strictly monochrome subsurface glow and ambient floor light pool. Hovering any row reveals a 1px frosted glass highlight bar, a gliding diagonal arrow (↗), and brightened pill micro-badges; clicking a row triggers a tactile confirmation pulse, while clicking the active tab or outside whitespace smoothly collapses the tray into the compact bottom bar.",
+  "description_en": "Monolithic 308px smoked frosted-glass floating AI workspace dock (22px radius, 1px top specular refraction edge, completely transparent outer stage) anchoring three equal-width tool switchers at the base: Figma, Claude, and ChatGPT. A crisp solid pure-white capsule slider (14px radius) glides horizontally with spring physics between tabs, instantly illuminating the active brand icon in its signature monochrome hue while switching its label to charcoal (#111827). Defaults to an upward-expanded tray showing live recent items; switching between 3-row Figma (Sky Cyan #0EA5E9), 4-row Claude (Warm Terracotta Amber #D97757), and 4-row ChatGPT (Emerald Green #10B981) smoothly morphs the entire glass tray's height with spring damping while crossfading the strictly monochrome subsurface glow and ambient floor light pool. Hovering any row reveals a 1px frosted glass highlight bar, a gliding diagonal arrow (↗), and brightened pill micro-badges; clicking a row triggers a tactile confirmation pulse, while clicking the active tab or outside whitespace smoothly collapses the tray into the compact bottom bar.",
+  "description_zh": "宽 308px 的一体化熏黑半透磨砂玻璃悬浮扩展坞（22px 圆角，顶部 1px 折光亮边，完全透明舞台自适应浅/暗画廊底色）。底部常驻 Figma、Claude、ChatGPT 三项等距切换条，选中态由一枚纯白实体胶囊滑块（14px 圆角）以弹簧阻尼横向丝滑滑动，瞬间点亮对应品牌单色图标并将文字切为深炭色（#111827）。默认向上展开呈现丰富层次：在 3 行的 Figma（天青蓝 #0EA5E9 底光）、4 行的 Claude（暖陶琥珀 #D97757 底光）与 4 行的 ChatGPT（翡翠绿 #10B981 底光）之间切换时，整块玻璃托盘高度随内容带阻尼流体伸缩，次表面光雾与底部环境光池同步纯单色渐变联动。列表行悬停浮现 1px 磨砂高亮条、轻盈淡入右上箭头 ↗ 并提亮微标，点击触发确认微脉冲；再次点击已选中 Tab 或外部空白处平滑收拢为底部紧凑胶囊。",
+  "tags": [
+    "navigation",
+    "dock",
+    "ai",
+    "workspace",
+    "morphing",
+    "glass",
+    "switcher",
+    "figma",
+    "claude",
+    "chatgpt",
+    "扩展坞",
+    "磨砂玻璃",
+    "悬浮导航"
+  ],
+  "params": [
+    {
+      "name": "activeTab",
+      "label": "Active workspace",
+      "label_en": "Active workspace",
+      "label_zh": "当前工作区",
+      "type": "select",
+      "options": [
+        "figma",
+        "claude",
+        "chatgpt"
+      ],
+      "default": "figma"
+    },
+    {
+      "name": "expanded",
+      "label": "Expanded tray",
+      "label_en": "Expanded tray",
+      "label_zh": "展开面板",
+      "type": "boolean",
+      "default": true
+    }
+  ],
+  "prompt": "Integrate the <pg-morphing-ai-workspace-dock> Web Component from Peng Let for a zero-dependency Shadow DOM 308px smoked frosted-glass floating AI workspace dock (22px radius, 1px specular top rim, transparent outer stage) with three bottom tool switchers (Figma, Claude, ChatGPT) and a spring-gliding solid pure-white active capsule slider (14px radius, #111827 active text). Switches smoothly between 3-row Figma (#0EA5E9 Sky Cyan monochrome underglow), 4-row Claude (#D97757 Warm Terracotta Amber), and 4-row ChatGPT (#10B981 Emerald Green) with damped height morphing, directional crossfading rows, 1px glass hover highlights with gliding ↗ arrows, row-click confirmation micro-pulses, and smooth collapse/expand via clicking the active tab or outside whitespace. Configure activeTab ('figma' | 'claude' | 'chatgpt') and expanded ('true' | 'false'), and listen for pg-dock-change, pg-dock-item-select, and pg-param-change events.",
+  "prompt_sections": {
+    "en": {
+      "goal": "Unify multi-tool AI and design workflows into a monolithic smoked frosted-glass dock whose tray height, pure-white spring pill slider, and monochrome subsurface underglow morph seamlessly across Figma, Claude, and ChatGPT.",
+      "layout": "336x286px completely transparent bottom-anchored stage suspending a 308px smoked obsidian frosted-glass capsule (22px radius, 1px top specular bevel, monochrome ambient floor light pool) split into a dynamically height-morphing upper workspace tray and a persistent 3-column bottom switcher rail with a 14px-radius solid white active pill.",
+      "states": "Defaults to expanded=true on Figma (3 compact rows with Prototype/Library micro-badges and Sky Cyan #0EA5E9 underglow); switching to Claude (4 rows with category pills & tabular timestamps, #D97757) or ChatGPT (4 rows with month metadata, #10B981) expands tray height smoothly; clicking the active tab, pressing Escape, or clicking outside whitespace collapses the tray into a sleek 52px bottom dock pill.",
+      "motion": "Spring-damped cubic-bezier(0.28, 1.16, 0.36, 1) drives the 380ms horizontal white pill glide, cubic-bezier(0.26, 1.12, 0.34, 1) drives 420ms upward height morphing (with interpolate-size progressive enhancement and exact pixel interpolation fallback), 420ms GPU-composited monochrome subsurface glow crossfades, 180ms glass hover bar + ↗ arrow reveal, and 360ms row confirmation micro-pulse; honors prefers-reduced-motion."
+    },
+    "zh": {
+      "goal": "将 Figma、Claude 与 ChatGPT 多工具快捷入口凝练为一体化熏黑磨砂玻璃悬浮扩展坞，以纯白弹簧滑块、流体高度变形与纯单色次表面底光带来丝滑高效的跨工具导航体验。",
+      "layout": "336×286px 完全透明底对齐舞台，居中悬浮 308px 宽、22px 圆角熏黑磨砂玻璃胶囊（1px 顶部折光亮边、底部柔和单色环境光池），上方为动态伸缩的工作区列表托盘，下方为 3 等分常驻工具切换条与 14px 圆角纯白实体滑块。",
+      "states": "默认展开（expanded=true）并激活 Figma（天青蓝 #0EA5E9，3 行紧凑布局带 Prototype/Library 微标）；切至 Claude（暖陶琥珀 #D97757，4 行带分类微标与等宽时间戳）或 ChatGPT（翡翠绿 #10B981，4 行带月份元数据）时托盘平滑向上撑高；点击当前激活 Tab、按 Esc 或点击外部空白处折叠为 52px 底部紧凑胶囊。",
+      "motion": "380ms cubic-bezier(0.28, 1.16, 0.36, 1) 弹簧滑块横移、420ms cubic-bezier(0.26, 1.12, 0.34, 1) 托盘高度阻尼伸缩（兼容 interpolate-size 与精确像素插值）、420ms 单色次表面光雾平滑变色、180ms 列表行磨砂高亮与 ↗ 箭头浮现及 360ms 点击确认微脉冲；完整遵循 prefers-reduced-motion。"
+    }
+  },
+  "use_cases": {
+    "en": [
+      "Floating bottom command docks inside web workspaces uniting design files, AI coding threads, and ideation chats",
+      "Multi-agent or multi-model browser companion launchers requiring crisp visual context switching without cluttering the viewport",
+      "Desktop web app quick-jump navigation shelves showcasing tactile height-morphing dark glass surfaces on light or dark themes"
+    ],
+    "zh": [
+      "Web 创作与研发工作台底部悬浮扩展坞，一键聚合设计稿、AI 对话与灵感记录",
+      "多模型 / 多工具 AI 浏览器插件或伴随式面板的高质感快速切换入口",
+      "在浅色与暗色网页背景上均可无缝悬浮的高级熏黑磨砂玻璃流体导航组件"
+    ]
+  }
+}

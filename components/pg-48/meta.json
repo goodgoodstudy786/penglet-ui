@@ -1,0 +1,104 @@
+{
+  "id": "pg-48",
+  "name": "Liquid Glass Tab Bar",
+  "name_en": "Liquid Glass Tab Bar",
+  "name_zh": "液态玻璃移动端导航栏",
+  "slug": "liquid-glass-tab-bar",
+  "category": "Navigation",
+  "category_en": "Navigation",
+  "category_zh": "导航",
+  "categories": [
+    "navigation"
+  ],
+  "platforms": [
+    "app"
+  ],
+  "description": "iOS liquid-glass floating 58px mobile navigation capsule with a spring-gliding optical refraction lens across 4 minimal icon tabs and a detached 58px circular AI starlight orb.",
+  "description_en": "iOS liquid-glass floating 58px mobile navigation capsule with a spring-gliding optical refraction lens across 4 minimal icon tabs and a detached 58px circular AI starlight orb.",
+  "description_zh": "对标 iOS 液态玻璃质感的 58px 悬浮移动端底部导航栏：高通透磨砂玻璃胶囊配顶部 1px 高光折射边，内嵌 4 枚线性图标标签与带轻微放大折射的弹簧玻璃滑块；右侧 10px 独立悬浮 58px 液态玻璃 AI 快捷圆钮，点击触发磁吸下沉与星光微旋。",
+  "tags": [
+    "mobile",
+    "ios",
+    "liquid-glass",
+    "tab-bar",
+    "navigation",
+    "spring",
+    "ai",
+    "dock"
+  ],
+  "params": [
+    {
+      "name": "active",
+      "label": "Active tab",
+      "label_en": "Active tab",
+      "label_zh": "当前活跃 Tab",
+      "type": "select",
+      "options": [
+        "home",
+        "explore",
+        "saved",
+        "profile"
+      ],
+      "default": "home"
+    },
+    {
+      "name": "translucency",
+      "label": "Glass translucency",
+      "label_en": "Glass translucency",
+      "label_zh": "玻璃通透度",
+      "type": "number",
+      "min": 0.2,
+      "max": 0.95,
+      "step": 0.05,
+      "default": 0.72
+    },
+    {
+      "name": "show-ai",
+      "label": "Show AI orb",
+      "label_en": "Show AI orb",
+      "label_zh": "独立 AI 圆钮显示",
+      "type": "boolean",
+      "default": true
+    },
+    {
+      "name": "accent",
+      "label": "Accent color",
+      "label_en": "Accent color",
+      "label_zh": "强调色",
+      "type": "select",
+      "options": [
+        "Amber",
+        "Ink",
+        "Emerald"
+      ],
+      "default": "Amber"
+    }
+  ],
+  "prompt": "Integrate the <pg-liquid-glass-tab-bar> Web Component from Penglet for an iOS-inspired floating liquid glass mobile tab bar with a spring refraction lens and detached circular AI quick-action button. Load component.js as an ES module with zero dependencies. Configure active (home/explore/saved/profile), translucency (0.2-0.95), show-ai, and accent (Amber/Ink/Emerald) attributes, and listen to pg-tab-change and pg-ai-action events.",
+  "prompt_sections": {
+    "en": {
+      "goal": "Deliver a translucent, sculpted mobile navigation bar inspired by iOS liquid glass where optical refraction, specular top edges, and spring physics replace heavy flat bottom bars.",
+      "layout": "Floating directly on the stage with zero outer box: a 58px translucent backdrop-blur capsule (1px bright specular top rim, subtle ambient floor wash) containing 4 equal linear-icon tabs (Home, Explore, Saved, Profile) and an inner sliding optical lens pill, paired 10px to the right with a detached 58px circular liquid-glass AI orb housing a centered 4-point star icon over a subtle warm inner glow.",
+      "states": "Selecting any tab glides the elevated optical lens into place while brightening and lifting the target icon in the active accent (Amber, Ink, or Emerald). Toggling show-ai smoothly collapses or restores the detached AI orb; clicking the AI orb triggers a magnetic press, expanding glass ring ripple, and 90-degree starlight twirl.",
+      "motion": "280ms cubic-bezier(0.34, 1.38, 0.64, 1) spring-overshoot optical lens translation paired with a 280ms scaleX(1.09) scaleY(0.94) refraction stretch, 280ms cubic-bezier(0.34, 1.56, 0.64, 1) icon micro-lift scale(1.08), 260ms AI slot width/scale collapse, 180ms scale(0.9) magnetic orb press, 420ms starlight rotation + 440ms glass ripple, and full prefers-reduced-motion support."
+    },
+    "zh": {
+      "goal": "打造对标 iOS 液态玻璃美学的悬浮式移动端底部导航栏，以高通透磨砂折射、顶部 1px 亮白高光边与真实弹簧滑块替代传统厚重底栏。",
+      "layout": "直接悬浮于无边框微点阵展台之上：主体为 58px 高通透液态玻璃胶囊（backdrop-filter + 顶部高光折射边 + 柔和落地光影），内含 4 枚等分极简线性图标标签（Home / Explore / Saved / Profile）与内置光学折射滑块；右侧间隔 10px 独立悬浮一枚 58px 圆形液态玻璃 AI 快捷圆钮，中心嵌 ✦ 图标与微弱内核光晕。",
+      "states": "点击任意 Tab 时光学滑块丝滑切入目标位，激活图标微弹并点亮当前强调色（Amber / Ink / Emerald）；支持实时调节玻璃通透度与开关右侧 AI 圆钮；点击 AI 圆钮触发磁吸下沉、玻璃环波纹扩散与星光微旋反馈。",
+      "motion": "光学玻璃滑块位移 280ms cubic-bezier(0.34, 1.38, 0.64, 1) 伴随 280ms scaleX(1.09) scaleY(0.94) 折射微形变，激活图标 280ms cubic-bezier(0.34, 1.56, 0.64, 1) 微弹 scale(1.08)，AI 圆钮显隐 260ms，按压下沉 180ms scale(0.9)，星光微旋 420ms 配 440ms 波纹扩散，完整遵循 prefers-reduced-motion。"
+    }
+  },
+  "use_cases": {
+    "en": [
+      "iOS-style mobile web apps and PWAs featuring a floating bottom tab bar with a dedicated AI assistant trigger",
+      "Creative consumer apps replacing opaque bottom bars with translucent optical glass docks",
+      "Touch-first prototypes showcasing tactile spring tab indicators and spatial depth"
+    ],
+    "zh": [
+      "对标 iOS 液态玻璃风格的移动端 App 与 PWA 底部悬浮导航栏",
+      "将核心导航与独立 AI 快捷入口物理区隔的消费级 AI 应用底栏",
+      "强调光学折射质感与物理弹簧跟手反馈的移动端交互原型"
+    ]
+  }
+}

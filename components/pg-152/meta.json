@@ -1,0 +1,83 @@
+{
+  "id": "pg-152",
+  "name": "Luminous Frosted Notification Stack",
+  "name_en": "Luminous Frosted Notification Stack",
+  "name_zh": "浮光叠层呼吸通知栈",
+  "slug": "luminous-frosted-notification-stack",
+  "category": "Feedback",
+  "category_en": "Feedback",
+  "category_zh": "弹窗反馈",
+  "categories": [
+    "feedback"
+  ],
+  "platforms": [
+    "app"
+  ],
+  "description": "Three tiered smoked frosted-glass notification cards (284x68px, 20px radius) floating in a 3-layer optical depth stack (scale 1.0 / 0.92 / 0.84) with velvety pure single-hue subsurface luminescence spilling gently across the bottom-right corner and bottom edge (default Electric Violet #8B5CF6 / #A855F7, zero multi-color gradients). Each card stays ultra-minimal and airy: 1 glowing frosted micro-emblem, 1 crisp single-line title (Payment received · $240, Alex replied to design, Deploy v3.2 live), and a minimal timestamp. Tap the stack to spring all cards open into 3 separated floating glass bars and tap empty space or the top Collapse pill to fold them back; drag the front card (or any expanded card) left or right past threshold to fling it away with elastic momentum as rear cards glide smoothly forward, revealing a luminous + Restore capsule once all 3 are cleared. Includes 4 pure monochrome dots beneath (Violet, Rose, Cyan, Amber).",
+  "description_en": "Three tiered smoked frosted-glass notification cards (284x68px, 20px radius) floating in a 3-layer optical depth stack (scale 1.0 / 0.92 / 0.84) with velvety pure single-hue subsurface luminescence spilling gently across the bottom-right corner and bottom edge (default Electric Violet #8B5CF6 / #A855F7, zero multi-color gradients). Each card stays ultra-minimal and airy: 1 glowing frosted micro-emblem, 1 crisp single-line title (Payment received · $240, Alex replied to design, Deploy v3.2 live), and a minimal timestamp. Tap the stack to spring all cards open into 3 separated floating glass bars and tap empty space or the top Collapse pill to fold them back; drag the front card (or any expanded card) left or right past threshold to fling it away with elastic momentum as rear cards glide smoothly forward, revealing a luminous + Restore capsule once all 3 are cleared. Includes 4 pure monochrome dots beneath (Violet, Rose, Cyan, Amber).",
+  "description_zh": "3 张前后叠放的熏黑半透磨砂玻璃通知条（284×68px，20px 圆角），默认前排居中清晰、后两排按阶梯缩放（0.92 / 0.84）与纵向错位透出真实空间景深。卡片右下角与底边泛起柔和呼吸的单一纯色丝绒次表面溢光（默认纯电光紫 #8B5CF6 / #A855F7），每张卡片内部极度克制留白，仅保留 1 枚发光微圆标 + 1 行简洁主标题（Payment received · $240 / Alex replied to design / Deploy v3.2 live）+ 极简时间。点击叠卡以 iOS 弹簧物理丝滑纵向展开为 3 张独立悬浮光卡，点击空白或顶部 Collapse 胶囊平滑收拢；按住卡片左右真实拖拽超过阈值可带弹性惯性飞出消散、后排丝滑顶上，3 张全清后出现极简发光 + Restore 胶囊一键复原；底部仅置 4 颗纯单色切换点（Violet / Rose / Cyan / Amber）。",
+  "tags": [
+    "notification",
+    "stack",
+    "toast",
+    "swipe",
+    "glass",
+    "cards",
+    "violet",
+    "通知",
+    "叠卡",
+    "滑动",
+    "磨砂玻璃"
+  ],
+  "params": [
+    {
+      "name": "expanded",
+      "label": "Expanded stack",
+      "label_en": "Expanded stack",
+      "label_zh": "展开/叠放状态",
+      "type": "boolean",
+      "default": false
+    },
+    {
+      "name": "hue",
+      "label": "Light color",
+      "label_en": "Light color",
+      "label_zh": "光源纯色",
+      "type": "select",
+      "options": [
+        "violet",
+        "rose",
+        "cyan",
+        "amber"
+      ],
+      "default": "violet"
+    }
+  ],
+  "prompt": "Integrate the <pg-luminous-frosted-notification-stack> Web Component from Peng Let for a 3-tier smoked frosted-glass notification stack (284x68px cards, 20px radius, 1.0 / 0.92 / 0.84 depth scales) lit strictly by velvety single-hue bottom-right subsurface illumination (default Electric Violet #8B5CF6/#A855F7, optional Rose, Cyan, Amber). Each minimal card holds only a luminous circular icon emblem, 1 crisp headline (Payment received · $240, Alex replied to design, Deploy v3.2 live), and a minimal timestamp. Clicking toggles spring-animated vertical expansion/collapse (also collapsible via backdrop or top Collapse pill); dragging left or right past threshold flings cards away with natural tilt and elastic momentum while promoting rear cards smoothly, revealing a glowing + Restore pill once empty. Configure expanded and hue attributes and listen for pg-stack-toggle, pg-stack-dismiss, and pg-stack-restore events.",
+  "prompt_sections": {
+    "en": {
+      "goal": "Craft an airy, iOS-inspired smoked frosted-glass notification stack where tiered depth, breathing velvety monochrome subsurface light, spring expansion, and genuine swipe-to-dismiss gestures shine without visual clutter.",
+      "layout": "312x278px spacious stage housing a 284x222px interactive stack field (3 smoked glass cards at 284x68px, 20px radius, 1px top specular rim, bottom-right single-hue subsurface bleed, ambient floor glow pool), a discreet Collapse pill visible only while expanded, a centered glowing + Restore pill when cleared, and 4 pure monochrome dots underneath.",
+      "states": "Defaults collapsed (expanded=false) in pure Electric Violet (#8B5CF6/#A855F7) with rear cards scaled 0.92 and 0.84; tapping springs open 3 separate floating cards; dragging horizontally tilts and fades the pulled card while promoting rear cards live, flinging it away past 72px; clearing all 3 reveals + Restore to spring all cards back.",
+      "motion": "420ms cubic-bezier(0.28, 1.24, 0.36, 1) spring vertical stack expansion and promotion, 1:1 pointer swipe tracking with real-time tilt and rear-card interpolation, 300ms elastic fling-out dismissal, 4.2s subtle idle subsurface light breath, and full prefers-reduced-motion compliance."
+    },
+    "zh": {
+      "goal": "打造轻盈通透的 iOS 风格熏黑磨砂玻璃叠层通知栈，以三阶景深缩放、柔和呼吸的单一纯色丝绒次表面溢光、弹簧展开收拢与真实左右滑走交互呈现极致留白美学。",
+      "layout": "312×278px 充裕留白舞台内置 284×222px 叠卡交互区（3 张 284×68px、20px 圆角熏黑磨砂光卡，1px 顶边折光高光与右下角单色丝绒溢光，配底部柔光池），展开时顶部淡现极简 Collapse 收拢胶囊，全滑走后居中呈现发光 + Restore 胶囊，底部仅置 4 颗纯单色微点。",
+      "states": "默认纯电光紫（#8B5CF6/#A855F7）叠放态（前排 1.0，后排 0.92 / 0.84）；点击平滑弹簧展开为 3 张独立悬浮卡，点击空白或顶部收拢键优雅合拢；左右拖拽卡片实时倾斜淡出并带动后排轻微上浮，超过 72px 弹性飞出消散，全清后可点击 + Restore 一键复原。",
+      "motion": "420ms cubic-bezier(0.28, 1.24, 0.36, 1) 弹簧物理展开与递补位移动效，1:1 拖拽跟手与后排景深联动，300ms 惯性飞出消散，4.2s 轻柔次表面呼吸光韵，完整适配 prefers-reduced-motion。"
+    }
+  },
+  "use_cases": {
+    "en": [
+      "Mobile lock-screen, activity feed, and inbox alert stacks with swipe-to-dismiss gestures",
+      "Consumer fintech, messaging, and developer deployment live notification drawers",
+      "Minimal frosted-glass optical stack components built for light and dark app canvases"
+    ],
+    "zh": [
+      "移动端锁屏消息堆叠、收件箱实时提醒与手势滑动清理交互",
+      "金融到账通知、协作评论与发布动态的高质感悬浮通知栈",
+      "极简熏黑磨砂浮光美学、在浅色与暗色舞台均具通透层次的反馈组件"
+    ]
+  }
+}

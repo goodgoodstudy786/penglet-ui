@@ -1,0 +1,86 @@
+{
+  "id": "pg-158",
+  "name": "Mechanical Camera Iris Shutter",
+  "name_en": "Mechanical Camera Iris Shutter",
+  "name_zh": "3D 机械镜头光圈快门揭示器",
+  "slug": "mechanical-camera-iris-shutter",
+  "category": "Toggles",
+  "category_en": "Toggles",
+  "category_zh": "开关滑块",
+  "categories": [
+    "controls"
+  ],
+  "platforms": [
+    "web",
+    "app"
+  ],
+  "description": "Precision 168px industrial camera lens iris shutter rendered on a high-DPR Canvas (DPR >= 2), combining a rotating 72-tooth knurled metallic focus barrel (Leica Gunmetal Dark or Vintage Silver Chrome), engraved f/1.4 · f/2.8 · f/8 · f/16 micro-scale, and an iconic Leica Red (#EF4444) alignment dot. Inside, 8 mathematically cyclic overlapping matte-charcoal titanium iris blades with chamfered metallic specular rims and layered cast shadows default to a sculptural half-open f/4.0 (45%) octagonal aperture—revealing a glowing deep cobalt-amber optical prism vault and KEY · 94A2 badge beneath coated glass. Click the shutter to snap smoothly between wide-open f/1.4 (full reveal) and tightly sealed f/16 (8-blade metallic vortex), or drag rotationally around the knurled ring / scroll the mouse wheel for stepless aperture control synced with a compact live f-stop capsule below (f/4.0 · 45% Open).",
+  "description_en": "Precision 168px industrial camera lens iris shutter rendered on a high-DPR Canvas (DPR >= 2), combining a rotating 72-tooth knurled metallic focus barrel (Leica Gunmetal Dark or Vintage Silver Chrome), engraved f/1.4 · f/2.8 · f/8 · f/16 micro-scale, and an iconic Leica Red (#EF4444) alignment dot. Inside, 8 mathematically cyclic overlapping matte-charcoal titanium iris blades with chamfered metallic specular rims and layered cast shadows default to a sculptural half-open f/4.0 (45%) octagonal aperture—revealing a glowing deep cobalt-amber optical prism vault and KEY · 94A2 badge beneath coated glass. Click the shutter to snap smoothly between wide-open f/1.4 (full reveal) and tightly sealed f/16 (8-blade metallic vortex), or drag rotationally around the knurled ring / scroll the mouse wheel for stepless aperture control synced with a compact live f-stop capsule below (f/4.0 · 45% Open).",
+  "description_zh": "直径 168px 的精密工业风相机镜头光圈实体组件（高 DPR ≥ 2× Canvas 几何渲染）：外圈为带 72 齿旋转滚花的哑光枪灰 / 复古银铬金属对焦环，刻有极细 f/1.4 · f/2.8 · f/8 · f/16 精密微标与标志性徕卡正红（#EF4444）对准红点。内部由 8 片真实循环叠压咬合的哑光炭黑金属光圈叶片组成（带倒角金属高光与层次阴影），默认停在 f/4.0（45%）半开八边形孔径，既呈现绝美机械叶片几何，又可窥见内部温润深蓝与琥珀色光学加密核（KEY · 94A2）。点击快门以利落阻尼全开至 f/1.4 完整揭示或迅速闭合锁死至 f/16 八叶旋涡；支持按住外圈旋转拖拽与滚轮无级调节光圈开合，下方紧凑胶囊实时跳动光圈档位（f/4.0 · 45% Open）。",
+  "tags": [
+    "iris",
+    "shutter",
+    "aperture",
+    "camera",
+    "lens",
+    "leica",
+    "mechanical",
+    "reveal",
+    "光圈",
+    "快门",
+    "镜头",
+    "机械"
+  ],
+  "params": [
+    {
+      "name": "aperture",
+      "label": "Aperture open (%)",
+      "label_en": "Aperture open (%)",
+      "label_zh": "光圈开合度",
+      "type": "number",
+      "min": 0,
+      "max": 100,
+      "step": 1,
+      "default": 45
+    },
+    {
+      "name": "finish",
+      "label": "Lens finish",
+      "label_en": "Lens finish",
+      "label_zh": "镜头材质风格",
+      "type": "select",
+      "options": [
+        "leica-dark",
+        "silver-chrome"
+      ],
+      "default": "leica-dark"
+    }
+  ],
+  "prompt": "Integrate the <pg-mechanical-camera-iris-shutter> Web Component from Peng Let for a 168px high-DPR Canvas (DPR >= 2) industrial camera iris shutter with a rotating 72-tooth knurled metallic barrel (leica-dark gunmetal or silver-chrome vintage finish), engraved f/1.4 · f/2.8 · f/8 · f/16 aperture micro-scale, and Leica Red (#EF4444) alignment dot. Features 8 mathematically cyclic overlapping chamfered charcoal-titanium iris blades defaulting to half-open f/4.0 (45%) to unveil a deep sapphire-amber optical prism core and KEY · 94A2 badge inside. Clicking snaps smoothly between f/1.4 wide-open reveal and f/16 sealed 8-blade vortex; rotational ring dragging or mouse-wheel scrolling offers stepless aperture control synced with a compact live f-stop pill below. Configure aperture (0–100) and finish ('leica-dark' | 'silver-chrome') attributes and listen for pg-iris-change events.",
+  "prompt_sections": {
+    "en": {
+      "goal": "Craft a tactile Leica-inspired 8-blade mechanical camera iris reveal control where true cyclic overlapping metallic blades, a rotating knurled focus barrel, and an illuminated cobalt-amber prism core elevate secret reveal or aperture tuning into physical hardware.",
+      "layout": "248x226px clean stage centering a 184x184px high-DPR Canvas rendering a 168px diameter lens barrel (72-tooth rotating knurled outer ring, engraved f/1.4–f/16 collar with Leica Red alignment dot, coated optical chamber housing 8 cyclic overlapping iris blades over a KEY · 94A2 prism core), paired below with a single compact f-stop telemetry capsule.",
+      "states": "Defaults at 45% (f/4.0 · 45% Open) in Leica Gunmetal Dark (switchable to Vintage Silver Chrome); clicking snaps with crisp shutter damping to 100% (f/1.4 · Wide Open) revealing the full KEY · 94A2 badge or seals tightly to 0% (f/16 · Locked) as an 8-blade metallic vortex; rotary ring drag or wheel scroll tunes aperture steplessly from 0% to 100%.",
+      "motion": "60fps high-DPR Canvas (Math.max(devicePixelRatio, 2)) with crisp cubic-bezier(0.22, 1, 0.36, 1) 290ms mechanical shutter damping on click, real-time angular pointer tracking around the barrel center on drag, synchronized 72-tooth knurl rotation, and full prefers-reduced-motion compliance."
+    },
+    "zh": {
+      "goal": "打造致敬徕卡光学机械的 8 叶片光圈快门揭示器，通过真实循环咬合金属叶片、旋转滚花对焦环与内部蓝琥珀棱镜加密核，将隐私揭示与参数调节升华为精密实体镜头交互。",
+      "layout": "248×226px 纯净舞台居中呈现 184×184px 高 DPR Canvas 绘制的 168px 相机镜头（72 齿旋转滚花外环、f/1.4–f/16 微刻刻度与徕卡红点、镀膜镜腔内 8 片叠压光圈叶与 KEY · 94A2 棱镜核），下方仅配一枚紧凑光圈档位状态胶囊。",
+      "states": "默认徕卡枪灰（可切银色复古）停在 45%（f/4.0 · 45% Open）半开态；点击以干脆机械快门阻尼全开至 100%（f/1.4 · Wide Open）完整揭示或锁死至 0%（f/16 · Locked）八叶旋涡；按住外圈旋转拖拽或滚轮滚动可无级控制开合度。",
+      "motion": "高 DPR Canvas（Math.max(devicePixelRatio, 2)）60fps 绘制，点击执行 290ms cubic-bezier(0.22, 1, 0.36, 1) 干脆快门缓动，外圈拖拽实时追踪极角变化并同步旋转 72 齿滚花环，完整遵循 prefers-reduced-motion。"
+    }
+  },
+  "use_cases": {
+    "en": [
+      "API key, recovery phrase, and confidential credential click-to-reveal security vaults",
+      "Photography aperture, exposure, AI creativity, or depth-of-field rotary hardware dials",
+      "Industrial Leica-style tactile controls engineered for both light and dark galleries"
+    ],
+    "zh": [
+      "API 密钥、验证码或隐私凭证的点击/旋转机械光圈揭示锁",
+      "影像景深、曝光参数或专业创作软件的精密旋转光圈调节器",
+      "徕卡工业风实体镜头材质、在浅色与暗色展馆均极具冲击力的交互控件"
+    ]
+  }
+}

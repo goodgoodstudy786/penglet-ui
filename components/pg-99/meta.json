@@ -1,0 +1,102 @@
+{
+  "id": "pg-99",
+  "name": "Solar Yellow Weather Card",
+  "name_en": "Solar Yellow Weather Card",
+  "name_zh": "明黄阳光动态天气卡",
+  "slug": "solar-yellow-weather-card",
+  "category": "Cards",
+  "category_en": "Cards",
+  "category_zh": "卡片",
+  "categories": [
+    "cards"
+  ],
+  "platforms": [
+    "app"
+  ],
+  "description": "High-luminance 268x244px Radiant Solar Yellow (#FDE047 -> #F59E0B -> #FFFBEB) colored gradient glass weather card (not a dark card) with oblique glass specular sheen and warm ambient shadow. A 60fps DPR sky Canvas floats a 3D radiant sun sphere with breathing halos and translucent frosted white clouds reacting to pointer parallax; foreground displays crisp 'Tokyo', rolling '26°' + 'Sunny · UV 6', and three minimalist weather mood dots smoothly morphing over 480ms between Sunny Yellow, Coral Sunset (21°), and Mint Breeze (18°) with gentle Web Audio wind chimes.",
+  "description_en": "High-luminance 268x244px Radiant Solar Yellow (#FDE047 -> #F59E0B -> #FFFBEB) colored gradient glass weather card (not a dark card) with oblique glass specular sheen and warm ambient shadow. A 60fps DPR sky Canvas floats a 3D radiant sun sphere with breathing halos and translucent frosted white clouds reacting to pointer parallax; foreground displays crisp 'Tokyo', rolling '26°' + 'Sunny · UV 6', and three minimalist weather mood dots smoothly morphing over 480ms between Sunny Yellow, Coral Sunset (21°), and Mint Breeze (18°) with gentle Web Audio wind chimes.",
+  "description_zh": "268×244px 高明度明亮向日葵暖黄彩色渐变玻璃天气卡（#FDE047 → #F59E0B → #FFFBEB，绝非黑底卡，带斜向镜面高光与柔和暖黄底投影）：背景高清 Canvas 实时渲染右上方散发呼吸光晕的立体太阳光球与 3 朵半透明磨砂白柔云缓慢漂移，支持鼠标视差位移；前景清晰排布 Tokyo、大号温度 26° + Sunny · UV 6 及右下角 3 枚极简天气氛围快切微点，480ms 平滑过渡明黄晴空 / 珊瑚粉霞（21°）/ 薄荷清风（18°）并伴柔和 Web Audio 风铃微音。",
+  "tags": [
+    "weather",
+    "solar",
+    "yellow",
+    "card",
+    "glass",
+    "parallax",
+    "sun",
+    "clouds",
+    "bright",
+    "canvas",
+    "audio"
+  ],
+  "params": [
+    {
+      "name": "weather",
+      "label": "Weather mood",
+      "label_en": "Weather mood",
+      "label_zh": "天气氛围",
+      "type": "select",
+      "options": [
+        "sunny",
+        "sunset",
+        "breeze"
+      ],
+      "default": "sunny"
+    },
+    {
+      "name": "unit",
+      "label": "Temperature unit",
+      "label_en": "Temperature unit",
+      "label_zh": "温度单位",
+      "type": "select",
+      "options": [
+        "C",
+        "F"
+      ],
+      "default": "C"
+    },
+    {
+      "name": "parallax",
+      "label": "Pointer parallax",
+      "label_en": "Pointer parallax",
+      "label_zh": "光景视差开关",
+      "type": "boolean",
+      "default": true
+    },
+    {
+      "name": "sound",
+      "label": "Wind chime",
+      "label_en": "Wind chime",
+      "label_zh": "风铃提示微音",
+      "type": "boolean",
+      "default": false
+    }
+  ],
+  "prompt": "Integrate the <pg-solar-yellow-weather-card> Web Component from Penglet for a high-luminance 268x244px Radiant Solar Yellow (#FDE047 -> #F59E0B) colored gradient glass weather card with oblique glass sheen and warm ambient drop shadow. Backed by a 60fps DPR sky Canvas rendering a 3D glowing sun orb with breathing halos and drifting frosted white clouds with pointer parallax; foreground pairs 'Tokyo', rolling '26°' + 'Sunny · UV 6', and three minimalist mood dots transitioning smoothly over 480ms between sunny (Radiant Yellow, 26°C), sunset (Coral Dusk, 21°C), and breeze (Mint Sky, 18°C) with C/F toggle and muted-by-default Web Audio wind chimes. Configure weather (sunny/sunset/breeze), unit (C/F), parallax (default true), and sound, and listen to pg-weather-change events.",
+  "prompt_sections": {
+    "en": {
+      "goal": "Brighten modern interfaces with a sunlit high-luminance colored glass weather card where a 3D glowing sun and frosted clouds drift with pointer parallax and shift seamlessly across sunny yellow, coral dusk, and mint breeze.",
+      "layout": "268x244px high-luminance gradient glass card (26px radius, oblique specular glass sheen, crisp white inner hairline, color-matched soft drop shadow) backed by a full-bleed DPR sky Canvas; top-left shows 'Tokyo', top-right holds a frosted 24px mute toggle, bottom-left renders a large tabular temperature ('26°') and condition ('Sunny · UV 6'), and bottom-right clusters three circular weather mood buttons.",
+      "states": "Defaults to weather=sunny (Radiant Solar Yellow #FDE047 -> #F59E0B, 26°C, dark warm espresso ink for sharp contrast) with parallax enabled and sound muted; clicking the card or mood dots morphs across sunny (26°C), sunset (Coral Pink-Orange, 21°C, crisp white ink), and breeze (Mint-Aqua Sky, 18°C); unit toggles cleanly between Celsius and Fahrenheit.",
+      "motion": "60fps requestAnimationFrame smoothly interpolates sky palette RGB over ~480ms, rolls temperature readouts continuously, breathes concentric sun halos, drifts 3 depth-layered frosted white clouds horizontally, and eases pointer parallax offsets (+/-10px sun, +/-16px foreground clouds); weather switches emit a delicate 320ms pentatonic Web Audio wind chime when unmuted; prefers-reduced-motion disables drift and parallax cleanly."
+    },
+    "zh": {
+      "goal": "以装满阳光的高明度向日葵明黄玻璃天气卡彻底提亮界面，立体光球与磨砂柔云随鼠标产生轻盈视差，轻点即可在晴空明黄、珊瑚粉霞与薄荷清风间丝滑切换天色。",
+      "layout": "268×244px 高明度彩色渐变玻璃卡片（26px radius、斜向玻璃镜面高光、清透白描边与柔和暖色底投影），全幅高 DPR Canvas 渲染右上方立体太阳光球与 3 朵分层磨砂白柔云；左上排布 Tokyo，右上设 24px 磨砂静音键，左下大号温度 26° + Sunny · UV 6，右下角 3 枚极简圆点天气氛围快切器。",
+      "states": "默认停驻 sunny 明黄晴空态（向日葵暖黄 #FDE047 → #F59E0B、深暖棕墨高对比字色、26°C、开启视差、默认静音）；点击卡片或右下角微点可在明黄晴空（26°）、珊瑚粉霞（21°）与薄荷清风（18°）间丝滑切换，支持摄氏度/华氏度实时换算。",
+      "motion": "60fps requestAnimationFrame 在约 480ms 内平滑过渡整卡天色渐变与阴影色、连续滚跳温度读数、呼吸旋转太阳光环、分层漂移 3 朵半透明磨砂白柔云并响应指针视差（太阳 ±10px、前景云 ±16px）；切换天气且开启音效时奏响 320ms 柔和五声音阶 Web Audio 风铃微音；prefers-reduced-motion 下停止漂移与视差。"
+    }
+  },
+  "use_cases": {
+    "en": [
+      "Bright editorial desktop dashboards, mobile home-screen weather widgets, and travel apps",
+      "Smart-home ambient climate cards celebrating luminous colored glass over heavy dark blocks",
+      "Interactive hero showcase cards demonstrating layered Canvas sky optics and pointer parallax"
+    ],
+    "zh": [
+      "明亮风格桌面仪表盘、移动端锁屏/主屏天气小组件与旅行出行应用",
+      "以高明度彩色光学玻璃替代沉闷黑块的智能家居环境氛围卡片",
+      "展示分层 Canvas 光景渲染、柔云视差与天色渐变过渡的旗舰卡片组件"
+    ]
+  }
+}

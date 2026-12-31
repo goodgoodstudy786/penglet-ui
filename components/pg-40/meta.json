@@ -1,0 +1,100 @@
+{
+  "id": "pg-40",
+  "name": "Optical Loupe Magnifier",
+  "name_en": "Optical Loupe Magnifier",
+  "name_zh": "光学放大镜文字透视卡",
+  "slug": "optical-loupe-magnifier",
+  "category": "Cards",
+  "category_en": "Cards",
+  "category_zh": "卡片",
+  "categories": [
+    "cards"
+  ],
+  "platforms": [
+    "web"
+  ],
+  "description": "Swiss editorial typography specimen card with a floating 88px anodized optical loupe lens that smoothly tracks the cursor or glides along a figure-8 path, rendering razor-sharp dual-layer magnified typography with crescent glass glare and warm amber edge refraction.",
+  "description_en": "Swiss editorial typography specimen card with a floating 88px anodized optical loupe lens that smoothly tracks the cursor or glides along a figure-8 path, rendering razor-sharp dual-layer magnified typography with crescent glass glare and warm amber edge refraction.",
+  "description_zh": "瑞士编辑风排版样张卡与悬浮 88px 阳极氧化光学放大镜：阻尼跟随光标或一键开启 Auto Glide 优雅 8 字巡游，通过双层坐标精准同步缩放与圆形 clip-path 裁切实时呈现 1.38x 锐利放大文字，配月牙玻璃高光与微弱暖橙折射光晕。",
+  "tags": [
+    "loupe",
+    "magnifier",
+    "optical",
+    "glass",
+    "lens",
+    "typography",
+    "swiss",
+    "micro"
+  ],
+  "params": [
+    {
+      "name": "magnification",
+      "label": "Magnification (×)",
+      "label_en": "Magnification (×)",
+      "label_zh": "放大倍率 (×)",
+      "type": "number",
+      "min": 1.2,
+      "max": 1.8,
+      "step": 0.02,
+      "default": 1.38
+    },
+    {
+      "name": "diameter",
+      "label": "Lens diameter (px)",
+      "label_en": "Lens diameter (px)",
+      "label_zh": "镜片直径 (px)",
+      "type": "number",
+      "min": 64,
+      "max": 116,
+      "step": 4,
+      "default": 88
+    },
+    {
+      "name": "auto-glide",
+      "label": "Auto glide",
+      "label_en": "Auto glide",
+      "label_zh": "自动巡游",
+      "type": "boolean",
+      "default": true
+    },
+    {
+      "name": "rim",
+      "label": "Rim finish",
+      "label_en": "Rim finish",
+      "label_zh": "镜框风格",
+      "type": "select",
+      "options": [
+        "Matte Metal",
+        "Amber Rim"
+      ],
+      "default": "Matte Metal"
+    }
+  ],
+  "prompt": "Integrate the <pg-optical-loupe-magnifier> Web Component from Penglet for a Swiss editorial specimen card with a damped floating optical loupe lens that magnifies underlying typography sharply in real time. Load component.js as an ES module with zero dependencies. Configure magnification (1.2-1.8), diameter (64-116), auto-glide, and rim (Matte Metal/Amber Rim) attributes, and listen to pg-loupe-glide events.",
+  "prompt_sections": {
+    "en": {
+      "goal": "Bring tactile editorial inspection to portfolios, landing pages, and design specimens via a physical floating glass loupe that magnifies underlying typography cleanly without blur.",
+      "layout": "Floating 324x204px Swiss editorial specimen card (16px radius) with millimeter top ruler ticks, 32px hairline grid, bilingual manifesto typography, bottom-right Auto Glide switch, and an 88px circular anodized metal/amber loupe lens with crescent glass glare, cardinal reticle ticks, and grounded environmental shadow.",
+      "states": "Hovering over the card hands control seamlessly to damped pointer tracking across the specimen while scaling and translating an exact synchronized typography clone inside a circular clip-path aperture at 1.2x-1.8x; leaving with Auto Glide enabled transitions smoothly back into a slow Lissajous figure-8 tour; toggling Rim finish switches between brushed Matte Metal and warm anodized Amber Rim.",
+      "motion": "requestAnimationFrame exponential pointer damping (rate 14.5/s, ~70ms settle) on hover and 5.5/s easing on autonomous figure-8 Lissajous glide (0.68 rad/s), 140ms cubic-bezier(0.34, 1.38, 0.64, 1) Auto Glide pill press at scale(0.94), 220ms rim aura transition, and instant snap positioning under prefers-reduced-motion."
+    },
+    "zh": {
+      "goal": "为顶流设计作品集、品牌官网与排版样张引入实体放大镜透视交互，以双层精准同步坐标裁切呈现锐利无模糊的光学放大体验。",
+      "layout": "直接悬浮于微点阵展台的 324×204px 瑞士编辑风样张卡（16px 圆角），内置顶部毫米刻度标尺、32px 极细网格与中英双语宣言排版，右下角设 Auto Glide 开关，上方悬浮 88px 圆形阳极氧化光学镜片（月牙玻璃高光 + 四向微刻度 + 底部环境投影）。",
+      "states": "光标划过卡片时放大镜平滑接管阻尼跟随，镜片内部以圆形 clip-path 实时裁切并同步缩放底层排版（支持 1.2x–1.8x 调节），镜缘浮现微弱暖橙折射光晕；光标移出且开启 Auto Glide 时无缝衔接入优雅 8 字形轨迹巡游；支持 Matte Metal 与 Amber Rim 两套镜框工艺。",
+      "motion": "基于 requestAnimationFrame 的指数阻尼跟随：悬停追踪速率 14.5/s（约 70ms 柔顺贴合），自动巡游采用 0.68 rad/s 利萨如 8 字形轨道与 5.5/s 惯性过渡；Auto Glide 开关按压 140ms cubic-bezier(0.34, 1.38, 0.64, 1) scale(0.94)，并在 prefers-reduced-motion 下切为即时静态定位。"
+    }
+  },
+  "use_cases": {
+    "en": [
+      "Interactive hero manifesto cards and typography showcases on studio and portfolio websites",
+      "Design system specimen blocks highlighting micro-typography, grids, and optical precision",
+      "Product storytelling cards letting visitors inspect fine print and detail layers playfully"
+    ],
+    "zh": [
+      "设计师个人官网与品牌站点的交互式设计宣言卡与排版标本展示",
+      "设计系统文档中用于检视微排版、网格精度与字距细节的光学透视卡片",
+      "创意产品介绍页中提升停留时长与交互惊喜感的实体放大镜体验模块"
+    ]
+  }
+}

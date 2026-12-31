@@ -1,0 +1,98 @@
+{
+  "id": "pg-37",
+  "name": "Peek-on-Hover Folder",
+  "name_en": "Peek-on-Hover Folder",
+  "name_zh": "3D 悬停微窥文件夹",
+  "slug": "peek-on-hover-folder",
+  "category": "Cards",
+  "category_en": "Cards",
+  "category_zh": "卡片",
+  "categories": [
+    "cards"
+  ],
+  "platforms": [
+    "web"
+  ],
+  "description": "Floating 3-layer 3D frosted glass folder with tabbed backplate, 3 staggered fan-out micro cards (swatch, UI wireframe, typography specimen), and a bottom-hinged rotateX(-22deg) translucent pocket flap.",
+  "description_en": "Floating 3-layer 3D frosted glass folder with tabbed backplate, 3 staggered fan-out micro cards (swatch, UI wireframe, typography specimen), and a bottom-hinged rotateX(-22deg) translucent pocket flap.",
+  "description_zh": "直接悬浮于展台的三层 3D 立体磨砂文件夹：带标签耳背板、3 张错落藏卡（暖橙色板 / 极简线框 / 排版标本）与半透明磨砂玻璃前盖；悬停或点击锁定时前盖向前 3D 微倾，内卡按 0/45/90ms 阶梯扇形弹出。",
+  "tags": [
+    "folder",
+    "3d",
+    "frosted",
+    "glass",
+    "peek",
+    "cards",
+    "micro",
+    "hardware"
+  ],
+  "params": [
+    {
+      "name": "locked",
+      "label": "Lock open",
+      "label_en": "Lock open",
+      "label_zh": "锁定展开",
+      "type": "boolean",
+      "default": false
+    },
+    {
+      "name": "material",
+      "label": "Folder material",
+      "label_en": "Folder material",
+      "label_zh": "文件夹材质",
+      "type": "select",
+      "options": [
+        "Frosted Glass",
+        "Warm Obsidian",
+        "Amber Tint"
+      ],
+      "default": "Frosted Glass"
+    },
+    {
+      "name": "spread",
+      "label": "Fan spread (%)",
+      "label_en": "Fan spread (%)",
+      "label_zh": "扇形展开幅度 (%)",
+      "type": "number",
+      "min": 50,
+      "max": 140,
+      "step": 5,
+      "default": 100
+    },
+    {
+      "name": "label",
+      "label": "Folder label",
+      "label_en": "Folder label",
+      "label_zh": "标签名称",
+      "type": "string",
+      "default": "Design Kit · 12"
+    }
+  ],
+  "prompt": "Integrate the <pg-peek-on-hover-folder> Web Component from Penglet for a floating 3-layer 3D perspective frosted folder with staggered fan-out preview cards. Load component.js as an ES module with zero dependencies. Configure locked, material (Frosted Glass/Warm Obsidian/Amber Tint), spread, and label attributes, and listen to pg-folder-toggle and pg-folder-card events.",
+  "prompt_sections": {
+    "en": {
+      "goal": "Transform portfolio collections, file groups, and AI knowledge bases into tangible 3D frosted folders that reveal curated previews on hover without cluttering the stage.",
+      "layout": "Floating 204x136px 3-layer preserve-3d folder inside an 840px perspective stage: top-tabbed backplate, 3 nested micro cards (coral gradient swatch, UI wireframe, dark monospace specimen), and a translucent backdrop-filter frosted front flap with 1px top specular edge and etched label.",
+      "states": "Hovering or clicking to lock tilts the front flap forward along its bottom hinge to rotateX(-22deg) while fanning the 3 nested cards outward at -12deg, 0deg, and +12deg; hovering any fanned card lifts it an extra -10px with scale(1.06) and a coral rim; supports Frosted Glass, Warm Obsidian, and Amber Tint finishes.",
+      "motion": "260ms cubic-bezier(0.34, 1.38, 0.64, 1) front flap 3D tilt, 360ms cubic-bezier(0.34, 1.42, 0.64, 1) card fan-out with 0ms / 45ms / 90ms staggered delays, 220ms individual card hover lift, and full prefers-reduced-motion compliance."
+    },
+    "zh": {
+      "goal": "将作品集、知识库与资源合集升级为具备真实 3D 夹层与磨砂透光质感的悬浮文件夹，在悬停瞬间错落微窥内部卡片细节。",
+      "layout": "直接悬浮于 840px 透视舞台中的 204×136px 三层 preserve-3d 结构：底层带标签耳背板、中层 3 张微型精工卡（暖橙色板 / 极简 UI 线框 / 深色等宽标本）及前层 backdrop-filter 磨砂袋盖（1px 顶部高光边 + 底部微凹印字）。",
+      "states": "悬停或点击锁定时，前盖沿底轴向前 3D 微倾 rotateX(-22deg)，内卡呈 -12° / 0° / +12° 扇形上弹；光标再移至单张弹出卡时额外上浮 -10px、放大至 scale(1.06) 并亮起暖橙细边；支持 Frosted Glass / Warm Obsidian / Amber Tint 三种材质与展开幅度调节。",
+      "motion": "前盖倾角 260ms cubic-bezier(0.34, 1.38, 0.64, 1)，3 张藏卡按 0ms / 45ms / 90ms 阶梯延迟以 360ms cubic-bezier(0.34, 1.42, 0.64, 1) 弹簧扇形弹出，单卡悬停上浮 220ms，完整遵循 prefers-reduced-motion。"
+    }
+  },
+  "use_cases": {
+    "en": [
+      "Portfolio project collections and design system kit showcases on personal or studio websites",
+      "AI knowledge base document bundles letting users peek at embedded artifacts on hover",
+      "Cloud storage and asset library grids with tactile 3D folder affordances"
+    ],
+    "zh": [
+      "设计师个人官网与设计系统的精选合集、作品集文件夹展示位",
+      "AI 知识库与素材包入口，悬停即可直观预览内部多张内容卡片",
+      "云盘与文件管理工作台的高质感 3D 文件夹交互模块"
+    ]
+  }
+}

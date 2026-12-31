@@ -1,0 +1,109 @@
+{
+  "id": "pg-114",
+  "name": "Pause-on-Hover Undo Toast",
+  "name_en": "Pause-on-Hover Undo Toast",
+  "name_zh": "悬停暂停撤销回执",
+  "slug": "pause-hover-undo-toast",
+  "category": "Feedback",
+  "category_en": "Feedback",
+  "category_zh": "弹窗反馈",
+  "categories": [
+    "feedback"
+  ],
+  "platforms": [
+    "web"
+  ],
+  "description": "Swiss-industrial action receipt toast paired with a minimal Archive 3 items / Save Draft v4 demo trigger strip. Clicking either trigger springs an elevated receipt capsule in from the right with a 5s Hermès orange #FF4F17 shrinking bottom progress hairline, tabular-nums countdown, and clear Undo pill. Hovering (or focusing) the capsule freezes the countdown at the exact sub-pixel position, switches the left status dot into a warm breathing halo labeled Paused, and seamlessly resumes on pointer leave; clicking Undo triggers a springy Restored confirmation before smoothly retracting.",
+  "description_en": "Swiss-industrial action receipt toast paired with a minimal Archive 3 items / Save Draft v4 demo trigger strip. Clicking either trigger springs an elevated receipt capsule in from the right with a 5s Hermès orange #FF4F17 shrinking bottom progress hairline, tabular-nums countdown, and clear Undo pill. Hovering (or focusing) the capsule freezes the countdown at the exact sub-pixel position, switches the left status dot into a warm breathing halo labeled Paused, and seamlessly resumes on pointer leave; clicking Undo triggers a springy Restored confirmation before smoothly retracting.",
+  "description_zh": "瑞士极简工业风操作回执胶囊，舞台内置 Archive 3 items / Save Draft v4 极简演示触发条。点击任意按钮即从右侧弹性滑出精致回执，底部配有 5 秒平滑缩减的爱马仕橙 #FF4F17 进度细线，右侧提供等宽倒计时秒数与清晰 Undo 撤销键；鼠标悬停或聚焦回执时倒计时精准暂停、左侧状态圆点切换为柔和呼吸态并提示 Paused，移开后从暂停位置无缝续跑；点击 Undo 触发弹性回滚提示 Restored 后柔和收起。",
+  "tags": [
+    "feedback",
+    "toast",
+    "undo",
+    "snackbar",
+    "countdown",
+    "pause",
+    "hover",
+    "notification"
+  ],
+  "params": [
+    {
+      "name": "duration",
+      "label": "Duration (s)",
+      "label_en": "Duration (s)",
+      "label_zh": "倒计时时长（秒）",
+      "type": "number",
+      "min": 3,
+      "max": 10,
+      "step": 1,
+      "default": 5
+    },
+    {
+      "name": "position",
+      "label": "Slide origin",
+      "label_en": "Slide origin",
+      "label_zh": "滑入方向",
+      "type": "select",
+      "options": [
+        "right",
+        "center"
+      ],
+      "default": "right"
+    },
+    {
+      "name": "paused",
+      "label": "Force paused",
+      "label_en": "Force paused",
+      "label_zh": "锁定暂停态",
+      "type": "boolean",
+      "default": false
+    },
+    {
+      "name": "trigger-archive",
+      "label": "Archive toast",
+      "label_en": "Archive toast",
+      "label_zh": "触发归档回执",
+      "type": "action",
+      "action": "triggerArchive",
+      "button_en": "Archive 3 items",
+      "button_zh": "归档 3 项"
+    },
+    {
+      "name": "trigger-draft",
+      "label": "Draft toast",
+      "label_en": "Draft toast",
+      "label_zh": "触发草稿回执",
+      "type": "action",
+      "action": "triggerDraft",
+      "button_en": "Save Draft v4",
+      "button_zh": "保存草稿 v4"
+    }
+  ],
+  "prompt": "Integrate the <pg-pause-hover-undo-toast> Web Component from Peng Let for a calm, pause-on-hover undo receipt toast. Includes a minimal Archive 3 items / Save Draft v4 demo trigger strip that springs a 54px receipt capsule in from the right with a 5s Hermès orange #FF4F17 shrinking bottom progress hairline, tabular-nums countdown, and Undo button. Hovering or focusing the toast freezes the countdown seamlessly while pulsing the left dot with a Paused label, and pointer leave resumes from the exact paused timestamp; clicking Undo animates a springy Restored confirmation before retracting. Configure duration, position (right/center), and paused, and listen for pg-toast-open, pg-toast-undo, and pg-toast-dismiss events.",
+  "prompt_sections": {
+    "en": {
+      "goal": "Give users calm, zero-stress undo control after quick actions by pausing the auto-dismiss countdown the moment their cursor or keyboard focus reaches the receipt.",
+      "layout": "320px centered stage pairing a compact segmented trigger bar (Archive 3 items | Save Draft v4) above a 62px toast lane hosting a 54px ceramic receipt capsule: left 8px status dot with breathing halo, center title + Paused/status subtitle, right tabular-nums seconds + Undo pill, and a flush 2.5px #FF4F17 progress hairline along the bottom edge.",
+      "states": "Clicking either trigger slides the receipt in from the right with a live 5.0s countdown; pointerenter or focusin immediately freezes remainingMs, illuminates a subtle orange rim, pulses the left dot, and switches the subtitle to Paused; pointerleave continues smoothly from the exact paused point; clicking Undo swaps the dot to an emerald check with Restored copy and retracts after 1.15s.",
+      "motion": "Toast enters via 340ms spring overshoot (cubic-bezier(0.22, 1.18, 0.36, 1)); 60fps requestAnimationFrame drives the bottom scaleX progress hairline with zero jump across pauses; Undo plays a 360ms elastic micro-bounce; honors prefers-reduced-motion cleanly."
+    },
+    "zh": {
+      "goal": "让用户在执行归档、保存等快捷操作后从容撤销，鼠标移上回执瞬间即自动冻结倒计时，彻底消除追着按钮点撤销的焦虑感。",
+      "layout": "320px 居中舞台：上方为 Archive 3 items / Save Draft v4 双触发胶囊条，下方 62px 通道内呈现 54px 高精密陶瓷回执（左侧 8px 状态圆点与呼吸光环，中部标题与 Paused 状态副文，右侧等宽倒计时秒数与 Undo 按钮，底边紧贴 2.5px 爱马仕橙 #FF4F17 进度细线）。",
+      "states": "点击任意触发键后回执自右侧弹性滑入并开启 5.0s 倒计时；鼠标悬停或键盘聚焦立即精准冻结进度条、点亮微橙描边、左侧圆点转为柔和呼吸态并显示 Paused；移开后无缝从断点继续倒计时；点击 Undo 切换为翠绿勾号与 Restored 回滚提示，1.15s 后柔和收起。",
+      "motion": "回执以 340ms 弹性过冲（cubic-bezier(0.22, 1.18, 0.36, 1)）滑入；60fps requestAnimationFrame 驱动底边 scaleX 进度线实现暂停/续跑零跳变；Undo 触发 360ms 弹性微回弹；完整适配 prefers-reduced-motion。"
+    }
+  },
+  "use_cases": {
+    "en": [
+      "Email inbox archiving, bulk row deletion, and task dismissal with stress-free undo windows",
+      "Document editors, design tools, and CMS draft saves offering immediate version revert",
+      "Any modern SaaS or mobile web app replacing abrupt alerts with calm, hover-aware receipts"
+    ],
+    "zh": [
+      "邮件/消息归档、列表批量删除与任务清理后的无压力撤销回执条",
+      "文档编辑器、设计工具与后台草稿保存后的即时版本回滚提示",
+      "现代 SaaS 与移动端 Web 应用中替代生硬弹窗的精致悬停暂停反馈胶囊"
+    ]
+  }
+}

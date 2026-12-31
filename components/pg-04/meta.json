@@ -1,0 +1,73 @@
+{
+  "id": "pg-04",
+  "name": "Tool Call Steps",
+  "name_en": "Tool Call Steps",
+  "name_zh": "工具调用步骤",
+  "slug": "tool-call-steps",
+  "category": "Data",
+  "category_en": "Data",
+  "category_zh": "数据进度",
+  "categories": [
+    "data"
+  ],
+  "platforms": [
+    "web"
+  ],
+  "description": "Sequential tool execution timeline showing live running timers, emerald checkmarks, expandable result summaries, and total latency.",
+  "description_en": "Sequential tool execution timeline showing live running timers, emerald checkmarks, expandable result summaries, and total latency.",
+  "description_zh": "按序展示 Agent 工具调用流程，含实时耗时跳动、完成打勾、单行结果摘要与总耗时回放。",
+  "tags": [
+    "tool-call",
+    "steps",
+    "execution",
+    "trace"
+  ],
+  "params": [
+    {
+      "name": "speed",
+      "label": "Step duration (ms)",
+      "label_en": "Step duration (ms)",
+      "label_zh": "单步耗时 (ms)",
+      "type": "number",
+      "min": 300,
+      "max": 1400,
+      "step": 100,
+      "default": 600
+    },
+    {
+      "name": "show-summary",
+      "label": "Expand result summaries",
+      "label_en": "Expand result summaries",
+      "label_zh": "展开结果摘要",
+      "type": "boolean",
+      "default": true
+    }
+  ],
+  "prompt": "Integrate the <pg-tool-call-steps> Web Component from Penglet to display sequential AI tool calls (search_web, read_file, run_tests) with live timers and summaries. Load component.js as an ES module with zero dependencies. Configure speed and show-summary attributes.",
+  "prompt_sections": {
+    "en": {
+      "goal": "Make multi-tool agent execution legible in real time so users can follow each tool call from queued to running to verified completion.",
+      "layout": "Crisp white card (18px radius) with a slate-blue header showing total status and Run/Replay trigger, followed by three stacked step rows that reveal a one-line result summary upon completion.",
+      "states": "Each step progresses through waiting (muted ring), running (slate spinner + live ticking millisecond counter), and done (emerald checkmark + expandable result summary), concluding with total elapsed time.",
+      "motion": "Smooth 200ms height reveal for completed summaries and crisp spinner rotation while active; respects prefers-reduced-motion."
+    },
+    "zh": {
+      "goal": "让多工具串联执行的每一步都清晰可见，帮助用户实时确认 Agent 的检索、读文件与测试验证进度。",
+      "layout": "采用纯白轻阴影卡片（18px 圆角），顶部为深蓝灰标题栏与 Run/Replay 胶囊按钮，下方依次排列三个工具调用步骤，完成后自然展开单行结果摘要。",
+      "states": "每个步骤经历等待、执行中（转圈指示 + 毫秒级耗时跳动）与完成打勾（森林绿对勾 + 摘要展开），全部结束后汇总总耗时。",
+      "motion": "摘要行以 200ms 平滑展开，运行态保持克制旋转与低频读数更新，完整响应 prefers-reduced-motion。"
+    }
+  },
+  "use_cases": {
+    "en": [
+      "Coding agent runs combining web search, file inspection, and unit test verification",
+      "Research workflows invoking external APIs before synthesizing a final answer",
+      "Transparent execution traces inside enterprise AI copilots"
+    ],
+    "zh": [
+      "编程 Agent 串联检索文档、读取代码与运行单测的执行面板",
+      "研究型助手在生成结论前展示多步外部接口调用明细",
+      "企业级 AI 副驾驶中面向用户的透明执行轨迹卡片"
+    ]
+  }
+}

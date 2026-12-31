@@ -1,0 +1,87 @@
+{
+  "id": "pg-116",
+  "name": "Kinetic Pricing Card",
+  "name_en": "Kinetic Pricing Card",
+  "name_zh": "滚数光边订阅定价卡",
+  "slug": "kinetic-pricing-card",
+  "category": "Cards",
+  "category_en": "Cards",
+  "category_zh": "卡片",
+  "categories": [
+    "cards"
+  ],
+  "platforms": [
+    "web"
+  ],
+  "description": "Commercial-grade 288px SaaS Pro subscription card with a pointer-tracking optical rim highlight (Klein blue #2563EB × emerald #10B981). Features a top Monthly / Yearly sliding pill switcher paired with a crisp emerald Save 20% badge, a vertical rolling digit odometer ($29 ↔ $23 /mo) with staggered spring motion, 3 emerald-checked perk rows that ripple-highlight on billing switch, and a Klein-blue Upgrade to Pro primary button with a diagonal hover sheen and toggleable selected confirmation state.",
+  "description_en": "Commercial-grade 288px SaaS Pro subscription card with a pointer-tracking optical rim highlight (Klein blue #2563EB × emerald #10B981). Features a top Monthly / Yearly sliding pill switcher paired with a crisp emerald Save 20% badge, a vertical rolling digit odometer ($29 ↔ $23 /mo) with staggered spring motion, 3 emerald-checked perk rows that ripple-highlight on billing switch, and a Klein-blue Upgrade to Pro primary button with a diagonal hover sheen and toggleable selected confirmation state.",
+  "description_zh": "商业级 288px SaaS Pro 订阅定价卡，外缘支持随鼠标移动细腻追踪的克莱因蓝 × 翡翠绿光学描边高光。顶部内置 Monthly | Yearly 弹性滑块切换器与醒目翡翠绿 #10B981 的 Save 20% 徽章；切换月付/年付时，大号价格（$29 ↔ $23 /mo）以错位数字滚轮丝滑切换，下方 3 条翡翠绿细勾权益行依次轻弹高亮；底部配备饱满克莱因蓝 #2563EB 主按钮 Upgrade to Pro，悬停斜向光泽扫过，点击切换为已选定确认态。",
+  "tags": [
+    "cards",
+    "pricing",
+    "saas",
+    "subscription",
+    "odometer",
+    "billing",
+    "emerald",
+    "blue",
+    "spotlight"
+  ],
+  "params": [
+    {
+      "name": "billing",
+      "label": "Billing cycle",
+      "label_en": "Billing cycle",
+      "label_zh": "计费周期",
+      "type": "select",
+      "options": [
+        "monthly",
+        "yearly"
+      ],
+      "default": "monthly"
+    },
+    {
+      "name": "plan-name",
+      "label": "Plan title",
+      "label_en": "Plan title",
+      "label_zh": "方案名称",
+      "type": "text",
+      "default": "Pro"
+    },
+    {
+      "name": "selected",
+      "label": "Selected state",
+      "label_en": "Selected state",
+      "label_zh": "已选定状态",
+      "type": "boolean",
+      "default": false
+    }
+  ],
+  "prompt": "Integrate the <pg-kinetic-pricing-card> Web Component from Peng Let for a commercial SaaS Pro subscription card with pointer-tracking Klein-blue/emerald optical rim sheen. Includes a sliding Monthly | Yearly switcher paired with a #10B981 emerald Save 20% badge, vertical odometer digit rolling ($29 ↔ $23 /mo), 3 emerald-checked feature rows with staggered bounce highlight on cycle switch, and a #2563EB Klein-blue Upgrade to Pro CTA with diagonal hover sheen and selected confirmation state. Configure billing (monthly/yearly), plan-name, and selected, and listen for pg-billing-change and pg-plan-select events.",
+  "prompt_sections": {
+    "en": {
+      "goal": "Elevate SaaS upgrade conversion with tactile price transparency, pointer-reactive edge craftsmanship, and clear emerald/Klein-blue visual hierarchy.",
+      "layout": "288px optical-rim card structured cleanly into four bands: top Monthly / Yearly pill toggle beside an emerald #10B981 Save 20% badge, Pro header and tabular-nums vertical digit odometer ($29 / $23 per month), a hairline-divided list of 3 emerald-checked perks, and a full-width 38px Klein-blue #2563EB primary button.",
+      "states": "Defaults to monthly ($29/mo, Billed monthly); switching to yearly slides the pill thumb, illuminates Save 20% in solid #10B981, rolls the odometer vertically to $23/mo (Billed $276/yr), and ripples the 3 perk rows; hovering tracks a radial optical rim sheen around the card border and sweeps a diagonal gloss across the CTA; clicking CTA toggles emerald Pro Selected confirmation.",
+      "motion": "Segmented thumb slides via 320ms spring overshoot; tens and ones digit drums roll with staggered 420ms/480ms cubic-bezier(0.22, 1.14, 0.36, 1) transitions; perk rows pop sequentially at 0/55/110ms delays; CTA diagonal gloss glides over 620ms; honors prefers-reduced-motion."
+    },
+    "zh": {
+      "goal": "用精密的光学描边、错位数字滚轮与高辨识度翡翠绿/克莱因蓝层次，显著提升 SaaS 商业定价卡的质感与升级转化体验。",
+      "layout": "288px 光学光边卡片分四层排布：顶部 Monthly / Yearly 滑块切换器与右侧翡翠绿 #10B981 Save 20% 徽章、Pro 方案标题与垂直数字滚轮价格区（$29 / $23 /mo）、细线分隔的 3 条翡翠绿勾号权益行，以及底部 38px 饱满克莱因蓝 #2563EB 主行动按钮。",
+      "states": "默认月付态（$29/mo）；切换年付时滑块弹性右移、Save 20% 徽章点亮实心翡翠绿、价格滚轮错位滚动至 $23/mo（Billed $276/yr）且 3 条权益依次轻弹高亮；鼠标移动实时点亮卡片外缘光边并触发按钮斜向扫光；点击主按钮切换为翡翠绿已选定确认态。",
+      "motion": "分段滑块 320ms 弹性过冲滑动；十位/个位滚轮以 420ms/480ms 错峰缓出垂直滚动；权益行按 0/55/110ms 延迟轻弹高亮；按钮斜向光泽 620ms 顺滑扫过；完整适配 prefers-reduced-motion。"
+    }
+  },
+  "use_cases": {
+    "en": [
+      "SaaS pricing pages highlighting a flagship Pro tier with monthly/annual savings",
+      "In-app upgrade modals, paywall sheets, and seat-expansion checkout drawers",
+      "Developer platform and AI workspace billing comparison sections"
+    ],
+    "zh": [
+      "SaaS 官网定价页中突出展示月付/年付折扣的核心 Pro 旗舰套餐卡",
+      "应用内升级弹窗、付费墙与团队席位扩容结算面板",
+      "AI 工作台与开发者平台计费方案对比模块"
+    ]
+  }
+}

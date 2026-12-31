@@ -1,0 +1,101 @@
+{
+  "id": "pg-03",
+  "name": "Streaming Chat",
+  "name_en": "Streaming Chat",
+  "name_zh": "流式对话",
+  "slug": "streaming-chat",
+  "category": "Feedback",
+  "category_en": "Feedback",
+  "category_zh": "弹窗反馈",
+  "categories": [
+    "feedback"
+  ],
+  "platforms": [
+    "web",
+    "app"
+  ],
+  "description": "Token-by-token response stream with a calm teal reasoning indicator, live token counter, and instant stop or replay control.",
+  "description_en": "Token-by-token response stream with a calm teal reasoning indicator, live token counter, and instant stop or replay control.",
+  "description_zh": "具备思考指示、逐字流式输出、实时 Token 计数以及即时停止与重播控制的对话响应组件。",
+  "tags": [
+    "streaming",
+    "chat",
+    "thinking",
+    "tokens"
+  ],
+  "params": [
+    {
+      "name": "prompt",
+      "label": "User prompt",
+      "label_en": "User prompt",
+      "label_zh": "用户提问",
+      "type": "string",
+      "default": "Why did webhook latency spike after 04:00 UTC?"
+    },
+    {
+      "name": "response",
+      "label": "Agent response",
+      "label_en": "Agent response",
+      "label_zh": "回复内容",
+      "type": "string",
+      "default": "Retry queue backed up on us-east-2 after TLS cert rotation. 412 webhooks queued for 18s until workers scaled to 12 instances."
+    },
+    {
+      "name": "speed",
+      "label": "Stream interval (ms)",
+      "label_en": "Stream interval (ms)",
+      "label_zh": "输出间隔 (ms)",
+      "type": "number",
+      "min": 12,
+      "max": 80,
+      "step": 4,
+      "default": 28
+    },
+    {
+      "name": "thinking-ms",
+      "label": "Thinking duration (ms)",
+      "label_en": "Thinking duration (ms)",
+      "label_zh": "思考耗时 (ms)",
+      "type": "number",
+      "min": 0,
+      "max": 2400,
+      "step": 200,
+      "default": 800
+    },
+    {
+      "name": "show-thinking",
+      "label": "Show thinking indicator",
+      "label_en": "Show thinking indicator",
+      "label_zh": "显示思考状态",
+      "type": "boolean",
+      "default": true
+    }
+  ],
+  "prompt": "Integrate the <pg-streaming-chat> Web Component from Penglet for real-time AI token streaming. Import component.js as an ES module with zero dependencies. Configure prompt, response, speed, thinking-ms, and show-thinking attributes, call start()/stop()/reset(), and listen to pg-stream-start, pg-stream-stop, and pg-stream-complete events.",
+  "prompt_sections": {
+    "en": {
+      "goal": "Give users immediate confidence that an AI agent is actively reasoning and drafting an answer while keeping interruption one click away.",
+      "layout": "Clean white reading card (18px radius, soft elevation) featuring a warm stone user prompt bubble, a collapsible teal reasoning line, crisp body prose, and a hairline footer with metrics and pill Stop/Replay button.",
+      "states": "Flows smoothly from thinking (pulsing teal bars + Reasoning label) to streaming (incremental text + live caret + Stop pill), and settles into done or stopped (summary count + Replay pill).",
+      "motion": "Staggered 140ms vertical bar cadence during thinking, steady configurable token cadence during output, and 180ms pill hover/press feedback with reduced-motion acceleration."
+    },
+    "zh": {
+      "goal": "在模型推理与生成阶段提供稳定、克制的实时反馈，让用户一眼看清进度，并随时可以一键中止或重放。",
+      "layout": "采用纯白阅读卡片（18px 圆角与柔和阴影），上方为暖灰用户提问气泡，中间为可折叠的青绿色思考行与清晰正文区，底部为 Token 计数与胶囊启停按钮。",
+      "states": "支持思考中（三竖条微律动）、流式输出中（逐字呈现 + 青绿光标 + Stop 按钮）、已完成与已中止四态自然切换。",
+      "motion": "思考条采用 140ms 错峰律动，输出速度可按毫秒精准调节，按钮保持 180ms 物理缓出反馈并适配减弱动效偏好。"
+    }
+  },
+  "use_cases": {
+    "en": [
+      "Incident root-cause summaries in an observability or DevOps assistant",
+      "Customer-facing AI chat panels requiring immediate Stop generation controls",
+      "Research copilots that separate reasoning latency from streamed prose"
+    ],
+    "zh": [
+      "可观测性或运维助手中的故障根因实时诊断播报",
+      "需要提供随时中止生成能力的面向用户 AI 聊天面板",
+      "将推理耗时与正文流式呈现清晰分层的知识研究助手"
+    ]
+  }
+}

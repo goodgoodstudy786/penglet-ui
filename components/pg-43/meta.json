@@ -1,0 +1,101 @@
+{
+  "id": "pg-43",
+  "name": "Luminous Changelog Rail",
+  "name_en": "Luminous Changelog Rail",
+  "name_zh": "官网光轨版本时间轴",
+  "slug": "luminous-changelog-rail",
+  "category": "Data",
+  "category_en": "Data",
+  "category_zh": "数据进度",
+  "categories": [
+    "data"
+  ],
+  "platforms": [
+    "web"
+  ],
+  "description": "Linear/Raycast-inspired changelog timeline card with a recessed vertical light groove, spring-extending luminous progress beam, gliding active beacon dot, smooth accordion release notes across v2.4–v2.1, and a tactile Next release key.",
+  "description_en": "Linear/Raycast-inspired changelog timeline card with a recessed vertical light groove, spring-extending luminous progress beam, gliding active beacon dot, smooth accordion release notes across v2.4–v2.1, and a tactile Next release key.",
+  "description_zh": "Linear / Raycast 官网风格的陶瓷白/暖炭黑版本时间轴卡：左侧极细凹槽光轨串联 v2.4–v2.1 节点，点击任意版本时暖橙光柱与高亮点以 280ms 弹簧丝滑延展定位，选中版本平滑展开双行说明与标签胶囊，顶部配 Next release 微键。",
+  "tags": [
+    "changelog",
+    "timeline",
+    "rail",
+    "releases",
+    "accordion",
+    "progress",
+    "linear",
+    "vercel"
+  ],
+  "params": [
+    {
+      "name": "active",
+      "label": "Active release",
+      "label_en": "Active release",
+      "label_zh": "当前活跃版本",
+      "type": "select",
+      "options": [
+        "v2.4",
+        "v2.3",
+        "v2.2",
+        "v2.1"
+      ],
+      "default": "v2.4"
+    },
+    {
+      "name": "accent",
+      "label": "Rail accent",
+      "label_en": "Rail accent",
+      "label_zh": "光轨强调色",
+      "type": "select",
+      "options": [
+        "Amber",
+        "Emerald",
+        "Ink"
+      ],
+      "default": "Amber"
+    },
+    {
+      "name": "autoplay",
+      "label": "Auto cycle",
+      "label_en": "Auto cycle",
+      "label_zh": "自动演示轮播",
+      "type": "boolean",
+      "default": false
+    },
+    {
+      "name": "show-version",
+      "label": "Version badges",
+      "label_en": "Version badges",
+      "label_zh": "显示版本号标签",
+      "type": "boolean",
+      "default": true
+    }
+  ],
+  "prompt": "Integrate the <pg-luminous-changelog-rail> Web Component from Penglet for a Linear/Vercel-style release timeline with a spring-animated recessed light rail and smooth accordion summaries. Load component.js as an ES module with zero dependencies. Configure active (v2.4/v2.3/v2.2/v2.1), accent (Amber/Emerald/Ink), autoplay, and show-version attributes, and listen to pg-changelog-select events.",
+  "prompt_sections": {
+    "en": {
+      "goal": "Turn static product release notes and roadmap updates into a tactile luminous timeline where a recessed light beam and smooth accordion reveal each milestone effortlessly.",
+      "layout": "344px matte ceramic or warm charcoal card (18px radius) with a top Changelog bar and Next release micro-key, over a left 3px recessed vertical groove linking 4 precision release nodes (v2.4, v2.3, v2.2, v2.1) with monospace version badges, dates, 2-line release notes, and micro tag pills.",
+      "states": "Clicking any release node or the Next release button extends or retracts the glowing vertical beam and active beacon dot cleanly to the target node while smoothly expanding its 2-line summary and micro tags via grid-template-rows and folding sibling entries into compact single lines; optional autoplay cycles every 2600ms and pauses on hover.",
+      "motion": "280ms cubic-bezier(0.34, 1.36, 0.64, 1) luminous beam height extension and 280ms cubic-bezier(0.34, 1.38, 0.64, 1) active beacon glide, 280ms cubic-bezier(0.34, 1.24, 0.64, 1) smooth grid-template-rows accordion fold with 210ms opacity fade, 140ms scale(0.94) Next release button press, and full prefers-reduced-motion compliance."
+    },
+    "zh": {
+      "goal": "将产品官网更新日志与项目里程碑升级为具备光轨进度反馈与柔顺折叠手感的版本时间轴，让用户在紧凑卡片中逐一检视核心更新。",
+      "layout": "344px 陶瓷白/暖炭黑阳极氧化卡片（18px 圆角），顶部设 Changelog 标题与 Next release → 切换微键，左侧 3px 垂直凹槽光轨串联 v2.4 / v2.3 / v2.2 / v2.1 四个精工版本节点，内含等宽版本号胶囊、发布日期、双行摘要与微标签。",
+      "states": "点击任意节点或顶部 Next release 键时，光轨内的发光进度柱与高亮点沿轨道丝滑延展或回缩至目标节点，当前项以 grid-template-rows 平滑展开双行说明与标签胶囊，其余项优雅收起为单行；开启自动轮播时每 2600ms 顺序演示并在悬停时自动暂停。",
+      "motion": "光柱延展 280ms cubic-bezier(0.34, 1.36, 0.64, 1)，活跃高亮点位移动效 280ms cubic-bezier(0.34, 1.38, 0.64, 1)，摘要手风琴高度过渡 280ms cubic-bezier(0.34, 1.24, 0.64, 1) 伴随 210ms 透明度渐变，微键按压 140ms scale(0.94)，完整遵循 prefers-reduced-motion。"
+    }
+  },
+  "use_cases": {
+    "en": [
+      "Product landing page changelog highlights and launch announcement cards",
+      "In-app What's New drawers and SaaS release progress feeds",
+      "Project milestone timelines showing sequential deployments with compact accordion details"
+    ],
+    "zh": [
+      "SaaS 与工具产品官网的 Changelog 更新日志亮点展示模块",
+      "Web 应用内 What's New 更新抽屉与版本迭代进度条",
+      "项目里程碑与发布流水线的紧凑折叠式时间轴卡片"
+    ]
+  }
+}

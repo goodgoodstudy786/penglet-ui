@@ -1,0 +1,101 @@
+{
+  "id": "pg-79",
+  "name": "Optical Lens Bottom Nav",
+  "name_en": "Optical Lens Bottom Nav",
+  "name_zh": "浮光磨砂透镜底部导航栏",
+  "slug": "optical-lens-bottom-nav",
+  "category": "Navigation",
+  "category_en": "Navigation",
+  "category_zh": "导航",
+  "categories": [
+    "navigation"
+  ],
+  "platforms": [
+    "app"
+  ],
+  "description": "Obsidian 304x168px optical stage suspending a 64px frosted dark glass navigation pill with a draggable 3D convex glass lens drawn on DPR-scaled HTML5 Canvas: icons inside the lens aperture magnify smoothly (1.0x to 1.24x) into pure-white luminescence with real-time bottom edge reflections, 0.25x rubber-band edge resistance, inertia magnetic snap, and optional Web Audio glass ticks.",
+  "description_en": "Obsidian 304x168px optical stage suspending a 64px frosted dark glass navigation pill with a draggable 3D convex glass lens drawn on DPR-scaled HTML5 Canvas: icons inside the lens aperture magnify smoothly (1.0x to 1.24x) into pure-white luminescence with real-time bottom edge reflections, 0.25x rubber-band edge resistance, inertia magnetic snap, and optional Web Audio glass ticks.",
+  "description_zh": "304×168px 深黑曜石光学底座与 64px 悬浮暗黑磨砂玻璃导航胶囊（Home / Discover / Saved / Profile）：高 DPR Canvas 绘制 72×50px 立体凸面光学透镜，横向拖拽或点选时仅透镜孔径范围内的图标实时放大 1.0×→1.24× 并点亮纯白高光与底部环境倒影；边界施加 0.25× 橡皮筋阻力，松手 280ms 惯性弹簧磁吸卡位并支持默认静音、一键开启的 Web Audio 玻璃微咔嗒音。",
+  "tags": [
+    "nav",
+    "tab-bar",
+    "optical",
+    "lens",
+    "glass",
+    "canvas",
+    "spring",
+    "drag",
+    "audio",
+    "app"
+  ],
+  "params": [
+    {
+      "name": "active",
+      "label": "Active tab (0-3)",
+      "label_en": "Active tab (0-3)",
+      "label_zh": "激活项 (0-3)",
+      "type": "number",
+      "min": 0,
+      "max": 3,
+      "step": 1,
+      "default": 0
+    },
+    {
+      "name": "hue",
+      "label": "Optical hue",
+      "label_en": "Optical hue",
+      "label_zh": "浮光色相",
+      "type": "select",
+      "options": [
+        "cyan",
+        "amber",
+        "rose",
+        "violet"
+      ],
+      "default": "cyan"
+    },
+    {
+      "name": "show-labels",
+      "label": "Show labels",
+      "label_en": "Show labels",
+      "label_zh": "显示标签",
+      "type": "boolean",
+      "default": true
+    },
+    {
+      "name": "sound",
+      "label": "Tactile sound",
+      "label_en": "Tactile sound",
+      "label_zh": "玻璃微音效",
+      "type": "boolean",
+      "default": false
+    }
+  ],
+  "prompt": "Integrate the <pg-optical-lens-bottom-nav> Web Component from Penglet for a dark obsidian 64px frosted glass bottom navigation bar topped by a draggable 72x50px 3D convex optical lens on DPR-scaled HTML5 Canvas, real-time aperture magnification (1.0x to 1.24x), live bottom ambient reflection, 0.25x rubber-band bounds, 280ms inertia magnetic spring snap, and muted-by-default Web Audio glass ticks. Load component.js as an ES module with zero dependencies. Configure active (0-3), hue (cyan/amber/rose/violet), show-labels, and sound, and listen to pg-optical-nav-change events.",
+  "prompt_sections": {
+    "en": {
+      "goal": "Transform a mobile bottom navigation bar into a tactile optical instrument where a convex glass lens refracts, magnifies, and magnetically locks onto active destinations.",
+      "layout": "304x168px obsidian optical stage (#06060A, 24px radius, 1px directional catch-light rim) with a subtle top-left active indicator and top-right mute/unmute micro-button; centered 280x64px translucent dark glass pill housing 4 minimalist linear icons and optional labels (Home, Discover, Saved, Profile) beneath a DPR-scaled Canvas 72x50px convex optical lens with curved upper-left specular highlight and synced bottom floor reflection.",
+      "states": "Defaults to active 0 (Home) in cyan hue with sound muted; tapping any icon springs the lens across while holding and dragging continuously glides along the full capsule with 0.25x rubber-band resistance beyond the left and right edges; toggling show-labels cleanly switches between icon+label and icon-only layouts.",
+      "motion": "60fps requestAnimationFrame drives dual DPR canvases and continuous spring physics (stiffness 430, damping 31, ~280ms magnetic settle) with pointer scale compensation and mid-flight interruption; icons inside the 38px lens aperture smoothly scale(1.0->1.24) with cosine-bell falloff and pure-white luminescence; dragging over each icon center emits an 18ms Web Audio glass tick when sound is enabled, and prefers-reduced-motion snaps cleanly."
+    },
+    "zh": {
+      "goal": "将移动端底部导航栏重塑为浮光光学透镜交互：横向拖动立体磨砂玻璃透镜扫过图标时实时折射放大、投射底边倒影并精准磁吸落位。",
+      "layout": "304×168px 深黑曜石光学底座（#06060A、24px radius、1px 方向高光描边），顶部内置精简激活态标识与静音微按钮；中央悬浮 280×64px 暗黑磨砂玻璃胶囊，排布 4 枚极简线性图标与微型标签（Home / Discover / Saved / Profile），上方由双层高 DPR Canvas 渲染 72×50px 凸面光学透镜、左上弧形镜面高光及随动底部环境倒影。",
+      "states": "默认停驻 0（Home，冰川蓝光色，默认静音）；点击图标触发弹簧滑移，按住透镜可跨全栏顺滑拖拽（自动补偿卡片缩放比），越过左右边界施加 0.25× 橡皮筋阻力；支持通过 show-labels 切换图文/纯图标形态及键盘左右键切换。",
+      "motion": "60fps requestAnimationFrame 驱动双层 Canvas 光晕与连续弹簧求解（刚度 430、阻尼 31、约 280ms 磁吸落位），支持随时打断与速度惯性预测落点；仅位于透镜 38px 孔径内的图标按余弦核平滑放大 scale(1.0→1.24) 并点亮纯白微晕；开启音效后每越过图标中心点触发 18ms Web Audio 玻璃微咔嗒音，prefers-reduced-motion 下静默定格切换。"
+    }
+  },
+  "use_cases": {
+    "en": [
+      "Mobile-first dark-mode consumer apps, media players, and spatial-glass navigation docks",
+      "Interactive onboarding or showcase hero components demonstrating tactile lens physics",
+      "Floating desktop toolbars and creative suite mode switchers"
+    ],
+    "zh": [
+      "暗黑美学移动端 App、影音播放器与空间玻璃风格底部导航栏",
+      "产品官网交互展示件与高质感透镜折射微交互示范",
+      "桌面端悬浮模式切换胶囊与创意工具主导航条"
+    ]
+  }
+}

@@ -1,0 +1,98 @@
+{
+  "id": "pg-71",
+  "name": "Share & Copy Link Card",
+  "name_en": "Share & Copy Link Card",
+  "name_zh": "分享与复制链接卡",
+  "slug": "share-copy-link-card",
+  "category": "Cards",
+  "category_en": "Cards",
+  "category_zh": "卡片",
+  "categories": [
+    "cards"
+  ],
+  "platforms": [
+    "web"
+  ],
+  "description": "Precision 286px ceramic share card combining an Anyone/Invited permission toggle (globe/lock SVG morph), recessed monospace URL well with 380ms warm-orange light-beam sweep, and a 240ms spring Copy -> Copied button with real clipboard support.",
+  "description_en": "Precision 286px ceramic share card combining an Anyone/Invited permission toggle (globe/lock SVG morph), recessed monospace URL well with 380ms warm-orange light-beam sweep, and a 240ms spring Copy -> Copied button with real clipboard support.",
+  "description_zh": "286px 高频协作分享精工卡片：上行地球/锁形图标与 Anyone ↔ Invited 权限胶囊以 180ms 弹簧微滚切换；下行微凹等宽 URL 槽（penglet.design/s/k8x2）配高对比 Copy 键，点击即触发 380ms 暖橙微光束扫过并 240ms 弹簧形变为 Copied ✓，1.8s 后优雅复原。",
+  "tags": [
+    "share",
+    "copy",
+    "link",
+    "clipboard",
+    "permission",
+    "collaboration",
+    "url",
+    "tools"
+  ],
+  "params": [
+    {
+      "name": "access",
+      "label": "Link access",
+      "label_en": "Link access",
+      "label_zh": "访问权限",
+      "type": "select",
+      "options": [
+        "anyone",
+        "invited"
+      ],
+      "default": "anyone"
+    },
+    {
+      "name": "copied",
+      "label": "Copied state",
+      "label_en": "Copied state",
+      "label_zh": "已复制状态",
+      "type": "boolean",
+      "default": false
+    },
+    {
+      "name": "show-access",
+      "label": "Permission row",
+      "label_en": "Permission row",
+      "label_zh": "显示权限行",
+      "type": "boolean",
+      "default": true
+    },
+    {
+      "name": "variant",
+      "label": "Card layout",
+      "label_en": "Card layout",
+      "label_zh": "卡片形态",
+      "type": "select",
+      "options": [
+        "ceramic",
+        "compact-bar"
+      ],
+      "default": "ceramic"
+    }
+  ],
+  "prompt": "Integrate the <pg-share-copy-link-card> Web Component from Penglet for a 286px ceramic share card with an Anyone/Invited permission switch (globe/lock morph), recessed monospace URL bar with 380ms light-beam sweep, and 240ms Copy -> Copied spring feedback with safe clipboard fallback. Load component.js as an ES module with zero dependencies. Configure access (anyone/invited), copied, show-access, and variant (ceramic/compact-bar), and listen to pg-share-copy and pg-share-access events.",
+  "prompt_sections": {
+    "en": {
+      "goal": "Craft an unmistakable, satisfying share-and-copy link widget with tactile permission toggling and luminous copy confirmation.",
+      "layout": "Borderless stage centering a 286px ceramic/charcoal card (18px radius, or streamlined 15px compact-bar variant): top row pairs a 24px globe/lock icon badge and Share link heading with an Anyone / Invited toggle pill; bottom row places a 36px recessed monospace URL slot (penglet.design/s/k8x2) beside a high-contrast Copy trigger.",
+      "states": "Defaults to anyone access and uncopied state; clicking the permission pill swaps between Anyone (globe, emerald dot) and Invited (lock, warm-orange dot); clicking Copy writes to the clipboard with graceful fallback, sweeps a warm light beam across the URL well, morphs the button into Copied ✓, and restores to Copy after 1.8s.",
+      "motion": "Globe and lock icons cross-morph via 180ms cubic-bezier(0.34, 1.5, 0.64, 1) scale(0.65->1) and ±18deg rotation alongside a 180ms vertical label roll; clicking Copy fires a 380ms cubic-bezier(0.22, 1, 0.36, 1) angled 105deg light-beam sweep across the URL well while morphing Copy -> Copied ✓ in 240ms cubic-bezier(0.34, 1.48, 0.64, 1) with 220ms checkmark reveal; repeated clicks cleanly restart timers with full prefers-reduced-motion degradation."
+    },
+    "zh": {
+      "goal": "以精工陶瓷质感与细腻微光反馈打磨高频分享复制卡片，让权限切换与链接复制瞬间充满确定感。",
+      "layout": "展台居中呈现 286px 陶瓷 / 暖炭黑分享卡（18px radius，支持 compact-bar 单条精简态）：上行左侧为 24px 地球/锁形图标与 Share link 标题，右侧配 Anyone ↔ Invited 权限切换胶囊；下行由 36px 微凹等宽 URL 展示槽（penglet.design/s/k8x2）紧接高对比 Copy 按钮。",
+      "states": "默认处于 Anyone 公开态与待复制态；点击权限胶囊即时切换 Anyone（地球/绿点）与 Invited（锁形/暖橙点）；点击 Copy 安全写入剪贴板、点亮微光扫描并形变为 Copied ✓，1.8s 后平滑恢复 Copy。",
+      "motion": "地球与锁形 SVG 以 180ms cubic-bezier(0.34, 1.5, 0.64, 1) 完成缩放旋转互换（scale 0.65↔1、±18deg）并伴随 180ms 文案上滚；点击 Copy 触发 380ms 105° 暖橙微光束横扫 URL 槽，按钮同步以 240ms cubic-bezier(0.34, 1.48, 0.64, 1) 弹性形变为翡翠绿 Copied ✓（220ms 勾号展开），连点无缝重置计时并完整支持 prefers-reduced-motion。"
+    }
+  },
+  "use_cases": {
+    "en": [
+      "Collaborative document, Figma/Notion-style share popovers, and invite dialogs",
+      "Referral code widgets, preview deployment URL bars, and API key copy rows",
+      "Mobile share sheets requiring quick public/private link toggling"
+    ],
+    "zh": [
+      "协作文档、设计稿与云盘文件的分享设置与复制链接浮层",
+      "邀请码推广卡片、预览环境部署地址与短链复制条",
+      "需要一键切换公开/受邀权限的移动端与 SaaS 分享面板"
+    ]
+  }
+}

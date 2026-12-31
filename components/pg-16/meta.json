@@ -1,0 +1,95 @@
+{
+  "id": "pg-16",
+  "name": "Inline Diff Approval",
+  "name_en": "Inline Diff Approval",
+  "name_zh": "行内修改确认卡",
+  "slug": "inline-diff-approval",
+  "category": "Feedback",
+  "category_en": "Feedback",
+  "category_zh": "弹窗反馈",
+  "categories": [
+    "feedback"
+  ],
+  "platforms": [
+    "web"
+  ],
+  "description": "Compact code patch confirmation card with low-saturation red/green inline diff lines, Accept/Reject actions, and deterministic applied/rejected states.",
+  "description_en": "Compact code patch confirmation card with low-saturation red/green inline diff lines, Accept/Reject actions, and deterministic applied/rejected states.",
+  "description_zh": "展示 4 行低饱和红绿行内 Diff 的紧凑代码修改审批卡，提供 Accept 与 Reject 操作并支持状态回执与重置。",
+  "tags": [
+    "diff",
+    "approval",
+    "code",
+    "patch",
+    "review"
+  ],
+  "params": [
+    {
+      "name": "filename",
+      "label": "Filename label",
+      "label_en": "Filename label",
+      "label_zh": "文件名标签",
+      "type": "string",
+      "default": "config/rate-limit.ts"
+    },
+    {
+      "name": "view-mode",
+      "label": "Diff view mode",
+      "label_en": "Diff view mode",
+      "label_zh": "Diff 视图模式",
+      "type": "select",
+      "options": [
+        "Unified",
+        "Compact"
+      ],
+      "default": "Unified"
+    },
+    {
+      "name": "line-style",
+      "label": "Change highlight style",
+      "label_en": "Change highlight style",
+      "label_zh": "变更行高亮风格",
+      "type": "select",
+      "options": [
+        "tinted",
+        "gutter"
+      ],
+      "default": "tinted"
+    },
+    {
+      "name": "show-line-numbers",
+      "label": "Show line numbers",
+      "label_en": "Show line numbers",
+      "label_zh": "显示行号",
+      "type": "boolean",
+      "default": true
+    }
+  ],
+  "prompt": "Integrate the <pg-inline-diff-approval> Web Component from Penglet for inline code diff approvals. Load component.js as an ES module with zero dependencies. Configure filename, view-mode (Unified/Compact), line-style (tinted/gutter), and show-line-numbers attributes, and handle pg-diff-applied, pg-diff-rejected, and pg-diff-pending events.",
+  "prompt_sections": {
+    "en": {
+      "goal": "Let developers inspect exact config or code line changes in place before an AI coding agent writes to disk, reducing diff fatigue.",
+      "layout": "Crisp confirmation card (18px radius) with monospace filename header and +2/-1 counter, a 4-line bordered diff block supporting Unified/Compact views and tinted/gutter styles, and a pill Accept/Reject bar.",
+      "states": "Starts in pending review; clicking Accept transitions to applied (soft emerald banner + Reset) while Reject transitions to rejected (warm red banner + Reset).",
+      "motion": "Restrained 160-200ms border tint and button press scale (0.97) transitions, respecting prefers-reduced-motion."
+    },
+    "zh": {
+      "goal": "让开发者在编程 Agent 写入文件前就地审阅关键代码与配置变更，避免跳转全屏 Diff 带来的上下文割裂。",
+      "layout": "精致圆角审批卡（18px 圆角），顶部显示等宽文件名与 +2/-1 统计，中间为支持 Unified/Compact 视图与 tinted/gutter 高亮风格的 4 行代码 Diff 区，底部为 Accept/Reject 胶囊栏。",
+      "states": "默认处于 pending 待审状态；点击 Accept 平滑进入 applied（浅绿回执 + Reset），点击 Reject 进入 rejected（暖红回执 + Reset）。",
+      "motion": "边框着色与按钮轻压（0.97）保持 160-200ms 克制缓出过渡，完整兼容 prefers-reduced-motion。"
+    }
+  },
+  "use_cases": {
+    "en": [
+      "AI IDE inline patch review before applying edits to configuration or source files",
+      "Pull request copilot proposing small single-hunk bug fixes inside chat threads",
+      "Automated infrastructure or policy file updates requiring explicit sign-off"
+    ],
+    "zh": [
+      "AI 编程工具在落盘修改配置或源码前的行内 Patch 审阅",
+      "PR 助手在对话流中直接提议小范围修复并由开发者一键采纳",
+      "自动化基础设施或权限策略变更前的明确确认环节"
+    ]
+  }
+}

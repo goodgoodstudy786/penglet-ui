@@ -1,0 +1,97 @@
+{
+  "id": "pg-27",
+  "name": "Spring Bottom Sheet",
+  "name_en": "Spring Bottom Sheet",
+  "name_zh": "移动端阻尼底部抽屉",
+  "slug": "spring-bottom-sheet",
+  "category": "Feedback",
+  "category_en": "Feedback",
+  "category_zh": "弹窗反馈",
+  "categories": [
+    "feedback"
+  ],
+  "platforms": [
+    "app"
+  ],
+  "description": "Minimal hairline mobile viewport showcasing an iOS-depth spring bottom sheet with scale(0.94) page recede, rubber-band grab-handle drag-to-dismiss, and quick action rows.",
+  "description_en": "Minimal hairline mobile viewport showcasing an iOS-depth spring bottom sheet with scale(0.94) page recede, rubber-band grab-handle drag-to-dismiss, and quick action rows.",
+  "description_zh": "极细圆角迷你手机视口内的 iOS 景深阻尼底部抽屉：展开时底层页面微缩后退 scale(0.94) 并淡入遮罩，支持按住顶部抓手向下跟手拖拽关闭或未达阈值弹性回弹。",
+  "tags": [
+    "sheet",
+    "drawer",
+    "mobile",
+    "ios",
+    "spring",
+    "tools",
+    "hardware"
+  ],
+  "params": [
+    {
+      "name": "open",
+      "label": "Sheet open",
+      "label_en": "Sheet open",
+      "label_zh": "抽屉展开状态",
+      "type": "boolean",
+      "default": true
+    },
+    {
+      "name": "depth-scale",
+      "label": "Backdrop depth scale",
+      "label_en": "Backdrop depth scale",
+      "label_zh": "背景景深缩放",
+      "type": "boolean",
+      "default": true
+    },
+    {
+      "name": "damping",
+      "label": "Spring damping",
+      "label_en": "Spring damping",
+      "label_zh": "阻尼弹性",
+      "type": "select",
+      "options": [
+        "Snappy",
+        "Soft"
+      ],
+      "default": "Snappy"
+    },
+    {
+      "name": "preset",
+      "label": "Action preset",
+      "label_en": "Action preset",
+      "label_zh": "操作项预设",
+      "type": "select",
+      "options": [
+        "Share",
+        "Filter"
+      ],
+      "default": "Share"
+    }
+  ],
+  "prompt": "Integrate the <pg-spring-bottom-sheet> Web Component from Penglet for an iOS-depth mobile bottom sheet with rubber-band drag-to-dismiss. Load component.js as an ES module with zero dependencies. Configure open, depth-scale, damping (Snappy/Soft), and preset (Share/Filter) attributes, call setOpen(), and listen to pg-sheet-toggle and pg-sheet-action events.",
+  "prompt_sections": {
+    "en": {
+      "goal": "Deliver authentic iOS bottom-sheet depth, rubber-band drag physics, and threshold snap-back inside a compact self-contained mobile viewport preview.",
+      "layout": "Minimal 22px radius hairline mobile viewport floating directly on a micro-dotted stage, layering a receding mini page with a Share & Export trigger beneath a ceramic/anodized 18px-top-radius sheet, grab handle, and three quick action rows.",
+      "states": "Opening recedes the background page to scale(0.94) under a soft scrim while springing the sheet upward; dragging the grab handle downward tracks 1:1 and dynamically interpolates page scale and scrim opacity, snapping back under 40px or dismissing past threshold.",
+      "motion": "390ms Snappy cubic-bezier(0.34, 1.24, 0.64, 1) or 520ms Soft spring curves, 0.16x upward rubber-band drag resistance, tactile row confirmations, and full prefers-reduced-motion support."
+    },
+    "zh": {
+      "goal": "以极简克制的迷你手机视口呈现原生 iOS 级景深底部抽屉、顶部抓手跟手拖拽关闭与未达阈值弹性回弹手感。",
+      "layout": "22px 极细圆角轮廓视口直接悬浮于微点阵展台，内部包含带 Share & Export 触发键的底层小页面、柔和暗化遮罩，以及带顶部抓手与 3 条快捷操作行的陶瓷/阳极氧化底部抽屉。",
+      "states": "展开时底层页面平滑微缩后退至 scale(0.94)；按住顶部抓手向下拖拽实时联动抽屉位移、遮罩透明度与背景缩放比例，超过 40px 阈值松手顺滑收起，未达阈值则弹性回弹；支持 Share / Filter 两套预设。",
+      "motion": "支持 390ms Snappy（cubic-bezier(0.34, 1.24, 0.64, 1)）与 520ms Soft 两档弹簧曲线，向上拉动具 0.16x 橡皮筋阻尼，完整适配 prefers-reduced-motion。"
+    }
+  },
+  "use_cases": {
+    "en": [
+      "Mobile share, export, and quick-action sheets in responsive web apps and PWAs",
+      "Touch-friendly filter and sort drawers with real drag-to-dismiss gesture support",
+      "Design-system documentation previews comparing Snappy vs Soft iOS sheet damping"
+    ],
+    "zh": [
+      "响应式 Web 与移动端 App 的分享、导出与快捷操作底部抽屉",
+      "支持跟手拖拽关闭与阈值回弹的移动端筛选排序面板",
+      "对比 Snappy / Soft 阻尼曲线与背景景深缩放效果的交互原型"
+    ]
+  }
+}

@@ -1,0 +1,104 @@
+{
+  "id": "pg-77",
+  "name": "Luminous Optical Slider",
+  "name_en": "Luminous Optical Slider",
+  "name_zh": "浮光高斯波浪刻度滑块",
+  "slug": "luminous-optical-slider",
+  "category": "Toggles",
+  "category_en": "Toggles",
+  "category_zh": "开关滑块",
+  "categories": [
+    "controls"
+  ],
+  "platforms": [
+    "app"
+  ],
+  "description": "Obsidian 72px frosted glass slider with a live HTML5 Canvas flowing optical mist backdrop, 36 precision vertical ticks lifted along a real-time Gaussian bell curve around a pure-white glowing light blade, ambient bottom edge bleed, and 4%-detent Web Audio ratchet clicks.",
+  "description_en": "Obsidian 72px frosted glass slider with a live HTML5 Canvas flowing optical mist backdrop, 36 precision vertical ticks lifted along a real-time Gaussian bell curve around a pure-white glowing light blade, ambient bottom edge bleed, and 4%-detent Web Audio ratchet clicks.",
+  "description_zh": "304px 黑曜石底座与 72px 暗黑通透玻璃滑块胶囊：内置 60fps HTML5 Canvas 流动光雾与跟随光刃的底部环境溢光；中部 36 根精密刻度线围绕纯白高光垂直光刃按高斯分布曲线物理抬升并由亮白向主题光色逐级点亮，支持缩放补偿顺滑拖拽、每 4% 刻度 Web Audio 机械棘轮微音及双击图标快捷切档（25% / 75% / 100%）。",
+  "tags": [
+    "slider",
+    "optical",
+    "glass",
+    "gaussian",
+    "canvas",
+    "brightness",
+    "volume",
+    "audio",
+    "micro"
+  ],
+  "params": [
+    {
+      "name": "value",
+      "label": "Level (%)",
+      "label_en": "Level (%)",
+      "label_zh": "当前数值 (%)",
+      "type": "number",
+      "min": 0,
+      "max": 100,
+      "step": 1,
+      "default": 72
+    },
+    {
+      "name": "hue",
+      "label": "Optical hue",
+      "label_en": "Optical hue",
+      "label_zh": "浮光色相",
+      "type": "select",
+      "options": [
+        "rose",
+        "amber",
+        "cyan",
+        "violet"
+      ],
+      "default": "rose"
+    },
+    {
+      "name": "sound",
+      "label": "Ratchet sound",
+      "label_en": "Ratchet sound",
+      "label_zh": "棘轮微音效",
+      "type": "boolean",
+      "default": true
+    },
+    {
+      "name": "icon",
+      "label": "Left icon",
+      "label_en": "Left icon",
+      "label_zh": "左侧图标",
+      "type": "select",
+      "options": [
+        "brightness",
+        "volume"
+      ],
+      "default": "brightness"
+    }
+  ],
+  "prompt": "Integrate the <pg-luminous-optical-slider> Web Component from Penglet for a 72px dark frosted glass slider with a live Canvas mist backdrop, 36 Gaussian-wave vertical ticks illuminated around a glowing white light blade, real-time bottom ambient bleed, double-click preset cycling (25/75/100%), and Web Audio 4%-detent clicks. Load component.js as an ES module with zero dependencies. Configure value (0-100), hue (rose/amber/cyan/violet), sound, and icon (brightness/volume), and listen to pg-optical-slider-change events.",
+  "prompt_sections": {
+    "en": {
+      "goal": "Reimagine brightness and volume sliders as an optical glass instrument where a glowing light blade physically lifts neighboring ticks in a luminous Gaussian wave.",
+      "layout": "Self-contained 304px obsidian base (#06060A, 24px radius) suspending a 280x72px frosted dark glass pill (rgba(18,18,26,0.58), blur 22px, 1px directional specular rim) layered over an embedded HTML5 Canvas mist shader: left dynamic brightness/volume icon with value-scaled halo, center 36 vertical rounded ticks + pure-white glowing vertical light blade, right tabular percentage readout (72%).",
+      "states": "Defaults to 72% in rose optical hue; clicking or dragging smoothly updates the light blade, Gaussian tick wave, icon halo, and Canvas bottom ambient bleed; double-clicking the left icon springs between 25%, 75%, and 100%; ArrowLeft/ArrowRight keys step cleanly.",
+      "motion": "60fps requestAnimationFrame drives the Canvas optical mist and smoothly lerps programmatic value jumps while dragging tracks pointer coordinates 1:1 with zero jitter; ticks follow exp(-d^2 / (2*2.35^2)) scaleY(0.30->1.02) lifting 7-9 neighboring bars into white-to-hue luminescence; every 4% detent emits a 16ms pitch-mapped Web Audio ratchet click; honors prefers-reduced-motion cleanly by pausing ambient mist."
+    },
+    "zh": {
+      "goal": "将亮度与音量调节滑块升维为浮光光学仪表，以纯白发光光刃物理托起高斯波浪刻度并投射实时边缘溢光。",
+      "layout": "自带 304px 深黑曜石底座（#06060A、24px radius），中央悬浮 280×72px 暗黑磨砂玻璃胶囊（22px 模糊 + 1px 方向高光描边 + 内嵌 HTML5 Canvas 光雾画布）：左侧随百分比呼吸缩放光晕的亮度/音量图标、中部 36 根精密圆角竖向刻度与纯白高光光刃、右侧等宽实时百分比（72%）。",
+      "states": "默认停驻 72%（丝绸粉光色）；点击或左右拖拽实时同步光刃、高斯刻度波峰、图标光晕及玻璃底边溢光；双击左侧图标平滑切换 25% / 75% / 100%，支持键盘方向键精准步进。",
+      "motion": "60fps requestAnimationFrame 驱动流动光雾与非拖拽时的平滑插值，拖拽时通过坐标比例天然补偿卡片缩放比实现零抖动跟手；36 根刻度按高斯分布 exp(-d² / 2σ²)（σ=2.35）平滑抬升 scaleY(0.30→1.02) 并由暗灰渐变点亮至纯白核心；每越过 4% 触发 16ms 音高随动 Web Audio 棘轮微音，并在 prefers-reduced-motion 下静默定格背景光雾。"
+    }
+  },
+  "use_cases": {
+    "en": [
+      "Media player volume, studio lighting dimmer, and smart-home brightness controls",
+      "Creative audio/photo editors requiring precision dark-mode optical faders",
+      "Showcase micro-interactions demonstrating Canvas lighting and Web Audio tactility"
+    ],
+    "zh": [
+      "影音播放器音量条、智能家居调光器与暗黑创意软件推子控件",
+      "设计、音频与摄影后期应用的精密暗夜光学参数调节条",
+      "融合 Canvas 光雾、高斯波浪物理与 Web Audio 棘轮触感的旗舰展示件"
+    ]
+  }
+}

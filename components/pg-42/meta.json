@@ -1,0 +1,101 @@
+{
+  "id": "pg-42",
+  "name": "Draggable Spring Sidebar",
+  "name_en": "Draggable Spring Sidebar",
+  "name_zh": "可拖拽折叠侧边栏",
+  "slug": "draggable-spring-sidebar",
+  "category": "Navigation",
+  "category_en": "Navigation",
+  "category_zh": "导航",
+  "categories": [
+    "navigation"
+  ],
+  "platforms": [
+    "web"
+  ],
+  "description": "Mini SaaS viewport featuring a tactile Workspace navigation sidebar that collapses into a 52px icon rail via top toggle button or dragging the right-edge handle across threshold, with a shared vertical spring active indicator and frosted tooltips.",
+  "description_en": "Mini SaaS viewport featuring a tactile Workspace navigation sidebar that collapses into a 52px icon rail via top toggle button or dragging the right-edge handle across threshold, with a shared vertical spring active indicator and frosted tooltips.",
+  "description_zh": "面向 Web 后台与 AI 工作台的精工可拖拽侧边栏视口：支持点击右上角折叠键或直接按住右边缘微手柄拖拽，跨过阈值后弹簧收缩为 52px 纯图标轨，配共享垂直弹簧高亮条与收起态悬浮磨砂 Tooltip。",
+  "tags": [
+    "sidebar",
+    "navigation",
+    "drawer",
+    "resizable",
+    "spring",
+    "workspace",
+    "tools",
+    "saas"
+  ],
+  "params": [
+    {
+      "name": "collapsed",
+      "label": "Collapsed rail",
+      "label_en": "Collapsed rail",
+      "label_zh": "默认收起",
+      "type": "boolean",
+      "default": false
+    },
+    {
+      "name": "show-handle",
+      "label": "Highlight drag handle",
+      "label_en": "Highlight drag handle",
+      "label_zh": "手柄高亮提示",
+      "type": "boolean",
+      "default": true
+    },
+    {
+      "name": "active",
+      "label": "Active item",
+      "label_en": "Active item",
+      "label_zh": "活跃导航项",
+      "type": "select",
+      "options": [
+        "Overview",
+        "Projects",
+        "Analytics",
+        "Prompts",
+        "Settings"
+      ],
+      "default": "Overview"
+    },
+    {
+      "name": "accent",
+      "label": "Accent color",
+      "label_en": "Accent color",
+      "label_zh": "强调色",
+      "type": "select",
+      "options": [
+        "Amber",
+        "Ink"
+      ],
+      "default": "Amber"
+    }
+  ],
+  "prompt": "Integrate the <pg-draggable-spring-sidebar> Web Component from Penglet for a tactile resizable workspace navigation rail with drag-to-collapse spring snapping and collapsed frosted tooltips. Load component.js as an ES module with zero dependencies. Configure collapsed, show-handle, active (Overview/Projects/Analytics/Prompts/Settings), and accent (Amber/Ink) attributes, and listen to pg-sidebar-toggle and pg-sidebar-select events.",
+  "prompt_sections": {
+    "en": {
+      "goal": "Elevate standard SaaS and AI workspace sidebars into a tactile dual-control rail supporting both click-toggle and direct edge dragging with threshold spring snapping and zero canvas jitter.",
+      "layout": "368x222px mini web app viewport (18px radius) splitting a tonal matte left sidebar (144px expanded / 52px collapsed icon rail, Workspace mark, collapse button, 5 nav items, right-edge vertical grip handle) from a seamless flexible right canvas displaying live breadcrumb, width readout, KPI tiles, and activity rows.",
+      "states": "Clicking the top-right toggle or dragging the right-edge separator below the 98px threshold springs the sidebar smoothly into a 52px icon rail while fading text labels and centering icons on a fixed optical axis; selecting any of the 5 items slides a shared vertical indicator pill with a 2.5px left accent bar; hovering icons in collapsed mode floats frosted glass tooltips over the canvas.",
+      "motion": "360ms cubic-bezier(0.34, 1.36, 0.64, 1) threshold snap and toggle width spring, 280ms cubic-bezier(0.34, 1.38, 0.64, 1) vertical active pill glide, 150-200ms label opacity fade and collapsed tooltip slide-in, 220ms drag grip stretch, and instant transitions under prefers-reduced-motion."
+    },
+    "zh": {
+      "goal": "将 Web 后台与 AI 工作台标配的左侧导航栏升级为支持点击折叠与边缘直接拖拽的高质感弹簧侧栏，兼顾宽屏信息密度与收起态极简纯图标轨体验。",
+      "layout": "368×222px 迷你 Web 应用视口（18px 圆角），左侧为带微弱底色差的磨砂侧边栏（展开 144px / 收起 52px，含 Workspace 标识、右上角折叠钮、5 项导航与右边缘垂直微手柄），右侧为主画布区（实时面包屑、宽度像素读数、指标卡片与动态列表）。",
+      "states": "点击右上角极简折叠键或按住右边缘手柄向左拖拽跨过 98px 阈值时，侧栏弹簧收缩至 52px 图标轨，文字标签淡出而图标沿固定中轴稳态居中、右侧主画布无缝延展零抖动；切换导航项时共享垂直高亮条与左侧 2.5px 强调竖条弹性滑动；收起态悬停图标在右侧浮现磨砂 Tooltip。",
+      "motion": "展开/收起与拖拽松手归位采用 360ms cubic-bezier(0.34, 1.36, 0.64, 1) 弹簧过渡，共享垂直高亮条 280ms cubic-bezier(0.34, 1.38, 0.64, 1) 滑动，文字淡出与磨砂 Tooltip 浮现 150-200ms，拖拽手柄悬停延展 220ms，完整遵循 prefers-reduced-motion。"
+    }
+  },
+  "use_cases": {
+    "en": [
+      "AI agent workspaces and prompt studios needing a collapsible tool navigation rail",
+      "B2B SaaS dashboards allowing power users to drag-resize or compact the left sidebar",
+      "Responsive web app shells pairing a fixed icon rail with hover frosted tooltips"
+    ],
+    "zh": [
+      "AI 工作台、智能体控制台与 Prompt Studio 的可折叠左侧主导航栏",
+      "B2B SaaS 后台与数据平台中支持边缘拖拽调宽与一键收起的侧边栏交互",
+      "兼顾窄屏空间与效率的 52px 纯图标轨 + 悬浮磨砂 Tooltip 导航方案"
+    ]
+  }
+}

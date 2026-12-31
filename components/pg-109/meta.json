@@ -1,0 +1,99 @@
+{
+  "id": "pg-109",
+  "name": "Hover Expand Gallery",
+  "name_en": "Hover Expand Gallery",
+  "name_zh": "悬停手风琴画廊",
+  "slug": "hover-expand-gallery",
+  "category": "Cards",
+  "category_en": "Cards",
+  "category_zh": "卡片",
+  "categories": [
+    "cards"
+  ],
+  "platforms": [
+    "web"
+  ],
+  "description": "Five large-radius vertical editorial cards arranged side-by-side in an interruptible spring-eased accordion gallery (480ms cubic-bezier(0.22, 1, 0.36, 1)). Defaulting to card 1 expanded and cards 2–5 folded into slender spines, hovering or clicking smoothly expands any card while compressing siblings. Zero external images: each card renders a bespoke atmospheric lighting gradient, fine film-grain noise texture, and minimalist architectural/landscape light-and-shadow SVG composition across 5 curated themes (Warm Dunes, Kyoto Moss, Terracotta Arch, Nordic Mist, Dusk Horizon), pairing 90° vertical spine titles when collapsed with crisp bottom-left editorial titles, subtitles, and index badges over a restrained bottom vignette when expanded.",
+  "description_en": "Five large-radius vertical editorial cards arranged side-by-side in an interruptible spring-eased accordion gallery (480ms cubic-bezier(0.22, 1, 0.36, 1)). Defaulting to card 1 expanded and cards 2–5 folded into slender spines, hovering or clicking smoothly expands any card while compressing siblings. Zero external images: each card renders a bespoke atmospheric lighting gradient, fine film-grain noise texture, and minimalist architectural/landscape light-and-shadow SVG composition across 5 curated themes (Warm Dunes, Kyoto Moss, Terracotta Arch, Nordic Mist, Dusk Horizon), pairing 90° vertical spine titles when collapsed with crisp bottom-left editorial titles, subtitles, and index badges over a restrained bottom vignette when expanded.",
+  "description_zh": "5 张大圆角竖版视觉卡片并排组成可随时打断的丝滑手风琴画廊（480ms cubic-bezier(0.22, 1, 0.36, 1)）。默认第 1 张横向展开、其余 4 张收拢为精致竖条，鼠标悬停或点击任意卡片流畅展开并挤压其余卡片。零外链图片，采用高级杂志感多层光影渐变、细腻胶片噪点纹理与极简建筑/几何光影 SVG 构图呈现 5 大氛围主题（暖沙丘 / 京都苔藓 / 陶土拱门 / 北欧晨雾 / 落日余晖）；收拢态底部展示 90° 竖排标题，展开态在克制暗角渐变上平滑淡入左下角横向大标题、一行副标题与编号角标。",
+  "tags": [
+    "cards",
+    "gallery",
+    "accordion",
+    "hover",
+    "editorial",
+    "svg",
+    "architecture",
+    "gradient",
+    "film-grain",
+    "layout"
+  ],
+  "params": [
+    {
+      "name": "active",
+      "label": "Expanded card (0-4)",
+      "label_en": "Expanded card (0-4)",
+      "label_zh": "展开卡片 (0-4)",
+      "type": "select",
+      "options": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "default": "0"
+    },
+    {
+      "name": "trigger",
+      "label": "Expand trigger",
+      "label_en": "Expand trigger",
+      "label_zh": "展开触发方式",
+      "type": "select",
+      "options": [
+        "hover",
+        "click"
+      ],
+      "default": "hover"
+    },
+    {
+      "name": "radius",
+      "label": "Corner radius",
+      "label_en": "Corner radius",
+      "label_zh": "卡片圆角",
+      "type": "select",
+      "options": [
+        "xl",
+        "lg"
+      ],
+      "default": "xl"
+    }
+  ],
+  "prompt": "Integrate the <pg-hover-expand-gallery> Web Component from Peng Let for a 5-card vertical editorial accordion gallery with interruptible 480ms cubic-bezier(0.22, 1, 0.36, 1) expansion on hover or click. Renders 5 self-contained atmospheric scenes with multi-stop lighting gradients, subtle SVG fractalNoise film grain, and minimalist architectural/landscape light-and-shadow SVG compositions (Warm Dunes, Kyoto Moss, Terracotta Arch, Nordic Mist, Dusk Horizon). Collapsed spines display 90° rotated vertical titles along the lower edge; expanded cards fade in a bottom-left headline, single-line subtitle, and frosted monospace index badge over a restrained bottom vignette. Configure active (0-4), trigger (hover/click), and radius (xl/lg), and listen to pg-gallery-select events.",
+  "prompt_sections": {
+    "en": {
+      "goal": "Deliver a tactile, magazine-grade 5-card horizontal accordion gallery that feels effortlessly responsive to hover and click while relying purely on procedural SVG architecture, atmospheric light, and fine film grain.",
+      "layout": "Borderless 348x220px stage housing 5 large-radius (20px default, 14px optional) vertical cards in a single flex row (7px gap); the active card holds ~56% width (flex: 4.6) while the 4 inactive spines fold neatly to ~30px strips (flex: 0.72) with crisp inner specular edges and soft elevation shadow.",
+      "states": "Defaults to active=0 (Warm Dunes), trigger=hover, and radius=xl; hovering (in hover mode), clicking, or pressing Left/Right/Home/End arrow keys expands the chosen card cleanly while collapsing siblings; collapsed spines show 90° vertical titles at the bottom, and the expanded card reveals a frosted top-left index badge (01 / 05) plus bottom-left display title and subtitle over a subtle dark vignette.",
+      "motion": "Flex-grow ratios and subtle 1.07->1.00 artwork parallax zoom transition over 480ms cubic-bezier(0.22, 1, 0.36, 1) with full mid-flight interruptibility; expanded typography fades and rises with a crisp 90ms stagger while collapsed labels cross-fade out immediately to prevent text wrapping; honors prefers-reduced-motion cleanly."
+    },
+    "zh": {
+      "goal": "打造杂志画册级 5 卡悬停手风琴画廊，完全不依赖外链图片，以高级光影渐变、细腻胶片噪点与极简建筑几何构图呈现丝滑且随时可打断的展开交互。",
+      "layout": "348×220px 无外框舞台并排呈现 5 张大圆角竖版视觉卡（默认 20px 圆角，可选 14px，卡间 7px 间隙）；展开卡占据约 56% 宽度（flex: 4.6），其余 4 张收拢为约 30px 精致竖条（flex: 0.72），边缘点缀微细内高光与轻柔投影。",
+      "states": "默认 active=0（暖沙丘 Warm Dunes）、trigger=hover、radius=xl；悬停（hover 模式）、点击或键盘左右/Home/End 方向键均可丝滑切换展开卡并同步挤压其余卡片；收拢态底部优雅展示 90° 竖排标题，展开态左上角浮现毛玻璃编号角标（01 / 05），左下角于克制暗角渐变上淡入横向大标题与一行副标题。",
+      "motion": "卡片 flex 比例与背景建筑光影构图的 1.07→1.00 微视差缩放均采用 480ms cubic-bezier(0.22, 1, 0.36, 1) 弹簧感曲线且随时可打断；展开态文案带 90ms 错峰轻盈上浮淡入，收拢瞬间即时淡出避免文字挤压换行，并完整适配 prefers-reduced-motion。"
+    }
+  },
+  "use_cases": {
+    "en": [
+      "Editorial hero galleries, travel destination spotlights, and architectural case-study showcases",
+      "Design-system moodboards, material library previews, and curated creative portfolios",
+      "Compact mobile and desktop feature carousels where all 5 options stay visible at a glance"
+    ],
+    "zh": [
+      "杂志风品牌官网首屏画廊、旅行目的地精选与建筑摄影作品集展示",
+      "设计系统灵感板、材质与主题氛围预览卡及高质感作品集模块",
+      "需要在一屏内同时保留 5 个选项视觉线索的紧凑型桌面端与移动端画廊卡片"
+    ]
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "id": "pg-22",
+  "name": "Before/After Split Slider",
+  "name_en": "Before/After Split Slider",
+  "name_zh": "交互式前后对比滑块",
+  "slug": "before-after-split-slider",
+  "category": "Toggles",
+  "category_en": "Toggles",
+  "category_zh": "开关滑块",
+  "categories": [
+    "controls"
+  ],
+  "platforms": [
+    "web"
+  ],
+  "description": "Zero-dependency architectural wireframe-to-render comparison frame with GPU clip-path splitting, pointer & touch drag handle, click-to-glide positioning, and frosted corner telemetry.",
+  "description_en": "Zero-dependency architectural wireframe-to-render comparison frame with GPU clip-path splitting, pointer & touch drag handle, click-to-glide positioning, and frosted corner telemetry.",
+  "description_zh": "零外部图片依赖的高反差建筑线框/光影渲染前后对比画框，配阳极氧化双箭头物理拖柄、鼠标与触屏丝滑拖拽、点击平滑过渡及磨砂百分比等宽读数。",
+  "tags": [
+    "comparison",
+    "slider",
+    "before-after",
+    "image",
+    "tools",
+    "hardware"
+  ],
+  "params": [
+    {
+      "name": "position",
+      "label": "Initial split (%)",
+      "label_en": "Initial split (%)",
+      "label_zh": "初始分割位置 (%)",
+      "type": "number",
+      "min": 0,
+      "max": 100,
+      "step": 1,
+      "default": 52
+    },
+    {
+      "name": "orientation",
+      "label": "Split direction",
+      "label_en": "Split direction",
+      "label_zh": "分割方向",
+      "type": "select",
+      "options": [
+        "Horizontal",
+        "Vertical"
+      ],
+      "default": "Horizontal"
+    },
+    {
+      "name": "show-percent",
+      "label": "Show percent readout",
+      "label_en": "Show percent readout",
+      "label_zh": "显示百分比读数",
+      "type": "boolean",
+      "default": true
+    },
+    {
+      "name": "accent",
+      "label": "Render theme",
+      "label_en": "Render theme",
+      "label_zh": "对比主题色",
+      "type": "select",
+      "options": [
+        "Amber",
+        "Emerald"
+      ],
+      "default": "Amber"
+    }
+  ],
+  "prompt": "Integrate the <pg-before-after-split-slider> Web Component from Penglet for tactile before/after visual comparisons. Load component.js as an ES module with zero dependencies or external image URLs. Configure position (0-100), orientation (Horizontal/Vertical), show-percent, and accent (Amber/Emerald) attributes, and listen to pg-split-change events.",
+  "prompt_sections": {
+    "en": {
+      "goal": "Present design drafts, AI image upscales, or lighting renders side by side with fluid tactile scrubbing and zero external asset dependencies.",
+      "layout": "16:10 precision 16px radius studio frame layering a monochrome architectural wireframe SVG over a warm Amber or Emerald sunlit render via CSS clip-path, bisected by a 1.5px hairline divider, centered 32px circular anodized handle, and frosted Before / After / percentage badges.",
+      "states": "Pointer and touch dragging tracks the split 1:1 with pointer capture and warm handle focus halo; clicking anywhere on the frame glides smoothly to that ratio; keyboard Arrow keys step by 2% (10% with Shift) while orientation swaps cleanly between Horizontal and Vertical.",
+      "motion": "Zero-reflow GPU clip-path scrubbing during drag, 260ms cubic-bezier(0.22, 1, 0.36, 1) click-to-glide easing, 180ms handle scale(1.08) spring on drag, and full prefers-reduced-motion support."
+    },
+    "zh": {
+      "goal": "为官网产品展示、设计稿前后对比与 AI 修图渲染提供零外部图片依赖、丝滑跟手的前后对比滑块体验。",
+      "layout": "16:10 比例 16px 圆角精工画框，纯 SVG/CSS 绘制左侧建筑线框草图与右侧暖橙（Amber）或翡翠（Emerald）光影成品，通过 clip-path 分割并配 1.5px 分割线、32px 双箭头物理圆柄及磨砂 Before / After / 百分比等宽角标。",
+      "states": "鼠标与触屏拖拽通过指针捕获实现 1:1 跟手响应并点亮手柄暖光环；点击画布任意位置平滑过渡到目标比例；支持方向键微调及 Horizontal / Vertical 方向实时切换。",
+      "motion": "拖拽期零重排 GPU clip-path 实时跟随，点击定位采用 260ms cubic-bezier(0.22, 1, 0.36, 1) 平滑滑移，按住手柄微放大 scale(1.08)，完整兼容 prefers-reduced-motion。"
+    }
+  },
+  "use_cases": {
+    "en": [
+      "Product landing pages contrasting wireframe sketches against final AI-rendered visuals",
+      "Image enhancement, background removal, and color grading before/after inspection widgets",
+      "Interactive design-system light/render comparison embeds with horizontal or vertical scrubbing"
+    ],
+    "zh": [
+      "官网产品展示区用于对比线框草图与 AI 渲染成品的高反差交互画框",
+      "修图降噪、画质超分与调色效果的实时前后对比预览组件",
+      "支持水平与垂直双方向拖拽及键盘微调的设计评审工具"
+    ]
+  }
+}

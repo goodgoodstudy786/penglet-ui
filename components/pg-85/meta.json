@@ -1,0 +1,105 @@
+{
+  "id": "pg-85",
+  "name": "Luminous Liquid Mercury Tabs",
+  "name_en": "Luminous Liquid Mercury Tabs",
+  "name_zh": "浮光水银粘连分段导航",
+  "slug": "luminous-liquid-mercury-tabs",
+  "category": "Navigation",
+  "category_en": "Navigation",
+  "category_zh": "导航",
+  "categories": [
+    "navigation"
+  ],
+  "platforms": [
+    "web"
+  ],
+  "description": "Obsidian 304x152px optical base suspending a 54px dark frosted glass segmented bar (Overview / Analytics / Billing / Team) over a DPR HTML5 Canvas liquid-mercury Metaball slider in restrained Platinum Silver: dual-droplet spring physics stretch a viscous concave bridge on switch or drag before snapping cleanly onto the target tab with real-time label illumination and muted-by-default Web Audio droplet resonance.",
+  "description_en": "Obsidian 304x152px optical base suspending a 54px dark frosted glass segmented bar (Overview / Analytics / Billing / Team) over a DPR HTML5 Canvas liquid-mercury Metaball slider in restrained Platinum Silver: dual-droplet spring physics stretch a viscous concave bridge on switch or drag before snapping cleanly onto the target tab with real-time label illumination and muted-by-default Web Audio droplet resonance.",
+  "description_zh": "304×152px 深黑曜石光学底座与 54px 通透暗黑玻璃分段胶囊（Overview / Analytics / Billing / Team），默认采用克制高级的液态铂金银色盘；底层高 DPR Canvas 以双质点弹簧耦合绘制真实水银拉丝桥接（Metaball）滑块、顶部弧形镜面高光与银白底边溢光；点击或拖拽切换时 0–140ms 拉长粘连桥、140–320ms 弹性回弹包裹目标项，支持高频连点打断与默认静音的水滴共鸣音效。",
+  "tags": [
+    "tabs",
+    "segmented",
+    "navigation",
+    "mercury",
+    "metaball",
+    "liquid",
+    "platinum",
+    "glass",
+    "canvas",
+    "audio"
+  ],
+  "params": [
+    {
+      "name": "active",
+      "label": "Active tab (0-3)",
+      "label_en": "Active tab (0-3)",
+      "label_zh": "激活标签 (0-3)",
+      "type": "number",
+      "min": 0,
+      "max": 3,
+      "step": 1,
+      "default": 0
+    },
+    {
+      "name": "hue",
+      "label": "Optical hue",
+      "label_en": "Optical hue",
+      "label_zh": "光学色盘",
+      "type": "select",
+      "options": [
+        "platinum",
+        "cyan",
+        "amber",
+        "emerald"
+      ],
+      "default": "platinum"
+    },
+    {
+      "name": "viscosity",
+      "label": "Mercury viscosity",
+      "label_en": "Mercury viscosity",
+      "label_zh": "粘滞拉丝度",
+      "type": "select",
+      "options": [
+        "liquid",
+        "subtle"
+      ],
+      "default": "liquid"
+    },
+    {
+      "name": "sound",
+      "label": "Droplet sound",
+      "label_en": "Droplet sound",
+      "label_zh": "水滴共鸣音",
+      "type": "boolean",
+      "default": false
+    }
+  ],
+  "prompt": "Integrate the <pg-luminous-liquid-mercury-tabs> Web Component from Penglet for a 304x152px obsidian optical stage suspending a 54px frosted dark glass segmented tab bar (Overview/Analytics/Billing/Team) backed by a DPR HTML5 Canvas Platinum Silver liquid-mercury Metaball slider with dual-droplet viscous bridge stretching (0-140ms stretch, 140-320ms snap), scale-compensated drag, rapid-click interruption safety, and muted-by-default Web Audio droplet resonance. Load component.js as an ES module with zero dependencies. Configure active (0-3), hue (platinum/cyan/amber/emerald), viscosity (liquid/subtle), and sound, and listen to pg-mercury-tabs-change events.",
+  "prompt_sections": {
+    "en": {
+      "goal": "Turn a 4-option segmented tab bar into a liquid-mercury optical instrument where switching or dragging stretches a specular chrome-silver Metaball bridge before snapping cleanly around the destination label.",
+      "layout": "304x152px obsidian optical base (#06060A, 24px radius, 1px directional specular rim) with a top-left active index tag and top-right mute/unmute micro-button; centered 280x54px frosted dark glass pill housing 4 labels (Overview, Analytics, Billing, Team) layered over a DPR HTML5 Canvas rendering the Platinum Silver Metaball capsule, curved mirror sheen, and subtle bottom floor reflection.",
+      "states": "Defaults to active 0 (Overview) in Platinum Silver with liquid viscosity and sound muted; clicking any tab or dragging horizontally across the pill stretches the mercury bridge continuously while brightening overlapped text toward pure white (#F8FAFC); rapid clicks mid-flight smoothly redirect both coupled droplets without snapping or breaking.",
+      "motion": "60fps requestAnimationFrame solves dual coupled springs (lead k=540/c=32 darting ahead in 0-140ms, viscous tail k=235/c=22 snapping behind in 140-320ms) to trace a concave Bézier Metaball neck proportional to separation distance and viscosity mode; dragging applies 0.25x rubber-band edge bounds; unmuted switches emit a 160ms pitch-gliding Web Audio droplet resonance; honors prefers-reduced-motion cleanly."
+    },
+    "zh": {
+      "goal": "将四段式导航栏重塑为液态铂金水银光学胶囊：切换或拖拽时双质点拉出真实粘连桥接（Metaball），断裂回弹并精准包裹目标标签。",
+      "layout": "304×152px 深黑曜石光学底座（#06060A、24px radius、1px 方向高光描边），顶部内置当前激活序号与显性静音微按钮；中央悬浮 280×54px 暗黑磨砂玻璃胶囊（Overview / Analytics / Billing / Team），底层高 DPR Canvas 绘制铂金银液态水银融合滑块、顶部镜面高光与极细银白底边溢光。",
+      "states": "默认停驻 0（Overview，液态铂金银、liquid 粘滞度、默认静音）；点击标签或横向拖拽时液态胶囊实时拉丝并随覆盖进度提亮文字至冷白 #F8FAFC；高频连续点击支持随时平滑打断，绝不跳变或断裂穿帮。",
+      "motion": "60fps requestAnimationFrame 驱动双质点耦合弹簧（前导质点 k=540/c=32 在 0–140ms 先行探出，尾随质点 k=235/c=22 在 140–320ms 拉丝回弹落位），按实时间距绘制凹弧贝塞尔水银颈部桥接；拖拽越界施加 0.25× 橡皮筋阻力，开启音效后触发 160ms Web Audio 水滴滑音共鸣，prefers-reduced-motion 下静态切换。"
+    }
+  },
+  "use_cases": {
+    "en": [
+      "SaaS dashboard view switchers (Overview / Analytics / Billing / Team) and workspace mode bars",
+      "Mobile app top segmented filters and luxury dark-mode navigation bars",
+      "Interactive motion showcases demonstrating real-time Canvas Metaball physics"
+    ],
+    "zh": [
+      "SaaS 仪表盘视图切换栏（Overview / Analytics / Billing / Team）与工作台顶部导航",
+      "暗黑高端移动端分段筛选条与设置视图切换器",
+      "展示双质点 Canvas Metaball 液态拉丝物理的旗舰微交互演示件"
+    ]
+  }
+}

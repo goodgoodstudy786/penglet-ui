@@ -1,0 +1,95 @@
+{
+  "id": "pg-65",
+  "name": "Password Strength Input",
+  "name_en": "Password Strength Input",
+  "name_zh": "密码强度实时校验框",
+  "slug": "password-strength-input",
+  "category": "Forms",
+  "category_en": "Forms",
+  "category_zh": "表单输入",
+  "categories": [
+    "forms"
+  ],
+  "platforms": [
+    "web"
+  ],
+  "description": "Minimal Apple and Linear grade 280px ceramic password card with live input, plaintext visibility toggle, one-tap Auto strong generator, 4-segment spring strength bar, and 3 morphing requirement check pills.",
+  "description_en": "Minimal Apple and Linear grade 280px ceramic password card with live input, plaintext visibility toggle, one-tap Auto strong generator, 4-segment spring strength bar, and 3 morphing requirement check pills.",
+  "description_zh": "Apple / Linear 级极简 280px 陶瓷密码表单卡片：顶部含锁形图标、实时密码框、明文/密文切换眼标与 Auto 强密码一键填充；中部 4 段圆角细轨随输入以 260ms 弹簧分段点亮过渡（暖灰 → 暖橙 #FD6D20 → 翡翠绿 #16A34A）；底部 3 枚紧凑规则胶囊满足即 200ms 弹性形变为实心勾选 ✓。",
+  "tags": [
+    "password",
+    "strength",
+    "auth",
+    "security",
+    "input",
+    "validation",
+    "form",
+    "tools"
+  ],
+  "params": [
+    {
+      "name": "preset",
+      "label": "Strength preset",
+      "label_en": "Strength preset",
+      "label_zh": "强度预设",
+      "type": "select",
+      "options": [
+        "weak",
+        "medium",
+        "strong"
+      ],
+      "default": "medium"
+    },
+    {
+      "name": "reveal",
+      "label": "Show plaintext",
+      "label_en": "Show plaintext",
+      "label_zh": "明文显示",
+      "type": "boolean",
+      "default": false
+    },
+    {
+      "name": "show-rules",
+      "label": "Rule pills",
+      "label_en": "Rule pills",
+      "label_zh": "显示规则胶囊",
+      "type": "boolean",
+      "default": true
+    },
+    {
+      "name": "show-generator",
+      "label": "Auto generator",
+      "label_en": "Auto generator",
+      "label_zh": "显示一键生成",
+      "type": "boolean",
+      "default": true
+    }
+  ],
+  "prompt": "Integrate the <pg-password-strength-input> Web Component from Penglet for a clean 280px ceramic password strength card with live evaluation, visibility toggle, one-click Auto strong password fill, 4-segment spring meter (Weak/Fair/Good/Strong), and 3 morphing check pills (8+ chars, Number, Symbol). Load component.js as an ES module with zero dependencies. Configure preset (weak/medium/strong), reveal, show-rules, and show-generator, and listen to pg-password-change and pg-password-generate events.",
+  "prompt_sections": {
+    "en": {
+      "goal": "Provide a calm, modern password creation field that turns real-time strength scoring and rule feedback into crisp ceramic micro-craft without visual noise.",
+      "layout": "Borderless stage centering a 280px ceramic/charcoal card (18px radius, 13px padding): top 40px recessed input well with lock SVG, monospace password input, Auto generator micro-key, and eye visibility toggle; middle 4-segment 4px meter rail alongside a right-aligned level readout (Weak / Fair / Good / Strong); bottom row of 3 compact rule badges (8+ chars, Number, Symbol) with 12px circular check dots.",
+      "states": "Defaults to medium preset (Atelier26, 2 bars Fair, 8+ chars and Number met); real typing recalculates score and rules on every keystroke; clicking the eye icon toggles password/text smoothly; clicking Auto fills a guaranteed 12-char strong password that lights all 4 emerald bars and checks all 3 rules.",
+      "motion": "Strength segments expand scaleX(0->1) in 260ms cubic-bezier(0.34, 1.38, 0.64, 1) with 35ms per-bar stagger while transitioning hue smoothly from warm taupe -> #FD6D20 -> #16A34A; rule dots pop from scale(0.75) to solid #16A34A scale(1) with checkmark reveal in 200ms cubic-bezier(0.34, 1.56, 0.64, 1); eye glyph cross-morphs in 200ms scale(0.7->1); rapid typing interrupts smoothly with full prefers-reduced-motion fallback."
+    },
+    "zh": {
+      "goal": "打造清爽克制的现代密码设置卡片，以 Apple / Linear 级陶瓷质感与即时分段动效呈现密码强度和规则校验反馈。",
+      "layout": "展台居中呈现 280px 陶瓷 / 暖炭黑圆角卡片（18px radius、13px 内边距）：顶部 40px 微凹输入槽集成锁形 SVG、等宽密码框、Auto 一键生成微键与明密文眼睛开关；中部为 4 段 4px 圆角细轨与右侧精炼等级词（Weak / Fair / Good / Strong）；底部一行 3 枚紧凑规则微标（8+ chars / Number / Symbol）。",
+      "states": "默认停驻 medium 示例态（2 段暖橙 Fair，已满足 8+ chars 与 Number）；真实键入即时重算 4 级强度与 3 项规则；点击眼睛图标平滑切换明文/密文；点击 Auto 一键填入 12 位强密码并瞬间点亮 4 段翡翠绿满格与全部勾选。",
+      "motion": "4 段强度轨以 260ms cubic-bezier(0.34, 1.38, 0.64, 1) 叠加每段 35ms 交错沿 scaleX(0→1) 展开，并随等级由暖灰平滑过渡至 #FD6D20 与翡翠绿 #16A34A；规则小圆点满足条件时以 200ms cubic-bezier(0.34, 1.56, 0.64, 1) 从 scale(0.75) 弹变为实心绿底勾选 ✓；高频输入随时可打断且完整适配 prefers-reduced-motion。"
+    }
+  },
+  "use_cases": {
+    "en": [
+      "SaaS sign-up, account security, and change-password settings dialogs",
+      "Onboarding registration sheets with instant strong-password autofill",
+      "Team workspace invite acceptance and vault passphrase setup flows"
+    ],
+    "zh": [
+      "SaaS 注册页、账号安全中心与修改密码设置弹窗",
+      "支持一键强密码填充的移动端注册与引导表单",
+      "团队工作区邀请激活与密钥口令设置流程"
+    ]
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "id": "pg-11",
+  "name": "Retry Card",
+  "name_en": "Retry Card",
+  "name_zh": "失败重试卡",
+  "slug": "retry-card",
+  "category": "Feedback",
+  "category_en": "Feedback",
+  "category_zh": "弹窗反馈",
+  "categories": [
+    "feedback"
+  ],
+  "platforms": [
+    "web",
+    "app"
+  ],
+  "description": "Realistic API error recovery card supporting multi-attempt retries with live retry state, updated failure reason, green recovery, and Reset.",
+  "description_en": "Realistic API error recovery card supporting multi-attempt retries with live retry state, updated failure reason, green recovery, and Reset.",
+  "description_zh": "模拟真实接口失败与多次重试过程：首次重试失败并更新原因，再次重试成功转为绿色恢复态，支持重置。",
+  "tags": [
+    "errors",
+    "retry",
+    "recovery",
+    "api"
+  ],
+  "params": [
+    {
+      "name": "attempts-to-succeed",
+      "label": "Attempts to succeed (1-3)",
+      "label_en": "Attempts to succeed (1-3)",
+      "label_zh": "成功所需次数 (1-3)",
+      "type": "number",
+      "min": 1,
+      "max": 3,
+      "step": 1,
+      "default": 2
+    },
+    {
+      "name": "error-type",
+      "label": "Error type",
+      "label_en": "Error type",
+      "label_zh": "错误类型",
+      "type": "select",
+      "options": [
+        "rate-limit",
+        "timeout",
+        "upstream-503"
+      ],
+      "default": "rate-limit"
+    }
+  ],
+  "prompt": "Integrate the <pg-retry-card> Web Component from Penglet for recoverable API failures. Load component.js as an ES module with zero dependencies. Configure attempts-to-succeed (1-3) and error-type (rate-limit/timeout/upstream-503). First retry fails with updated reason when set to 2, second retry recovers cleanly in green.",
+  "prompt_sections": {
+    "en": {
+      "goal": "Turn transient LLM or tool API failures into calm, recoverable moments where users see real attempt counts and exact failure reasons.",
+      "layout": "Soft blush-red surface card (18px radius) displaying HTTP error status, attempt counter, concise diagnostic line, and a Retry pill button with Reset.",
+      "states": "Starts in failed state; clicking Retry enters retrying (spinner + countdown), fails on early attempts with updated diagnostic text, and turns emerald green on the configured succeeding attempt.",
+      "motion": "220ms background and border tint transition from crimson blush to calm emerald, paired with a steady spinner; honors prefers-reduced-motion."
+    },
+    "zh": {
+      "goal": "将偶发的模型或工具接口报错转化为冷静、可控的恢复体验，清晰告知报错原因与当前重试次数。",
+      "layout": "浅红底色圆角卡片（18px 圆角）展示错误码、尝试次数、简明原因说明及底部 Retry / Reset 胶囊按钮。",
+      "states": "默认处于失败态；点击 Retry 进入重试加载态，在达到预设成功次数前再次报错并更新原因，成功时整卡平滑转为浅绿完成态。",
+      "motion": "底色与文字色以 220ms 物理缓出从浅红切换为森林绿，加载环平滑旋转，并尊重减弱动效设置。"
+    }
+  },
+  "use_cases": {
+    "en": [
+      "Upstream LLM 429 rate-limit or 504 timeout recovery cards inside chat threads",
+      "Webhook or third-party tool execution failures needing manual retry",
+      "Graceful degradation UI for multi-step agent pipelines"
+    ],
+    "zh": [
+      "对话流中遇到上游模型 429 限流或 504 超时时的重试恢复卡片",
+      "外部 Webhook 或插件工具调用失败后的手动重试面板",
+      "多步 Agent 工作流中的稳健错误降级与恢复模块"
+    ]
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "id": "pg-20",
+  "name": "Tactile OTP Input",
+  "name_en": "Tactile OTP Input",
+  "name_zh": "物理质感验证码输入框",
+  "slug": "tactile-otp-input",
+  "category": "Forms",
+  "category_en": "Forms",
+  "category_zh": "表单输入",
+  "categories": [
+    "forms"
+  ],
+  "platforms": [
+    "web",
+    "app"
+  ],
+  "description": "Precision 3 + 3 ceramic/anodized keycap OTP input with warm breathing focus ring, digit pop-spring, left-to-right verification shimmer wave, emerald lock-in, and micro-shake error reset.",
+  "description_en": "Precision 3 + 3 ceramic/anodized keycap OTP input with warm breathing focus ring, digit pop-spring, left-to-right verification shimmer wave, emerald lock-in, and micro-shake error reset.",
+  "description_zh": "直接悬浮于微点阵展台的 3 + 3 精密陶瓷/暖炭黑键帽验证码输入组件，具备暖橙呼吸聚焦环、输入弹性缩放、输满校验流光波浪、翡翠绿验证确认与输错物理微震清空。",
+  "tags": [
+    "otp",
+    "verification",
+    "input",
+    "form",
+    "pin",
+    "micro",
+    "hardware"
+  ],
+  "params": [
+    {
+      "name": "length",
+      "label": "Code length",
+      "label_en": "Code length",
+      "label_zh": "验证码位数",
+      "type": "select",
+      "options": [
+        "4",
+        "6"
+      ],
+      "default": "6"
+    },
+    {
+      "name": "masked",
+      "label": "Masked dots",
+      "label_en": "Masked dots",
+      "label_zh": "隐藏圆点模式",
+      "type": "boolean",
+      "default": false
+    },
+    {
+      "name": "separator",
+      "label": "Group separator",
+      "label_en": "Group separator",
+      "label_zh": "分组分隔符",
+      "type": "boolean",
+      "default": true
+    },
+    {
+      "name": "preset",
+      "label": "Trigger state",
+      "label_en": "Trigger state",
+      "label_zh": "一键触发状态",
+      "type": "select",
+      "options": [
+        "Typing",
+        "Success",
+        "Error"
+      ],
+      "default": "Typing"
+    }
+  ],
+  "prompt": "Integrate the <pg-tactile-otp-input> Web Component from Penglet for tactile 4- or 6-digit one-time passcode verification. Load component.js as an ES module with zero dependencies. Configure length (4/6), masked, separator, and preset (Typing/Success/Error) attributes, call autoFillValid(), triggerWrongCode(), or clear(), and listen to pg-otp-change and pg-otp-complete events.",
+  "prompt_sections": {
+    "en": {
+      "goal": "Turn routine 6-digit verification into a tactile hardware keypad experience where every keystroke, verification sweep, and rejection shake feels unmistakably physical.",
+      "layout": "Six precision 42px × 48px rounded keycaps (12px radius, 1px top inset specular highlight, layered ambient shadow) arranged 3 + 3 around a hairline dash separator above a single native inputmode=\"numeric\" autocomplete=\"one-time-code\" field, paired with a live status line and compact demo bar (Auto-fill Valid / Wrong code / Clear).",
+      "states": "The active slot breathes with a warm coral ring and blinking caret; each entered digit triggers a tactile pop-spring (or circular dot in Masked mode); filling all slots launches a left-to-right verifying shimmer wave that locks into emerald borders with Code verified, while Wrong code or 000000 triggers an error horizontal micro-shake, warm-red rim, and automatic reset to slot 1.",
+      "motion": "240ms cubic-bezier(0.34, 1.56, 0.64, 1) digit pop-spring, 65ms staggered verification shimmer wave, 45ms cascading emerald lock-in, 380ms horizontal micro-shake on error, damped key press at scale(0.94), and full prefers-reduced-motion support."
+    },
+    "zh": {
+      "goal": "将高频的验证码输入升级为具备陶瓷与阳极氧化键帽触感的精工微交互，让每次键入、校验波浪与输错反馈都拥有真实物理响应。",
+      "layout": "6 枚 42px × 48px 独立精密圆角键帽（12px 圆角、1px 顶部高光内描边与多层环境影），按 3 + 3 分组由细破折号分隔并叠加单一原生 inputmode=\"numeric\" autocomplete=\"one-time-code\" 输入层，下方配状态提示行与微型演示栏（Auto-fill Valid / Wrong code / Clear）。",
+      "states": "当前激活格浮现克制暖橙呼吸边框与细闪烁光标，输入数字瞬时触发弹性缩放（Masked 模式切换为精密圆点）；输满后进入 verifying 依次流光校验波浪并逐格亮起翡翠绿边框与 Code verified；点击 Wrong code 或输入 000000 触发 error 态水平微震与暖红描边，随后自动清空并聚焦回第 1 格。",
+      "motion": "输入弹性缩放采用 240ms cubic-bezier(0.34, 1.56, 0.64, 1)，校验波浪按 65ms 阶梯依次扫光，成功确认按 45ms 级联点亮，error 态执行 380ms 水平微震，按键具 scale(0.94) 阻尼按压并完整适配 prefers-reduced-motion。"
+    }
+  },
+  "use_cases": {
+    "en": [
+      "Sign-in, 2FA, and step-up SMS/email verification across desktop web apps and mobile sites",
+      "High-trust checkout, API key creation, and sensitive action confirmation modals",
+      "Masked PIN or security passcode entry with native one-time-code autofill and clipboard paste"
+    ],
+    "zh": [
+      "Web 端、移动端与官网登录、双因素认证（2FA）与短信/邮箱验证码核验",
+      "支付确认、密钥签发与高危操作二次验证的高质感交互表单",
+      "支持隐藏圆点（Masked）、原生短信自动填充与剪贴板一键粘贴的 PIN 码输入框"
+    ]
+  }
+}

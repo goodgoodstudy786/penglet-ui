@@ -1,0 +1,106 @@
+{
+  "id": "pg-105",
+  "name": "Tactile Paper-Tab Drawer",
+  "name_en": "Tactile Paper-Tab Drawer",
+  "name_zh": "杂志纸签抽屉索引栏",
+  "slug": "tactile-paper-tab-drawer",
+  "category": "Navigation",
+  "category_en": "Navigation",
+  "category_zh": "导航",
+  "categories": [
+    "navigation"
+  ],
+  "platforms": [
+    "web"
+  ],
+  "description": "High-DPR 60fps Canvas 2D physical stationery index bar (296px wide) combining a matte warm-alabaster pocket sleeve (matte charcoal in dark mode) with 4 low-saturation Kinfolk/Muji print-toned paper bookmarks (terracotta #D95D42, warm mustard #DF9F38, sage #3D8B68, misty cobalt #4A72C6; Inbox / Notes / Saved / Archive). Tapping or swiping draws the active paper tab smoothly out of the slot while its adjacent neighbors experience authentic ±3.5deg paper-friction corner micro-tilt before damping back flat, paired with subtle filtered-noise Web Audio paper rustle.",
+  "description_en": "High-DPR 60fps Canvas 2D physical stationery index bar (296px wide) combining a matte warm-alabaster pocket sleeve (matte charcoal in dark mode) with 4 low-saturation Kinfolk/Muji print-toned paper bookmarks (terracotta #D95D42, warm mustard #DF9F38, sage #3D8B68, misty cobalt #4A72C6; Inbox / Notes / Saved / Archive). Tapping or swiping draws the active paper tab smoothly out of the slot while its adjacent neighbors experience authentic ±3.5deg paper-friction corner micro-tilt before damping back flat, paired with subtle filtered-noise Web Audio paper rustle.",
+  "description_zh": "高 DPR 60fps 原生 Canvas 2D 实体文具索引栏（296px 宽）：下半部为带纸边高光与自然底影的哑光灰白收纳挡板（深色模式哑光炭黑），后方整齐插着 4 枚低饱和杂志印刷色纸质索引签（陶土红 #D95D42 / 温暖芥末黄 #DF9F38 / 鼠尾草绿 #3D8B68 / 雾霾钴蓝 #4A72C6，对应 Inbox / Notes / Saved / Archive）。点击或横向划选时，选中纸签以 300ms 弹性弹簧抽出露出图标与标题，左右紧邻纸签同步产生真实的 ±3.5° 摩擦微翘再阻尼回正，伴随轻柔 Web Audio 过滤白噪纸张滑动微音。",
+  "tags": [
+    "navigation",
+    "tabs",
+    "paper",
+    "stationery",
+    "editorial",
+    "drawer",
+    "canvas",
+    "spring",
+    "tilt",
+    "audio"
+  ],
+  "params": [
+    {
+      "name": "active",
+      "label": "Active tab (0-3)",
+      "label_en": "Active tab (0-3)",
+      "label_zh": "选中纸签 (0-3)",
+      "type": "select",
+      "options": [
+        "0",
+        "1",
+        "2",
+        "3"
+      ],
+      "default": "1"
+    },
+    {
+      "name": "palette",
+      "label": "Paper palette",
+      "label_en": "Paper palette",
+      "label_zh": "纸张色系",
+      "type": "select",
+      "options": [
+        "editorial",
+        "warm-stone"
+      ],
+      "default": "editorial"
+    },
+    {
+      "name": "lift",
+      "label": "Pull-out height",
+      "label_en": "Pull-out height",
+      "label_zh": "抽出高度",
+      "type": "select",
+      "options": [
+        "subtle",
+        "tall"
+      ],
+      "default": "tall"
+    },
+    {
+      "name": "sound",
+      "label": "Paper rustle audio",
+      "label_en": "Paper rustle audio",
+      "label_zh": "纸张沙沙微音",
+      "type": "boolean",
+      "default": false
+    }
+  ],
+  "prompt": "Integrate the <pg-tactile-paper-tab-drawer> Web Component from Peng Let for a high-DPR 60fps Canvas 2D physical stationery index bar (296px wide) housing 4 low-saturation editorial paper tabs (Inbox, Notes, Saved, Archive) tucked inside a matte alabaster/charcoal front sleeve with subtle pre-rendered paper fiber texture. Selecting or swiping horizontally draws the active tab out on a 300ms spring while inducing authentic ±3.5deg rotational paper-friction corner micro-tilt on adjacent neighbors, paired with filtered-noise Web Audio paper slide acoustics. Configure active (0-3), palette (editorial/warm-stone), lift (subtle/tall), and sound, and listen to pg-paper-tab-change and pg-paper-tab-tap events.",
+  "prompt_sections": {
+    "en": {
+      "goal": "Translate physical hardcover stationery dividers into a calm, tactile digital navigation bar where drawing a colored paper bookmark subtly brushes and curls the corners of its immediate neighbors.",
+      "layout": "Borderless stage centering a 316x148px high-DPR Canvas containing a 296x54px front matte cardstock sleeve (#F6F4EF -> #EAE6DE light / #242428 -> #1A1A1E dark, 1px top paper-edge highlight, recessed slot shadow, debossed grip bar, and subtle index readout) fronting 4 rounded-top 63px paper tabs (Inbox #D95D42, Notes #DF9F38, Saved #3D8B68, Archive #4A72C6, or warm-stone monochrome) with pre-baked fiber texture, minimalist icons, accessible role='tablist' overlay, and a quiet corner sound toggle.",
+      "states": "Defaults to active=1 (Notes), palette=editorial, lift=tall (38px pull vs 28px subtle), and sound muted; tapping any tab or swiping horizontally across the tops draws the chosen bookmark smoothly out to reveal both icon and title while previous tabs glide cleanly back into the sleeve; rapid interruptions preserve live physical momentum; re-tapping the active tab triggers a soft paper bounce and subtle neighbor corner flutter.",
+      "motion": "60fps requestAnimationFrame drives coupled per-tab vertical lift springs (k=245/c=19.2 rise, k=210/c=21.5 tuck, ~300ms settle), rotational tilt springs pivoted inside the pocket (k=215/c=13.8), and subtle lateral give (k=230/c=16.5); at 0ms launch and 95ms landing beat, adjacent tabs receive opposing angular impulses peaking near +/-3.5deg before damping flat; optional Web Audio synthesizes 48-82ms bandpass-filtered pink-noise paper slide (1700-2250Hz) + 195Hz cardstock tap; honors prefers-reduced-motion cleanly."
+    },
+    "zh": {
+      "goal": "将 Kinfolk / Muji 式实体精装纸质书签收纳夹搬入数字界面：抽出任一低饱和印刷色纸签时，纸面摩擦会自然带翘紧邻纸签的纸角再阻尼回正，营造克制治愈的实体文具触感。",
+      "layout": "无外框舞台居中呈现 316×148px 高 DPR Canvas，下半部为 296×54px 哑光温润灰白收纳挡板（深色模式哑光炭黑 #242428→#1A1A1E，带 1px 顶部纸边高光、内槽暗影、细凹槽与当前索引读数），后方整齐插入 4 枚 63px 宽圆角纸签（陶土红 #D95D42 Inbox / 芥末黄 #DF9F38 Notes / 鼠尾草绿 #3D8B68 Saved / 雾霾钴蓝 #4A72C6 Archive，另支持 warm-stone 暖石单色），叠加离线预烘焙纸纹、线性图标、无障碍 tablist 交互层与角落音效微键。",
+      "states": "默认激活 active=1（Notes）、palette=editorial、lift=tall（抽出 38px / subtle 28px）、默认静音；点击任意纸签或横向划扫顶部均可丝滑抽换，选中项高高滑出同时完整显现图标与标题，旧纸签柔和落回槽内，连续快点随时打断零跳帧；再次轻点当前纸签会触发柔和回弹并轻拂邻边纸角。",
+      "motion": "60fps requestAnimationFrame 联立求解单签垂直抽出弹簧（升起 k=245/c=19.2、落回 k=210/c=21.5、约 300ms 弹性落定）、以槽内为轴心的旋转微翘弹簧（k=215/c=13.8）与细微横移弹簧（k=230/c=16.5）；在 0ms 起抽与 95ms 落定两拍，左右相邻纸签分别获得反向角速度脉冲微翘至约 ±3.5° 后阻尼回平；开启音效时合成 48–82ms 带通粉噪纸张轻滑声（1700–2250Hz）与 195Hz 轻触卡纸音；prefers-reduced-motion 下瞬时切态。"
+    }
+  },
+  "use_cases": {
+    "en": [
+      "Editorial note-taking, journaling, and reading workspace section switchers",
+      "Personal knowledge management, bookmarking, and minimalist inbox category tabs",
+      "Design portfolios and tactile web applications seeking warm physical stationery craft"
+    ],
+    "zh": [
+      "笔记、手账与阅读类应用的精装书签式栏目切换栏",
+      "个人知识库、收藏夹与极简收件箱的低饱和多色分类索引条",
+      "强调实体文具触感与克制印刷美学的设计作品集及内容 Web 应用"
+    ]
+  }
+}

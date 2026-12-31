@@ -1,0 +1,103 @@
+{
+  "id": "pg-64",
+  "name": "Tactile Wheel Picker",
+  "name_en": "Tactile Wheel Picker",
+  "name_zh": "物理 3D 滚轮选择器",
+  "slug": "tactile-wheel-picker",
+  "category": "Toggles",
+  "category_en": "Toggles",
+  "category_zh": "开关滑块",
+  "categories": [
+    "controls"
+  ],
+  "platforms": [
+    "app"
+  ],
+  "description": "Braun and native iOS inspired 236x172px 3D cylindrical wheel picker with vertical mask-image fade, 1px optical highlight lens with warm-orange detent ticks, mouse-wheel/drag/click stepping with scale-compensated inertia, and a quick Now reset key.",
+  "description_en": "Braun and native iOS inspired 236x172px 3D cylindrical wheel picker with vertical mask-image fade, 1px optical highlight lens with warm-orange detent ticks, mouse-wheel/drag/click stepping with scale-compensated inertia, and a quick Now reset key.",
+  "description_zh": "致敬 Braun 与原生 iOS 硬件质感的 236×172px 3D 圆柱滚轮选择器：上下缘丝滑 mask-image 渐变隐退，中央 1px 光学聚焦透镜条配暖橙刻度微点；支持小时/分钟/AM-PM 三列独立鼠标滚轮、缩放补偿触屏拖拽惯性吸附与点击步进，落槽瞬间触发 220ms 阻尼弹簧卡位与刻度脉冲。",
+  "tags": [
+    "wheel",
+    "picker",
+    "3d",
+    "time",
+    "alarm",
+    "braun",
+    "ios",
+    "tactile"
+  ],
+  "params": [
+    {
+      "name": "hour",
+      "label": "Hour",
+      "label_en": "Hour",
+      "label_zh": "小时",
+      "type": "number",
+      "min": 7,
+      "max": 12,
+      "step": 1,
+      "default": 8
+    },
+    {
+      "name": "minute",
+      "label": "Minute",
+      "label_en": "Minute",
+      "label_zh": "分钟",
+      "type": "select",
+      "options": [
+        "0",
+        "15",
+        "30",
+        "45"
+      ],
+      "default": "30"
+    },
+    {
+      "name": "meridiem",
+      "label": "Meridiem",
+      "label_en": "Meridiem",
+      "label_zh": "上下午",
+      "type": "select",
+      "options": [
+        "AM",
+        "PM"
+      ],
+      "default": "AM"
+    },
+    {
+      "name": "haptic-tick",
+      "label": "Visual tick pulse",
+      "label_en": "Visual tick pulse",
+      "label_zh": "刻度脉冲反馈",
+      "type": "boolean",
+      "default": true
+    }
+  ],
+  "prompt": "Integrate the <pg-tactile-wheel-picker> Web Component from Penglet for a 236x172px Braun/iOS-style 3D cylindrical time wheel with vertical mask-image fade, central highlight lens with warm-orange detent pulses, scale-compensated pointer drag + inertia + mouse-wheel + adjacent click stepping, and a Now micro-button. Load component.js as an ES module with zero dependencies. Configure hour (7-12), minute (0/15/30/45), meridiem (AM/PM), and haptic-tick, and listen to pg-wheel-change events.",
+  "prompt_sections": {
+    "en": {
+      "goal": "Replicate the mechanical satisfaction of a physical Braun/iOS cylindrical drum selector in pure web standards with true 3D foreshortening, velocity-projected inertia, and optical detent ticks.",
+      "layout": "Borderless stage centering a 236x172px ceramic/charcoal chassis (22px radius) housing a 120px recessed drum viewport masked vertically via mask-image, bisected by a 36px frosted optical highlight lens with 1px hairline border and flanking 3.5px #FD6D20 tick dots, containing three independent columns (Hours 07-12, Minutes 00/15/30/45, AM/PM) above a compact footer readout (Alarm · 08:30 AM) and 22px Now micro-key.",
+      "states": "Defaults to 08:30 AM; each column responds independently to mouse wheel ticks, pointer/touch vertical dragging with 0.28x edge rubber-banding and inertia snapping, direct clicks on upper/lower neighboring values, and ArrowUp/ArrowDown keyboard stepping; clicking Now snaps all three drums smoothly to the current local clock slot.",
+      "motion": "Items project onto a 3D cylinder using sin(offset * 0.56) * 56px vertical curvature, rotateX(-26deg * offset), and progressive scale(0.74-1.0); releasing a drag or stepping triggers a 220ms underdamped spring detent (1 - exp(-6.8t) * cos(1.25pi*t)) via requestAnimationFrame while each crossed slot pulses the lens tick dots to scale(1.65) for 150ms cubic-bezier(0.34, 1.56, 0.64, 1); interrupting mid-snap cancels immediately with clean prefers-reduced-motion instant-snap fallback."
+    },
+    "zh": {
+      "goal": "以纯 Web 标准复刻 Braun 与原生 iOS 圆柱滚轮的机械卡位手感，兼顾真实 3D 透视景深、速度惯性吸附与光学刻度反馈。",
+      "layout": "直接悬浮于展台的 236×172px 陶瓷 / 暖炭黑机身（22px radius），内部为 120px 微凹滚筒视口并由上下缘 mask-image 丝滑淡出，中央横跨 36px 光学聚焦透镜条（1px 精致边框 + 左右 3.5px #FD6D20 暖橙微刻度点），内置小时（07–12）、分钟（00 / 15 / 30 / 45）与 AM / PM 三列独立滚轮；底部配实时等宽读数（Alarm · 08:30 AM）与 22px Now 快捷归位微键。",
+      "states": "默认停驻 08:30 AM；三列滚轮均独立支持鼠标滚轮步进、自动补偿缩放比的鼠标/触屏上下拖拽（边缘 0.28× 橡皮筋阻尼 + 惯性预测落槽）、点击上下邻近项直接跳步及键盘 ArrowUp/ArrowDown 微调；点击 Now 键一键将三列滚轮平滑归位至当前本地时间对应槽位。",
+      "motion": "滚轮项按圆柱方程 sin(offset×0.56)×56px 纵向排布并叠加 rotateX(-26deg×offset) 与渐进缩放（0.74–1.0）；松手或步进触发 220ms 阻尼弹簧卡位（1 - e^-6.8t·cos(1.25πt)），每越过一个刻度槽即触发 150ms cubic-bezier(0.34, 1.56, 0.64, 1) 透镜暖橙微点脉冲（scale 1.65）；滚轮切换可随时打断重算，并在 prefers-reduced-motion 下瞬时无震荡落槽。"
+    }
+  },
+  "use_cases": {
+    "en": [
+      "Alarm clocks, Pomodoro focus timers, and scheduled reminder dialogs",
+      "Mobile travel, ride-hailing, and restaurant pickup time pickers",
+      "Hardware-inspired web audio, thermostat, and smart-home control panels"
+    ],
+    "zh": [
+      "闹钟、番茄钟专注计时器与日程提醒设定浮层",
+      "移动端出行预约、外卖送达与到店自提时间选择滚轮",
+      "工业硬件风智能家居温控、音频设备与精密参数调节面板"
+    ]
+  }
+}

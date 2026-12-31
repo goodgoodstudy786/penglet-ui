@@ -1,0 +1,83 @@
+{
+  "id": "pg-133",
+  "name": "Aurora Rim-Lit Smart Dial",
+  "name_en": "Aurora Rim-Lit Smart Dial",
+  "name_zh": "浮光次表面智能旋钮盘",
+  "slug": "aurora-rim-smart-dial",
+  "category": "Toggles",
+  "category_en": "Toggles",
+  "category_zh": "开关滑块",
+  "categories": [
+    "controls"
+  ],
+  "platforms": [
+    "app"
+  ],
+  "description": "Rounded obsidian acrylic smart dial card (256x214px, 28px radius, #0B0A11) infused with dramatic bottom-right and top-left subsurface corner illumination and an external colored neon cast aura. Features a high-DPR Canvas 2D precision rotary dial (24 radial ticks, glowing continuous progress arc, incandescent tip spark, machined dark-metal center cap reading 76% · Studio Glow). Rotating via pointer drag or mouse wheel linearly drives every subsurface corner beam, rim refraction, and tick luminescence from 0% stealth dark glass to 100% charged crystal; clicking the center cycles 25% / 76% / 100% presets with an expanding light ripple. Includes 4-hue light-source dots below (default Cyan #06B6D4).",
+  "description_en": "Rounded obsidian acrylic smart dial card (256x214px, 28px radius, #0B0A11) infused with dramatic bottom-right and top-left subsurface corner illumination and an external colored neon cast aura. Features a high-DPR Canvas 2D precision rotary dial (24 radial ticks, glowing continuous progress arc, incandescent tip spark, machined dark-metal center cap reading 76% · Studio Glow). Rotating via pointer drag or mouse wheel linearly drives every subsurface corner beam, rim refraction, and tick luminescence from 0% stealth dark glass to 100% charged crystal; clicking the center cycles 25% / 76% / 100% presets with an expanding light ripple. Includes 4-hue light-source dots below (default Cyan #06B6D4).",
+  "description_zh": "256×214px 圆润暗曜石玻璃方卡（28px 圆角），右下角与左上角自带强烈通透的高饱和次表面内部溢光并向卡底投射柔和霓虹光晕。主体为高 DPR Canvas 2D 精工旋转触控盘（24 格辐射刻度、连续高饱和发光进度弧、金属内盘与发光指针点，中央显示 76% · Studio Glow）。旋转拖拽或滚轮调节 0%–100% 时，卡片边角次表面透光、外围光晕与刻度辉光同步线性增减（0% 熄灭为深邃暗玻璃）；点击中心循环切换 25% / 76% / 100% 预设并绽放扩散光环；底部配 4 色光源圆点（默认冰川青 Cyan）。",
+  "tags": [
+    "controls",
+    "dial",
+    "knob",
+    "glow",
+    "lighting",
+    "旋钮",
+    "浮光",
+    "obsidian"
+  ],
+  "params": [
+    {
+      "name": "value",
+      "label": "Luminance (%)",
+      "label_en": "Luminance (%)",
+      "label_zh": "亮度百分比",
+      "type": "number",
+      "min": 0,
+      "max": 100,
+      "step": 1,
+      "default": 76
+    },
+    {
+      "name": "hue",
+      "label": "Light source hue",
+      "label_en": "Light source hue",
+      "label_zh": "光源色相",
+      "type": "select",
+      "options": [
+        "cyan",
+        "rose",
+        "violet",
+        "amber"
+      ],
+      "default": "cyan"
+    }
+  ],
+  "prompt": "Integrate the <pg-aurora-rim-smart-dial> Web Component from Peng Let for a 256x214px dark obsidian glass rotary dial card with live-coupled bottom-right and top-left subsurface corner glow. High-DPR Canvas 2D renders 24 radial outer ticks, a blooming 270-degree progress arc, and an orbiting pointer dot around a clickable dark-metal center readout (76% · Studio Glow). Rotational dragging or wheel scrolling (0–100%) linearly modulates card subsurface illumination and neon floor glow down to stealth dark glass at 0%; tapping the center cycles 25% / 76% / 100% with an expanding ripple. Configure value (0–100) and hue (cyan/rose/violet/amber), and listen for pg-dial-change events.",
+  "prompt_sections": {
+    "en": {
+      "goal": "Pair precision rotary hardware control with real-time luminance-coupled subsurface glass illumination so turning the dial physically brightens or extinguishes the entire obsidian crystal housing.",
+      "layout": "280x256px stage centering a 256x214px 28px-radius #0B0A11 obsidian card (dual corner radial subsurface beams, 1px chromatic corner refraction, neon floor cast glow) framing a 178x178px high-DPR Canvas dial, 92x92px brushed dark-metal center cap, and bottom 4-color light-source switcher.",
+      "states": "Defaults to 76% Studio Glow in Glacial Cyan (#06B6D4/#22D3EE); rotational drag and mouse wheel scrub continuously across 0–100% while modulating all internal and external glow layers; 0% extinguishes into deep matte obsidian; clicking center cycles 25% Ambient → 76% Studio → 100% Max with an expanding glow ring.",
+      "motion": "Preset sweeps solve a 60fps damped harmonic spring (k=220, c=21) alongside an exponential expanding ripple ring; DPR locked at Math.max(devicePixelRatio, 2) with zoom-safe center-relative atan2 angle math; honors prefers-reduced-motion."
+    },
+    "zh": {
+      "goal": "将精密旋转控制盘与实时亮度耦合的次表面透光玻璃融合，让每一次旋钮调节都真实点亮或熄灭整块暗曜石晶体壳体。",
+      "layout": "280×256px 舞台居中呈现 256×214px、28px 圆角 #0B0A11 暗曜石玻璃卡（右下/左上双角次表面光束、1px 棱角折射与底部霓虹投影），内嵌 178×178px 高 DPR Canvas 刻度盘与 92×92px 暗金属中心读数盘，下方配 4 色光源切换点。",
+      "states": "默认冰川青（#06B6D4/#22D3EE）76% Studio Glow；按住旋转拖拽或滚轮调节 0%–100%，次表面透光、外溢光晕与刻度辉光同步线性联动，0% 熄灭为深邃暗玻璃；点击中心循环切换 25% / 76% / 100% 并绽放扩散光环。",
+      "motion": "预设档切换以 60fps 阻尼谐振弹簧（k=220, c=21）驱动并伴随指数衰减扩散光环；Canvas 像素比下限锁为 Math.max(devicePixelRatio, 2)，中心极角计算兼容 CSS zoom；完整适配 prefers-reduced-motion。"
+    }
+  },
+  "use_cases": {
+    "en": [
+      "Smart-home studio lighting dimmers, RGB ambience controllers, and hardware synth dials",
+      "AI generation temperature/creativity dials and GPU intensity throttles",
+      "Premium dark-glass dashboard controls showcasing optical depth in light or dark themes"
+    ],
+    "zh": [
+      "智能家居调光面板、氛围灯带控制器与桌面硬件调音旋钮",
+      "AI 生成创意度/温度调节盘与算力档位强度控制盘",
+      "在浅/暗双主题中均具强烈光学张力的高端仪表盘控件"
+    ]
+  }
+}

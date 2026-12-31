@@ -1,0 +1,102 @@
+{
+  "id": "pg-98",
+  "name": "Alabaster Botanical Ring",
+  "name_en": "Alabaster Botanical Ring",
+  "name_zh": "白瓷植物绿活力环卡",
+  "slug": "alabaster-botanical-ring",
+  "category": "Data",
+  "category_en": "Data",
+  "category_zh": "数据进度",
+  "categories": [
+    "data"
+  ],
+  "platforms": [
+    "app"
+  ],
+  "description": "Minimalist 256x248px matte alabaster ceramic card (pure warm charcoal #18181A in dark mode) inspired by Apple Fitness, Oura, and Braun: centers a razor-clean 132px round-capped DPR Canvas vitality ring transitioning from plant sage (#16A34A) to fresh emerald (#22C55E) over a subtle pale-green track with natural tip shadow and zero neon glare, paired with tabular '84%' + 'Daily Goal' and three ceramic preset pills (25% / 84% / 100%) animated via a 420ms elastic spring and crisp Web Audio mechanical ping at 100%.",
+  "description_en": "Minimalist 256x248px matte alabaster ceramic card (pure warm charcoal #18181A in dark mode) inspired by Apple Fitness, Oura, and Braun: centers a razor-clean 132px round-capped DPR Canvas vitality ring transitioning from plant sage (#16A34A) to fresh emerald (#22C55E) over a subtle pale-green track with natural tip shadow and zero neon glare, paired with tabular '84%' + 'Daily Goal' and three ceramic preset pills (25% / 84% / 100%) animated via a 420ms elastic spring and crisp Web Audio mechanical ping at 100%.",
+  "description_zh": "致敬 Apple Fitness / Oura / Braun 极简精工美学的 256×248px 温润哑光白瓷圆角卡（浅色 #FFFFFF→#F6F7F4，深色纯净哑光暖炭黑 #18181A）：中央以高清 Canvas 绘制直径 132px 超干净圆头活力环（淡灰绿底层轨道 + 植物鼠尾草绿 #16A34A → 鲜明翡翠绿 #22C55E 克制进度弧，圆润端点配微弱自然投影，绝无刺眼外发光），环心为高对比等宽 84% 与 Daily Goal；底部三枚陶瓷微胶囊（25% / 84% / 100%）以 420ms 弹簧同步驱动圆环与滚轮数字，满百弹性过冲回正并伴清脆机械清音。",
+  "tags": [
+    "ring",
+    "progress",
+    "fitness",
+    "health",
+    "botanical",
+    "ceramic",
+    "minimal",
+    "data",
+    "card",
+    "canvas",
+    "audio"
+  ],
+  "params": [
+    {
+      "name": "level",
+      "label": "Progress (%)",
+      "label_en": "Progress (%)",
+      "label_zh": "目标进度 (%)",
+      "type": "number",
+      "min": 10,
+      "max": 100,
+      "step": 1,
+      "default": 84
+    },
+    {
+      "name": "palette",
+      "label": "Ring palette",
+      "label_en": "Ring palette",
+      "label_zh": "圆环色盘",
+      "type": "select",
+      "options": [
+        "botanical",
+        "coral",
+        "cobalt",
+        "amber"
+      ],
+      "default": "botanical"
+    },
+    {
+      "name": "show-presets",
+      "label": "Show presets",
+      "label_en": "Show presets",
+      "label_zh": "显示档位胶囊",
+      "type": "boolean",
+      "default": true
+    },
+    {
+      "name": "sound",
+      "label": "Mechanical ping",
+      "label_en": "Mechanical ping",
+      "label_zh": "满百机械清音",
+      "type": "boolean",
+      "default": false
+    }
+  ],
+  "prompt": "Integrate the <pg-alabaster-botanical-ring> Web Component from Penglet for a minimalist 256x248px matte alabaster ceramic card (#FFFFFF to #F6F7F4 light / #18181A matte charcoal dark) centering a 132px round-capped DPR Canvas progress ring in plant sage to emerald (#16A34A to #22C55E) over a pale track with subtle natural cap shadow and zero neon glow. Features tabular '84%' + 'Daily Goal', three minimalist preset pills (25% / 84% / 100%) with dark-ink active pill, 420ms elastic spring ring and counter synchronization, gentle tip overshoot settle at 100%, and muted-by-default Web Audio mechanical ping. Configure level (10-100, default 84), palette (botanical/coral/cobalt/amber), show-presets (default true), and sound, and listen to pg-botanical-ring events.",
+  "prompt_sections": {
+    "en": {
+      "goal": "Distill daily vitality and goal progress into a calm, Braun- and Oura-inspired matte alabaster ceramic card where pure typography and a botanical green round-capped ring speak without neon clutter.",
+      "layout": "256x248px matte ceramic rounded card (26px radius, #FFFFFF -> #F6F7F4 in light mode, pure #18181A charcoal in dark mode, 1px hairline border, soft grounded shadow) with a top-right 24px mute toggle, a centered 132px DPR Canvas progress ring framing crisp tabular '84%' + 'Daily Goal', and a bottom segmented bar of three micro-pills (25% / 84% / 100%) with solid high-contrast active fill.",
+      "states": "Defaults to level=84, palette=botanical (#16A34A -> #22C55E), show-presets=true, and sound muted; clicking any preset pill or tapping the ring smoothly animates to the target percentage; reaching 100% switches the caption to 'Goal Met' with a gentle elastic settle; palette switches cleanly across botanical, coral, cobalt, and amber without tinting the clean ceramic card face.",
+      "motion": "60fps requestAnimationFrame drives a 420ms damped elastic spring (k=210, c=19) synchronizing arc sweep angle and integer rolling readout; reaching 100% produces a subtle ~2.5% elastic tip overshoot before locking cleanly at full circle; optional Web Audio emits a crisp 160ms mechanical ceramic ping on 100% completion and subtle 60ms ticks on preset switches; honors prefers-reduced-motion cleanly."
+    },
+    "zh": {
+      "goal": "以 Apple Fitness、Oura 与 Braun 式极简精工语言打造温润白瓷活力环卡：用纯净哑光陶瓷表面衬托克制饱满的植物绿圆头进度环，拒绝廉价全绿底色与刺眼外发光。",
+      "layout": "256×248px 哑光白瓷圆角卡片（26px radius，浅色 #FFFFFF→#F6F7F4，深色纯净暖炭黑 #18181A，1px 精致描边与自然柔和阴影），右上角设 24px 静音微键；中央为直径 132px 高 DPR Canvas 圆头进度环，环心呈现高对比等宽 84% 与清爽副标 Daily Goal；底部居中排列 25% / 84% / 100% 三枚陶瓷微胶囊（选中态深墨黑实心）。",
+      "states": "默认停驻 84%（botanical 植物绿 #16A34A → #22C55E、显示档位胶囊、默认静音）；点击底部档位或圆环平滑切换进度，满 100% 时副标切换为 Goal Met；支持植物绿 / 珊瑚红 / 钴蓝 / 暖橙四套克制色盘，且卡片始终保持纯净白瓷/暖炭底面。",
+      "motion": "60fps requestAnimationFrame 驱动 420ms 阻尼弹性弹簧（k=210、c=19）同步推进圆弧角度与中央滚轮数字，到达 100% 时端点轻盈弹性过冲约 2.5% 后精准回正；开启音效后满百发出 160ms 清脆 Web Audio 机械清音，档位切换伴轻量微音；prefers-reduced-motion 下直接定格切换。"
+    }
+  },
+  "use_cases": {
+    "en": [
+      "Health, sleep readiness, step count, and daily wellness goal cards in iOS and web apps",
+      "Editorial minimalist SaaS KPI completion widgets that blend seamlessly into light ceramic and dark charcoal themes",
+      "Focus habit trackers and sustainability score rings prioritizing visual calm and typographic precision"
+    ],
+    "zh": [
+      "健康睡眠评分、步数活力与每日目标达成率极简数据卡片",
+      "自然融入浅白陶瓷与暖炭黑深色主题的高级感 SaaS KPI 进度组件",
+      "强调克制留白与精密排版美学的习惯打卡与碳足迹评分环卡"
+    ]
+  }
+}

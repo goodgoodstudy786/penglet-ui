@@ -1,0 +1,100 @@
+{
+  "id": "pg-68",
+  "name": "Tactile Dropdown Select",
+  "name_en": "Tactile Dropdown Select",
+  "name_zh": "精工下拉选择框",
+  "slug": "tactile-dropdown-select",
+  "category": "Toggles",
+  "category_en": "Toggles",
+  "category_zh": "开关滑块",
+  "categories": [
+    "controls"
+  ],
+  "platforms": [
+    "web"
+  ],
+  "description": "Precision 248px ceramic status dropdown featuring a 42px trigger with rotating chevron, origin-top 240ms spring menu reveal, an independent 180ms magnetic sliding hover highlight pill, colored status dots, and full keyboard navigation.",
+  "description_en": "Precision 248px ceramic status dropdown featuring a 42px trigger with rotating chevron, origin-top 240ms spring menu reveal, an independent 180ms magnetic sliding hover highlight pill, colored status dots, and full keyboard navigation.",
+  "description_zh": "248px 精工陶瓷下拉选择框：顶部 42px 圆润触发器含彩色状态圆点与 200ms 翻转箭头，下方悬浮菜单采用 origin: top 240ms 弹簧缩放淡入，内置独立 180ms 磁吸滑动悬停高亮底块与暖橙勾选 ✓，完整支持鼠标点选与键盘上下方向键、Enter、Escape 操作。",
+  "tags": [
+    "select",
+    "dropdown",
+    "menu",
+    "status",
+    "form",
+    "listbox",
+    "magnetic",
+    "tools"
+  ],
+  "params": [
+    {
+      "name": "selected",
+      "label": "Selected status",
+      "label_en": "Selected status",
+      "label_zh": "当前选中项",
+      "type": "select",
+      "options": [
+        "progress",
+        "review",
+        "shipped",
+        "archived"
+      ],
+      "default": "progress"
+    },
+    {
+      "name": "open",
+      "label": "Menu open",
+      "label_en": "Menu open",
+      "label_zh": "展开下拉菜单",
+      "type": "boolean",
+      "default": true
+    },
+    {
+      "name": "show-dots",
+      "label": "Status dots",
+      "label_en": "Status dots",
+      "label_zh": "显示状态圆点",
+      "type": "boolean",
+      "default": true
+    },
+    {
+      "name": "size",
+      "label": "Control size",
+      "label_en": "Control size",
+      "label_zh": "尺寸密度",
+      "type": "select",
+      "options": [
+        "compact",
+        "regular"
+      ],
+      "default": "regular"
+    }
+  ],
+  "prompt": "Integrate the <pg-tactile-dropdown-select> Web Component from Penglet for a 248px ceramic status dropdown with a 42px trigger, origin-top 240ms spring menu, an independent 180ms sliding hover highlight pill, color-coded status dots, and ArrowUp/ArrowDown/Enter/Escape keyboard controls. Load component.js as an ES module with zero dependencies. Configure selected (progress/review/shipped/archived), open, show-dots, and size (compact/regular), and listen to pg-select-change and pg-select-toggle events.",
+  "prompt_sections": {
+    "en": {
+      "goal": "Turn the most common status selector in SaaS and mobile apps into an effortless ceramic control with magnetic hover tracking and crisp keyboard ergonomics.",
+      "layout": "Borderless stage centering a 248px stack: a 42px rounded ceramic/charcoal trigger (36px compact) showing the active color dot, status label, and chevron above a 15px-radius floating menu panel housing 4 options (In Progress #FD6D20, In Review amber, Shipped emerald, Archived warm gray), an independent sliding highlight pill, and a right-aligned #FD6D20 checkmark.",
+      "states": "Defaults to open with In Progress selected so the floating menu and magnetic hover pill are immediately interactive; moving the pointer across options glides the highlight pill seamlessly; clicking an option or pressing Enter commits selection and collapses the menu; clicking outside or pressing Escape dismisses cleanly.",
+      "motion": "Trigger chevron flips 180deg in 200ms cubic-bezier(0.34, 1.48, 0.64, 1); menu reveals from transform-origin: top center via 240ms cubic-bezier(0.34, 1.38, 0.64, 1) from translateY(-6px) scale(0.96) to scale(1); magnetic hover pill tracks row index along translate3d in 180ms cubic-bezier(0.34, 1.38, 0.64, 1); checkmark pops scale(0.6->1) in 190ms; fast pointer sweeps interrupt smoothly with full prefers-reduced-motion degradation."
+    },
+    "zh": {
+      "goal": "将日常开发最高频的状态下拉框打磨出磁吸悬停滑块与精工陶瓷手感，兼具直观视觉反馈与完整键盘无障碍交互。",
+      "layout": "展台居中排布 248px 下拉结构：上方为 42px 圆润陶瓷/暖炭触发器（compact 为 36px），左侧展示彩色状态圆点与名称、右侧配翻转箭头；下方为 15px 圆角悬浮菜单，内含 4 个状态项（In Progress 暖橙 / In Review 琥珀 / Shipped 翡翠绿 / Archived 暖灰）、一枚独立磁吸悬停底块及右侧暖橙勾选 ✓。",
+      "states": "默认展开并选中 In Progress，便于直接体验悬浮滑动手感；鼠标在选项间移动时高亮底块磁吸跟随；点击选项或按 Enter 确认并收起菜单；点击组件外部或按 Escape 优雅收起，支持 ArrowUp/ArrowDown 方向键循环高亮。",
+      "motion": "触发器箭头在 200ms cubic-bezier(0.34, 1.48, 0.64, 1) 内弹性翻转 180°；下拉面板以 origin: top center 在 240ms cubic-bezier(0.34, 1.38, 0.64, 1) 从 translateY(-6px) scale(0.96) 弹开至原位；独立悬停底块沿 translate3d 以 180ms 弹簧平滑滑移，选中勾选 190ms 弹入，高频移动即时响应并完整支持 prefers-reduced-motion。"
+    }
+  },
+  "use_cases": {
+    "en": [
+      "Linear-style issue status, priority, and sprint assignment dropdowns",
+      "SaaS filter toolbars, table row status editors, and form select fields",
+      "Admin dashboards requiring color-coded workflow state switchers"
+    ],
+    "zh": [
+      "Linear 风格任务状态、优先级与迭代阶段下拉切换器",
+      "SaaS 筛选工具栏、表格行内状态编辑与通用表单选择器",
+      "带语义状态色点与键盘快捷键支持的工作流后台控件"
+    ]
+  }
+}

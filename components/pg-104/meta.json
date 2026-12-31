@@ -1,0 +1,109 @@
+{
+  "id": "pg-104",
+  "name": "Dual-Island Liquid Bridge Nav",
+  "name_en": "Dual-Island Liquid Bridge Nav",
+  "name_zh": "双岛液桥分裂底栏",
+  "slug": "dual-island-liquid-bridge-nav",
+  "category": "Navigation",
+  "category_en": "Navigation",
+  "category_zh": "导航",
+  "categories": [
+    "navigation"
+  ],
+  "platforms": [
+    "app"
+  ],
+  "description": "High-DPR 60fps Canvas 2D liquid-clay bottom navigation bar (300px wide, warm ceramic light / matte charcoal dark) with 5 minimalist destinations (Home / Explore / Create / Messages / Profile). The active 44px Klein cobalt floating orb (#2563EB) cleanly parts the bar into left and right rounded islands with breathing space; tapping or dragging pulls a real-time Metaball tangent liquid bridge between the orb and departing/approaching island caps while neighboring icons smoothly yield and regroup, complete with rubber-band edge drag, velocity-predicted snap, and subtle Web Audio liquid clicks.",
+  "description_en": "High-DPR 60fps Canvas 2D liquid-clay bottom navigation bar (300px wide, warm ceramic light / matte charcoal dark) with 5 minimalist destinations (Home / Explore / Create / Messages / Profile). The active 44px Klein cobalt floating orb (#2563EB) cleanly parts the bar into left and right rounded islands with breathing space; tapping or dragging pulls a real-time Metaball tangent liquid bridge between the orb and departing/approaching island caps while neighboring icons smoothly yield and regroup, complete with rubber-band edge drag, velocity-predicted snap, and subtle Web Audio liquid clicks.",
+  "description_zh": "高 DPR 60fps 原生 Canvas 2D 液态陶土分裂底栏（300px 宽，浅色温润白瓷 / 深色哑光炭黑），内置首页 / 发现 / 创作 / 消息 / 我的 5 枚极简线性图标。激活项以一枚 44px 克莱因钴蓝悬浮圆钮（#2563EB，带顶部柔镜面高光与自然接触投影）将底座干净劈开为左右双岛；点击或按住蓝钮横拖时，前方岛屿平滑让位收缩、后方岛屿弹性延展合拢，并在离开与贴合瞬间实时绘制柔和 Metaball 切线液桥，支持拖出边界阻尼回弹、惯性磁吸落位与默认静音 Web Audio 液态微音。",
+  "tags": [
+    "navigation",
+    "bottom-nav",
+    "dual-island",
+    "metaball",
+    "liquid-bridge",
+    "canvas",
+    "spring",
+    "drag",
+    "cobalt",
+    "audio"
+  ],
+  "params": [
+    {
+      "name": "active",
+      "label": "Active tab (0-4)",
+      "label_en": "Active tab (0-4)",
+      "label_zh": "激活入口 (0-4)",
+      "type": "select",
+      "options": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "default": "2"
+    },
+    {
+      "name": "accent",
+      "label": "Orb accent",
+      "label_en": "Orb accent",
+      "label_zh": "圆钮色系",
+      "type": "select",
+      "options": [
+        "cobalt",
+        "amber",
+        "ink",
+        "sage"
+      ],
+      "default": "cobalt"
+    },
+    {
+      "name": "gap",
+      "label": "Island gap",
+      "label_en": "Island gap",
+      "label_zh": "双岛间距",
+      "type": "select",
+      "options": [
+        "tight",
+        "airy"
+      ],
+      "default": "airy"
+    },
+    {
+      "name": "sound",
+      "label": "Liquid audio",
+      "label_en": "Liquid audio",
+      "label_zh": "液态微音效",
+      "type": "boolean",
+      "default": false
+    }
+  ],
+  "prompt": "Integrate the <pg-dual-island-liquid-bridge-nav> Web Component from Peng Let for a high-DPR 60fps Canvas 2D ceramic/charcoal bottom navigation bar (300px wide) with 5 minimalist destinations (Home, Explore, Create, Messages, Profile). An elevated 44px Klein cobalt orb (#2563EB) splits the bar cleanly into left and right rounded islands; tapping or dragging pulls real-time Metaball tangent liquid bridges as front islands yield and rear islands close, with rubber-band edge resistance, velocity-predicted magnetic snap, keyboard navigation, and optional Web Audio liquid ticks. Configure active (0-4), accent (cobalt/amber/ink/sage), gap (tight/airy), and sound, and listen to pg-dual-island-change and pg-dual-island-tap events.",
+  "prompt_sections": {
+    "en": {
+      "goal": "Turn mobile bottom navigation into liquid-clay hardware where an elevated 44px Klein cobalt orb parts a pure ceramic capsule into twin breathing islands connected briefly by a physical Metaball meniscus during every transition.",
+      "layout": "Borderless stage centering a 324x104px high-DPR Canvas housing a 300x54px matte ceramic pill split dynamically around a 44px Klein cobalt floating orb (#2563EB, with amber/ink/sage accents) carrying a white linear icon; left and right rounded islands (#FFFFFF -> #F8F7F4 light / #222226 -> #1A1A1E dark, 1px rim, diffused contact shadow) cradle the remaining 4 icons above an accessible role='tablist' hit layer and a quiet corner sound toggle.",
+      "states": "Defaults to active=2 (Create, centered split), accent=cobalt, gap=airy (10.5px breathing gap vs 6.5px tight), and sound muted; tapping any slot or dragging the orb horizontally parts the forward island and closes the trailing island seamlessly without mid-flight jump; dragging beyond the first or last slot applies smooth rubber-band damping and snaps on release; re-tapping the active orb yields a cushioned tactile bounce.",
+      "motion": "60fps requestAnimationFrame solves coupled springs: 0ms active icon micro-bounce (k=310/c=19) and orb launch (kx=280/cx=23.5 with velocity-coupled squash/stretch), followed by softer island-edge yield springs (k=230/c=22) and staggered neighbor icon regrouping (k=220/c=21); within 14-18px of island end-caps, Canvas renders quadratic Bezier Metaball tangent bridges whose waist pinches smoothly with distance; optional Web Audio emits 38-92ms sine liquid tones (470-690Hz); honors prefers-reduced-motion cleanly."
+    },
+    "zh": {
+      "goal": "将移动端底部导航化作液态陶土雕塑：一枚 44px 克莱因钴蓝悬浮圆钮将白瓷底栏干净劈开为左右双岛，每次点击或横拖都伴随真实的 Metaball 液桥拉丝、岛屿让位与优雅合拢。",
+      "layout": "无外框舞台居中呈现 324×104px 高 DPR Canvas，主体为 300×54px 温润白瓷双岛（浅色 #FFFFFF→#F8F7F4，深色哑光炭黑 #222226→#1A1A1E，1px 精致描边与底部接触投影），中间留出呼吸间隙悬浮 44px 克莱因钴蓝圆钮（#2563EB，另支持 amber / ink / sage），承载首页 / 发现 / 创作 / 消息 / 我的 5 枚极简线性图标，配无障碍 tablist 交互层与角落低干扰音效微键。",
+      "states": "默认激活 active=2（创作，居中左右对称分裂）、accent=cobalt、gap=airy（10.5px 舒展间距 / 6.5px tight 紧凑间距）、默认静音；点按或按住蓝钮横拖时，前方岛屿让位收缩、后方岛屿弹性延展合拢，连续快点可随时打断无缝衔接；拖出两端边缘触发弹性阻尼回弹并按速度惯性磁吸落位；再次点击当前圆钮呈现轻柔压缩回弹。",
+      "motion": "60fps requestAnimationFrame 联立求解多组弹簧：0ms 图标率先微弹响应（k=310/c=19）并驱动蓝钮滑行与速度耦合微拉伸（kx=280/cx=23.5），随后双岛边缘以柔和阻尼跟进让位（k=230/c=22）并错峰重组相邻图标（k=220/c=21）；圆钮距离岛屿端帽 14–18px 内实时绘制二次贝塞尔 Metaball 切线液桥，颈部随距离平滑收细断开；开启音效时合成 38–92ms 正弦液态微音（470–690Hz）；prefers-reduced-motion 下瞬时落位。"
+    }
+  },
+  "use_cases": {
+    "en": [
+      "Flagship iOS and Android creative apps highlighting a primary floating action inside a clean bottom dock",
+      "Editorial content and community mobile navigation bars where spatial separation reinforces active context",
+      "Interactive portfolio docks and tactile web-app command bars showcasing fluid geometric transitions"
+    ],
+    "zh": [
+      "主打极简质感与创作主入口的 iOS / Android 旗舰移动应用底部导航栏",
+      "内容社区与阅读类产品的空间分离式底栏，用双岛留白强化当前焦点",
+      "作品集网站与精工 Web 应用中展示液态几何动效的悬浮导航条"
+    ]
+  }
+}

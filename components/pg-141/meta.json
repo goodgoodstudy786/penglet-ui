@@ -1,0 +1,88 @@
+{
+  "id": "pg-141",
+  "name": "Emerald Laser Mode Switcher",
+  "name_en": "Emerald Laser Mode Switcher",
+  "name_zh": "翡翠激光三档性能拨杆",
+  "slug": "emerald-laser-mode-switcher",
+  "category": "Toggles",
+  "category_en": "Toggles",
+  "category_zh": "开关滑块",
+  "categories": [
+    "controls"
+  ],
+  "platforms": [
+    "app"
+  ],
+  "description": "Matte neutral obsidian precision hardware mode switcher (280x176px, 24px radius) illuminated by a single pure monochromatic light source—defaulting to Emerald Laser Green (#10B981 / #34D399) with zero rainbow blending. Pairs a System Power header (breathing micro-LED and live tabular readout: 60 Hz · 45W / 120 Hz · 85W / 240 Hz · 140W) with a recessed mechanical 3-detent track (Eco / Balanced / Turbo) and a brushed dark-titanium sliding block embedding a razor-sharp vertical glowing laser slit. Click any detent or drag the titanium slider horizontally with magnetic detent damping; switching to Turbo intensifies the bottom-right subsurface glow and fires a subtle perimeter sweep sheen. Includes 4 pure monochrome hue dots below (Emerald, Klein Blue, Leica Red, Pure Amber).",
+  "description_en": "Matte neutral obsidian precision hardware mode switcher (280x176px, 24px radius) illuminated by a single pure monochromatic light source—defaulting to Emerald Laser Green (#10B981 / #34D399) with zero rainbow blending. Pairs a System Power header (breathing micro-LED and live tabular readout: 60 Hz · 45W / 120 Hz · 85W / 240 Hz · 140W) with a recessed mechanical 3-detent track (Eco / Balanced / Turbo) and a brushed dark-titanium sliding block embedding a razor-sharp vertical glowing laser slit. Click any detent or drag the titanium slider horizontally with magnetic detent damping; switching to Turbo intensifies the bottom-right subsurface glow and fires a subtle perimeter sweep sheen. Includes 4 pure monochrome hue dots below (Emerald, Klein Blue, Leica Red, Pure Amber).",
+  "description_zh": "280×176px 哑光中性黑曜石精密硬件三档性能拨杆（24px 圆角），严守单色纯光美学——默认纯粹翡翠激光绿（#10B981 / #34D399）右下角次表面透光与 1px 微金属顶边倒角，绝无多色混搭渐变。顶部展示 System Power、呼吸微型 LED 与实时等宽参数（60 Hz · 45W / 120 Hz · 85W / 240 Hz · 140W）；中部内凹机械滑槽分 Eco / Balanced / Turbo 三档，内置嵌有锐利垂直翡翠光缝的深色拉丝钛金属滑块，支持点击与水平拖拽磁吸卡位，切至 Turbo 时次表面绿光瞬间增强并触发柔和边缘扫光；底部配 4 颗纯单色光源切换点。",
+  "tags": [
+    "controls",
+    "switch",
+    "mode",
+    "hardware",
+    "emerald",
+    "laser",
+    "拨杆",
+    "性能",
+    "开关",
+    "硬件",
+    "obsidian"
+  ],
+  "params": [
+    {
+      "name": "mode",
+      "label": "Performance mode",
+      "label_en": "Performance mode",
+      "label_zh": "当前档位",
+      "type": "select",
+      "options": [
+        "eco",
+        "balanced",
+        "turbo"
+      ],
+      "default": "balanced"
+    },
+    {
+      "name": "hue",
+      "label": "Monochrome light",
+      "label_en": "Monochrome light",
+      "label_zh": "单色光源",
+      "type": "select",
+      "options": [
+        "emerald",
+        "cobalt",
+        "crimson",
+        "amber"
+      ],
+      "default": "emerald"
+    }
+  ],
+  "prompt": "Integrate the <pg-emerald-laser-mode-switcher> Web Component from Peng Let for a 280x176px matte neutral obsidian precision hardware 3-mode performance switcher powered by a single pure monochromatic light source (default Emerald #10B981/#34D399, optional Cobalt #2563EB, Leica Red #EF4444, Pure Amber #F59E0B). Features a System Power header with a breathing LED and live telemetry (60 Hz · 45W, 120 Hz · 85W, 240 Hz · 140W), a recessed 3-detent track (Eco / Balanced / Turbo), and a brushed dark-titanium block with a glowing vertical laser slit supporting both click and pointer drag with magnetic snap. Eco restrains card glow, Balanced holds crisp poise, and Turbo surges subsurface illumination with a subtle edge sweep. Configure mode and hue attributes, and listen for pg-mode-change events.",
+  "prompt_sections": {
+    "en": {
+      "goal": "Deliver a Braun-meets-pro-hardware 3-mode performance switcher using strictly neutral obsidian gunmetal and a single pure high-saturation monochromatic optical light source.",
+      "layout": "296x222px stage floating a 280x176px 24px-radius neutral obsidian chassis (1px metallic top rim, pure single-hue bottom-right subsurface glow, monochrome floor shadow): top System Power + LED + tabular spec readout, center 56px milled 3-detent groove housing a brushed titanium block with a vertical laser slit, 3 aligned mode labels, and 4 pure monochrome dots below.",
+      "states": "Defaults to Balanced (120 Hz · 85W) in pure Emerald (#10B981/#34D399); clicking or dragging across Eco (60 Hz · 45W, restrained glow), Balanced (120 Hz · 85W, poised luminance), and Turbo (240 Hz · 140W, intensified subsurface glow + one-shot perimeter sheen) updates hardware lighting and telemetry synchronously.",
+      "motion": "240ms cubic-bezier(0.28, 1.24, 0.36, 1) magnetic detent snap on click or drag release, direct 1:1 pointer tracking during horizontal drag, 720ms Turbo edge sweep pulse, and full prefers-reduced-motion compliance."
+    },
+    "zh": {
+      "goal": "打造致敬精密硬件工业设计的三档性能拨杆，仅以纯中性哑光黑曜石枪灰机身搭配单一纯粹高饱和光学单色光源，借亮度层次与拉丝金属倒角呈现极致高级感。",
+      "layout": "296×222px 舞台悬浮 280×176px、24px 圆角黑曜石机身（1px 顶部微金属高光、右下角纯单色次表面透光与同色底部柔影）：顶部 System Power + 呼吸 LED + 等宽功耗频率读数，中部 56px 内凹机械滑槽与嵌有垂直激光缝的拉丝钛金属滑块，下方 3 档对齐标签与 4 颗纯单色切换微点。",
+      "states": "默认翡翠激光绿（#10B981/#34D399）Balanced 档（120 Hz · 85W）；支持点击或水平拖拽切换 Eco（60 Hz · 45W，绿光克制收敛）、Balanced（均衡通透）与 Turbo（240 Hz · 140W，边角次表面光晕瞬间增强并伴随边缘扫光）。",
+      "motion": "拖拽过程 1:1 跟手追踪，松手或点击以 240ms cubic-bezier(0.28, 1.24, 0.36, 1) 磁吸卡位阻尼落槽，Turbo 触发 720ms 柔和边缘扫光脉冲，完整适配 prefers-reduced-motion。"
+    }
+  },
+  "use_cases": {
+    "en": [
+      "Mobile device, laptop, and workstation power profile switchers (Eco / Balanced / Turbo)",
+      "AI inference speed-vs-quality hardware mode toggles and audio/camera precision controls",
+      "Restrained monochrome hardware UI panels built to command focus on light or dark themes"
+    ],
+    "zh": [
+      "移动设备、笔记本与硬件控制台的三档功耗/性能模式拨杆（Eco / Balanced / Turbo）",
+      "AI 推理档位、音频增益或摄影机性能档位的精密物理控制开关",
+      "拒绝多色渐变、以纯粹单色光学与金属质感制胜的浅/暗双主题高端控件"
+    ]
+  }
+}

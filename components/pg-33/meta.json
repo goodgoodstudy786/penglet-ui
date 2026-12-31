@@ -1,0 +1,93 @@
+{
+  "id": "pg-33",
+  "name": "Sliding Context Menu",
+  "name_en": "Sliding Context Menu",
+  "name_zh": "滑轨精工操作菜单",
+  "slug": "sliding-context-menu",
+  "category": "Navigation",
+  "category_en": "Navigation",
+  "category_zh": "导航",
+  "categories": [
+    "navigation"
+  ],
+  "platforms": [
+    "web"
+  ],
+  "description": "Floating Linear/Figma-grade context popover with a single spring-gliding hover pill, monospace shortcut caps, slide-out Move-to submenu (Archive/Favorites/Team), warm-crimson danger state, and click confirmation.",
+  "description_en": "Floating Linear/Figma-grade context popover with a single spring-gliding hover pill, monospace shortcut caps, slide-out Move-to submenu (Archive/Favorites/Team), warm-crimson danger state, and click confirmation.",
+  "description_zh": "直接悬浮于微点阵展台的 Linear / Figma 级右键操作菜单，底层单一柔和滑块以弹簧曲线顺滑跟随光标上下滑移，内置二级滑出子菜单（Archive / Favorites / Team）、快捷键键帽与点击确认反馈。",
+  "tags": [
+    "menu",
+    "context-menu",
+    "dropdown",
+    "popover",
+    "shortcuts",
+    "tools",
+    "hardware"
+  ],
+  "params": [
+    {
+      "name": "submenu-open",
+      "label": "Open submenu",
+      "label_en": "Open submenu",
+      "label_zh": "默认展开子菜单",
+      "type": "boolean",
+      "default": false
+    },
+    {
+      "name": "show-shortcuts",
+      "label": "Shortcut keys",
+      "label_en": "Shortcut keys",
+      "label_zh": "显示快捷键键帽",
+      "type": "boolean",
+      "default": true
+    },
+    {
+      "name": "density",
+      "label": "Row density",
+      "label_en": "Row density",
+      "label_zh": "行高密度",
+      "type": "select",
+      "options": [
+        "Compact",
+        "Standard"
+      ],
+      "default": "Standard"
+    },
+    {
+      "name": "danger-highlight",
+      "label": "Danger highlight",
+      "label_en": "Danger highlight",
+      "label_zh": "危险操作高亮",
+      "type": "boolean",
+      "default": true
+    }
+  ],
+  "prompt": "Integrate the <pg-sliding-context-menu> Web Component from Penglet for a floating context menu with a single spring-gliding highlight pill and nested slide-out submenu. Load component.js as an ES module with zero dependencies. Configure submenu-open, show-shortcuts, density (Compact/Standard), and danger-highlight attributes, and listen to pg-menu-action events.",
+  "prompt_sections": {
+    "en": {
+      "goal": "Replace jerky row-by-row menu highlights with a tactile floating command menu where a single hover pill glides seamlessly between items and expands a secondary submenu on demand.",
+      "layout": "Floating 14px radius ceramic/anodized popover (214px wide, 1px top inset specular edge) containing Duplicate (⌘D), Copy Link (⌘L), Move to… (▸), a 1px divider, and Delete (⌫), paired with a 126px slide-out submenu (Archive, Favorites, Team).",
+      "states": "Pointer hover or keyboard focus glides the single backing pill to match exact row offsetTop and height while tinting soft crimson on Delete when danger-highlight is enabled; hovering or clicking Move to… smoothly centers the cluster and opens the submenu; clicking any leaf item flashes a 1100ms confirmation badge.",
+      "motion": "220ms cubic-bezier(0.28, 1.24, 0.48, 1) single-pill vertical glide, 240ms cubic-bezier(0.34, 1.32, 0.64, 1) submenu slide-and-scale reveal, 280ms cluster re-centering shift, scale(0.975) item press, and full prefers-reduced-motion support."
+    },
+    "zh": {
+      "goal": "用底层单一弹簧滑块替代生硬闪烁的逐行高亮，为 Web 工作台与右键菜单带来 Linear / Figma 级别的顺滑操控质感。",
+      "layout": "直接悬浮的 14px 圆角陶瓷白/暖炭黑浮层（宽 214px，1px 顶部高光内描边），包含 Duplicate（⌘D）、Copy Link（⌘L）、Move to…（▸）、1px 分割线与暖红 Delete（⌫），右侧衔接 126px 二级滑出子菜单（Archive / Favorites / Team）。",
+      "states": "鼠标移动或键盘聚焦时，单一滑块自动追踪当前行高与纵坐标平滑滑移，移至 Delete 且开启危险高亮时柔和转为暖红底色；悬停或点击 Move to… 自动微移主面板居中并展开子菜单；点击任意项在右侧亮起 1100ms 轻反馈徽章。",
+      "motion": "滑块纵移 220ms cubic-bezier(0.28, 1.24, 0.48, 1)，二级子菜单展开 240ms cubic-bezier(0.34, 1.32, 0.64, 1) 伴随 280ms 整体微移居中，点击具备 scale(0.975) 阻尼回弹并完整遵循 prefers-reduced-motion。"
+    }
+  },
+  "use_cases": {
+    "en": [
+      "Right-click item context menus in issue trackers, design canvases, and document workspaces",
+      "Compact table row overflow action menus with keyboard shortcut discovery and nested move targets",
+      "AI artifact action trays for duplicating, sharing links, organizing folders, or deleting generations"
+    ],
+    "zh": [
+      "任务看板、画布工具与文档工作台的右键快捷操作菜单",
+      "数据表格行尾「更多操作」浮层与带快捷键提示的二级分组菜单",
+      "AI 生成产物的复制、分享链接、归档分类与删除操作面板"
+    ]
+  }
+}

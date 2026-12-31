@@ -1,0 +1,92 @@
+{
+  "id": "pg-120",
+  "name": "Liquid Mercury Volume Tube",
+  "name_en": "Liquid Mercury Volume Tube",
+  "name_zh": "真实流体波动水晶音量管",
+  "slug": "liquid-mercury-volume-tube",
+  "category": "Toggles",
+  "category_en": "Toggles",
+  "category_zh": "开关滑块",
+  "categories": [
+    "controls"
+  ],
+  "platforms": [
+    "app"
+  ],
+  "description": "Thick-walled 288x78px optical crystal glass capsule volume slider driven by a real 60fps 28-node 1D shallow-water spring-wave simulation in high-DPR Canvas 2D. Filled with translucent violet (#7C3AED) → sakura-rose (#EC4899) liquid and buoyant rising micro-bubbles, dragging horizontally (0%–100%, default 64%) induces genuine inertial surges, meniscus tilt, and rebounding wave ripples that settle naturally on release. Projects a live colored caustic glow beneath the glass tube and pairs with a crisp tabular-nums percentage and dynamic speaker icon.",
+  "description_en": "Thick-walled 288x78px optical crystal glass capsule volume slider driven by a real 60fps 28-node 1D shallow-water spring-wave simulation in high-DPR Canvas 2D. Filled with translucent violet (#7C3AED) → sakura-rose (#EC4899) liquid and buoyant rising micro-bubbles, dragging horizontally (0%–100%, default 64%) induces genuine inertial surges, meniscus tilt, and rebounding wave ripples that settle naturally on release. Projects a live colored caustic glow beneath the glass tube and pairs with a crisp tabular-nums percentage and dynamic speaker icon.",
+  "description_zh": "高质感 288×78px 厚壁光学透明水晶玻璃胶囊音量管，内嵌 60fps 高 DPR Canvas 2D 真实 28 节点 1D 弹簧波列流体模拟（Shallow-Water Wave）。管内盛装紫罗兰 #7C3AED → 樱花玫红 #EC4899 渐变流体与上升微气泡，左右拖拽（0%–100%，默认 64%）即产生真实惯性涌浪、液面倾斜与回荡波纹，松手后自然晃动衰减归于平静；右侧显示等宽百分比与动态音量图标，管底投射随液面进度实时变化的柔和彩色焦散光影。",
+  "tags": [
+    "controls",
+    "slider",
+    "volume",
+    "liquid",
+    "fluid",
+    "glass",
+    "caustics",
+    "wave",
+    "canvas",
+    "physics"
+  ],
+  "params": [
+    {
+      "name": "value",
+      "label": "Volume level (%)",
+      "label_en": "Volume level (%)",
+      "label_zh": "音量百分比",
+      "type": "number",
+      "min": 0,
+      "max": 100,
+      "step": 1,
+      "default": 64
+    },
+    {
+      "name": "theme-fluid",
+      "label": "Fluid palette",
+      "label_en": "Fluid palette",
+      "label_zh": "流体光学配色",
+      "type": "select",
+      "options": [
+        "violet-rose",
+        "ocean-cyan",
+        "amber-coral"
+      ],
+      "default": "violet-rose"
+    },
+    {
+      "name": "bubbles",
+      "label": "Rising micro-bubbles",
+      "label_en": "Rising micro-bubbles",
+      "label_zh": "上升微气泡",
+      "type": "boolean",
+      "default": true
+    }
+  ],
+  "prompt": "Integrate the <pg-liquid-mercury-volume-tube> Web Component from Peng Let for a 60fps high-DPR Canvas 2D thick-walled crystal glass capsule volume slider powered by a 28-node 1D shallow-water spring-wave simulation. Filled with #7C3AED → #EC4899 gradient liquid and buoyant micro-bubbles, horizontal scrubbing (0%–100%, default 64%) generates real inertial surges, tilted meniscus, and rebounding waves while casting a live colored caustic glow below the glass tube. Displays a dynamic speaker icon and tabular-nums readout. Configure value, theme-fluid (violet-rose/ocean-cyan/amber-coral), and bubbles, and listen for pg-volume-change events.",
+  "prompt_sections": {
+    "en": {
+      "goal": "Transform an ordinary volume slider into a tactile optical crystal vessel filled with physically simulated sloshing fluid, rising micro-bubbles, and live floor caustics.",
+      "layout": "300x124px high-DPR Canvas stage featuring a 288x78px thick-walled crystal glass stadium tube (6px optical glass wall, razor-sharp white top arc reflection, etched inner tick marks) hovering over a dynamic violet-rose caustic floor shadow, with a right-aligned speaker glyph and tabular-nums percentage readout.",
+      "states": "Defaults to 64% in violet-rose (#7C3AED → #EC4899); scrubbing horizontally injects speed-weighted wave impulses and inertial meniscus tilt across the 28-node surface; speaker icon adapts across muted (0%), low (<45%), and high (≥45%), while readout text flips automatically to crisp white when covered by liquid (≥78%); floor caustic blooms proportionally with volume.",
+      "motion": "60fps Canvas solves 2-substep 1D spring-wave propagation (28 nodes, stiffness=145, damping=3.2, spread=0.23) plus a damped meniscus slosh spring (k=110) and 14 rising buoyant bubbles; zoom-safe pointer scrubbing and honors prefers-reduced-motion."
+    },
+    "zh": {
+      "goal": "将常规音量滑块升华为盛满真实波动流体与彩色焦散光影的厚壁光学水晶管，赋予每一次调节令人上瘾的液态惯性反馈。",
+      "layout": "300×124px 高 DPR Canvas 舞台呈现 288×78px 厚壁水晶玻璃胶囊管（6px 折射管壁、顶部锐利纯白弧面高光与蚀刻微刻度），下方投射动态紫罗兰-樱花玫红焦散光影，管内右侧排布动态音量图标与等宽百分比读数。",
+      "states": "默认 64%（紫罗兰 #7C3AED → 樱花玫红 #EC4899）；左右拖拽按速度注入涌浪冲量与液面惯性倾斜，松手后自然回荡衰减；音量图标随 0% / 低 / 高动态切换，当液面越过 78% 时读数自动反白保持高对比；管底焦散面积与亮度随百分比联动。",
+      "motion": "60fps Canvas 每帧执行 2 子步 28 节点 1D 弹簧波列求解（stiffness=145, damping=3.2, spread=0.23）与液面阻尼倾角弹簧（k=110），叠加 14 颗上升微气泡；拖拽坐标兼容详情弹窗 CSS zoom，完整适配 prefers-reduced-motion。"
+    }
+  },
+  "use_cases": {
+    "en": [
+      "Audio players, spatial sound mixers, and ambient noise studio apps",
+      "Smart-home dimmer/temperature/hydration sliders needing high visual craft",
+      "Interactive product showcases demonstrating real-time fluid optics in web UI"
+    ],
+    "zh": [
+      "音乐播放器、空间音频调音台与白噪音专注应用音量控制",
+      "智能家居灯光调光、温控或湿度调节的高质感液态滑块",
+      "品牌官网与交互作品集中展示实时流体光学工艺的招牌控件"
+    ]
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "id": "pg-162",
+  "name": "Luminous Perspective Nav Card",
+  "name_en": "Luminous Perspective Nav Card",
+  "name_zh": "浮光透视转向导航卡",
+  "slug": "luminous-perspective-nav-card",
+  "category": "Navigation",
+  "category_en": "Navigation",
+  "category_zh": "导航",
+  "categories": [
+    "navigation"
+  ],
+  "platforms": [
+    "app"
+  ],
+  "description": "Sculpted 248x296px obsidian mirror-glass turn-by-turn navigation card (38px radius, 1px specular silver bevel) floating on a completely transparent stage with zero backing panel. Beneath a crisp top HUD (uppercase maneuver cue, bold white street title Neftchilar Ave, slim luminous progress bar, and live tabular distance advancing smoothly from 350 m to 120 m), a high-DPR Canvas (Math.max(devicePixelRatio, 2)) renders a continuous 3D perspective dark-glass highway with silver-white outer lane rails, a pure-monochrome central guidance light beam curving smoothly toward the vanishing horizon, a large bottom subsurface glow haze (default Electric Violet #7C3AED/#8B5CF6, switchable to Cyan, Emerald, or Amber), and a floating 3D translucent white navigation chevron anchored by a soft vertical light pillar that banks, yaws, and shifts elastically with road curvature. Anchored at bottom-left is a 48x48px frosted glass maneuver badge (15px radius) morphing crisply between ↑, ↱, and ↰. Supports smooth continuous Bezier autoplay cruising, click-to-cycle on the card, and a minimal Straight / Right / Left selector pill below.",
+  "description_en": "Sculpted 248x296px obsidian mirror-glass turn-by-turn navigation card (38px radius, 1px specular silver bevel) floating on a completely transparent stage with zero backing panel. Beneath a crisp top HUD (uppercase maneuver cue, bold white street title Neftchilar Ave, slim luminous progress bar, and live tabular distance advancing smoothly from 350 m to 120 m), a high-DPR Canvas (Math.max(devicePixelRatio, 2)) renders a continuous 3D perspective dark-glass highway with silver-white outer lane rails, a pure-monochrome central guidance light beam curving smoothly toward the vanishing horizon, a large bottom subsurface glow haze (default Electric Violet #7C3AED/#8B5CF6, switchable to Cyan, Emerald, or Amber), and a floating 3D translucent white navigation chevron anchored by a soft vertical light pillar that banks, yaws, and shifts elastically with road curvature. Anchored at bottom-left is a 48x48px frosted glass maneuver badge (15px radius) morphing crisply between ↑, ↱, and ↰. Supports smooth continuous Bezier autoplay cruising, click-to-cycle on the card, and a minimal Straight / Right / Left selector pill below.",
+  "description_zh": "248×296px 大圆角（38px radius）熏黑镜面立体玻璃转向导航卡，悬浮于完全透明舞台之上，外圈配 1px 顶部与边角折光银边，底部大面积柔和透出高饱和纯单色次表面光雾（默认电光紫 #7C3AED/#8B5CF6，可选冰川青 / 翡翠绿 / 琥珀金）。顶部呈现极简导航 HUD（大写引导语、清晰白色粗体路名 Neftchilar Ave、纤细发光进度条与 350 m → 120 m 实时等宽距离推进）。中下部采用高 DPR（≥2×）Canvas 实时渲染 3D 透视暗玻璃道路：银白车道边线、向远方优雅弯曲消失的纯单色发光引导光束，以及悬浮于垂直柔和光柱之上的 3D 亮白透光导航箭头——随道路曲率实时平滑侧倾转向并带微弱弹性位移；左下角配 48×48px 磨砂玻璃转向徽章（↑ / ↱ / ↰ 弹性形变切换）。支持平滑连续贝塞尔曲率自动巡航、点击卡片切换转向及底部极简 Straight / Right / Left 胶囊精准控制。",
+  "tags": [
+    "navigation",
+    "nav",
+    "turn-by-turn",
+    "perspective",
+    "3d",
+    "glass",
+    "canvas",
+    "violet",
+    "hud",
+    "导航卡",
+    "透视",
+    "浮光"
+  ],
+  "params": [
+    {
+      "name": "maneuver",
+      "label": "Maneuver",
+      "label_en": "Maneuver",
+      "label_zh": "当前转向",
+      "type": "select",
+      "options": [
+        "right",
+        "straight",
+        "left"
+      ],
+      "default": "right"
+    },
+    {
+      "name": "accent",
+      "label": "Light color",
+      "label_en": "Light color",
+      "label_zh": "单色光源",
+      "type": "select",
+      "options": [
+        "violet",
+        "cyan",
+        "emerald",
+        "amber"
+      ],
+      "default": "violet"
+    },
+    {
+      "name": "autoplay",
+      "label": "Cruise autoplay",
+      "label_en": "Cruise autoplay",
+      "label_zh": "自动巡航演示",
+      "type": "boolean",
+      "default": true
+    }
+  ],
+  "prompt": "Integrate the <pg-luminous-perspective-nav-card> Web Component from Peng Let for a zero-dependency Shadow DOM 248x296px smoked obsidian mirror-glass turn-by-turn navigation card (38px radius, 1px specular rim, completely transparent stage). Features a minimal top HUD (TURN RIGHT ONTO / CONTINUE STRAIGHT / TURN LEFT ONTO, Neftchilar Ave, slim glowing progress bar with live 350 m -> 120 m readout), a high-DPR Canvas (Math.max(devicePixelRatio, 2)) 3D perspective road engine with silver-white lane rails, continuous Bezier-morphing pure-monochrome central guidance light beam (default Electric Violet #7C3AED/#8B5CF6, optional cyan/emerald/amber), large bottom subsurface glow haze, a 3D floating luminous chevron on a vertical light pillar that dynamically yaws and banks with curvature, a 48x48px bottom-left frosted maneuver badge (15px radius), click-to-switch interaction, and a compact Straight / Right / Left control pill below. Configure maneuver ('right' | 'straight' | 'left'), accent ('violet' | 'cyan' | 'emerald' | 'amber'), and autoplay ('true' | 'false'), and listen for pg-nav-change and pg-param-change events.",
+  "prompt_sections": {
+    "en": {
+      "goal": "Transform mobile turn-by-turn navigation into a luminous dark-glass 3D optical instrument where continuous Bezier road perspective, a banking floating 3D chevron, and pure monochrome subsurface glow convey upcoming maneuvers at a single glance.",
+      "layout": "276x356px completely transparent stage suspending a 248x296px 38px-radius smoked mirror-glass card (1px silver specular bevel, bottom ambient monochrome aura, top HUD with cue/street/progress/distance, full-bleed high-DPR 3D Canvas highway, bottom-left 48x48px 15px-radius frosted maneuver badge) paired below with a restrained Straight / Right / Left pill switcher.",
+      "states": "Defaults to maneuver=right, accent=violet (#7C3AED/#8B5CF6), autoplay=true so the initial resting card displays a dynamic right-curving highway, banked 3D arrow, 350 m progress HUD, and ↱ glass badge; smoothly cruises through Straight -> Right -> Left with live distance advancement (350 m -> 120 m), or responds immediately to card click, bottom pill click, or keyboard arrows.",
+      "motion": "60fps high-DPR Canvas (Math.max(devicePixelRatio, 2)) solves a damped curvature spring (k=110, c=17.5) continuously bending perspective road splines, lane edges, and central light beam while banking/yawing the floating 3D chevron with subtle elastic lateral lead and traveling optical pulse; pauses automatically off-screen or under prefers-reduced-motion."
+    },
+    "zh": {
+      "goal": "将移动端转向导航卡片打造成暗玻璃 3D 光学仪表，以连续贝塞尔透视发光道路、随弯侧倾的悬浮 3D 箭头与纯单色底部光雾实现一眼即懂的沉浸指引。",
+      "layout": "276×356px 完全透明舞台悬浮 248×296px、38px 大圆角熏黑镜面玻璃卡（1px 折光银边、底部纯单色环境光晕、顶部极简 HUD 引导语/路名/发光进度条/距离读数、全幅高 DPR 3D 透视 Canvas 道路引擎与左下 48×48px 磨砂转向徽章），正下方配极简 Straight / Right / Left 控制胶囊。",
+      "states": "默认 maneuver=right、accent=violet（#7C3AED/#8B5CF6）、autoplay=true，首帧即呈现优雅右弯发光道路、侧倾 3D 悬浮箭头、350 m 进度条与 ↱ 徽章；自动演示缓慢在直行→右转→左转间连续变形并柔和推进 350 m → 120 m 距离，点击卡片本体或底部胶囊立即响应切换。",
+      "motion": "高 DPR Canvas（Math.max(devicePixelRatio, 2)）以 60fps 求解阻尼曲率弹簧（k=110, c=17.5），实时驱动透视道路曲线、光束脉冲与 3D 悬浮箭头倾角、侧偏及微弱呼吸悬浮；视口外自动暂停并完整遵循 prefers-reduced-motion。"
+    }
+  },
+  "use_cases": {
+    "en": [
+      "iOS/Android live-activity navigation widgets and spatial automotive HUD cards",
+      "Mobility, ride-hailing, and EV companion apps showcasing luminous real-time turn guidance",
+      "Frameless dark-glass 3D perspective showcase cards built to float cleanly over light or dark galleries"
+    ],
+    "zh": [
+      "移动端实时导航锁屏灵动卡片与车载中控 HUD 转向提示组件",
+      "出行、打车与新能源车机 App 中的高质感实时路径引导模块",
+      "无底板全透明舞台、在浅色与暗色画廊下均极具通透立体感的 3D 浮光导航卡"
+    ]
+  }
+}

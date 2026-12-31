@@ -1,0 +1,89 @@
+{
+  "id": "pg-124",
+  "name": "Magnetic Magnification Dock",
+  "name_en": "Magnetic Magnification Dock",
+  "name_zh": "磁吸波浪悬浮 Dock 栏",
+  "slug": "magnetic-magnification-dock",
+  "category": "Navigation",
+  "category_en": "Navigation",
+  "category_zh": "导航",
+  "categories": [
+    "navigation"
+  ],
+  "platforms": [
+    "web"
+  ],
+  "description": "Translucent frosted-glass floating dock pill featuring 1px specular glass top rim, grounded soft shadow, and six jewel-tone squircle app icons (Files #2563EB, Chat #10B981, Notes #F59E0B, Music #F43F5E, AI #7C3AED, Prefs #334155) with crisp SVG line glyphs. Gliding the cursor across drives a real-time Gaussian wave magnification peaking at 1.48x with elastic neighbor spacing and a minimal floating dark tooltip above the focused icon; clicking launches any app with a two-bounce decaying gravity arc and toggles its running indicator dot.",
+  "description_en": "Translucent frosted-glass floating dock pill featuring 1px specular glass top rim, grounded soft shadow, and six jewel-tone squircle app icons (Files #2563EB, Chat #10B981, Notes #F59E0B, Music #F43F5E, AI #7C3AED, Prefs #334155) with crisp SVG line glyphs. Gliding the cursor across drives a real-time Gaussian wave magnification peaking at 1.48x with elastic neighbor spacing and a minimal floating dark tooltip above the focused icon; clicking launches any app with a two-bounce decaying gravity arc and toggles its running indicator dot.",
+  "description_zh": "精致通透的磨砂玻璃胶囊悬浮 Dock 底座（带 1px 玻璃顶边高光与柔和底影），水平排列 6 枚高级宝石色圆角渐变图标：Files（克莱因蓝 #2563EB）、Chat（翡翠绿 #10B981）、Notes（琥珀金 #F59E0B）、Music（珊瑚玫红 #F43F5E）、AI（电光紫 #7C3AED）与 Prefs（钛炭灰 #334155）。鼠标滑过按平滑高斯钟形曲线联动放大相邻图标（最高 1.48× 上浮并弹性撑开间距），焦点正上方浮现极简深色名称气泡；点击触发两次递减重力弹跳启动并点亮/熄灭底部运行圆点，移出后平滑阻尼复位。",
+  "tags": [
+    "navigation",
+    "dock",
+    "magnification",
+    "gaussian",
+    "glassmorphism",
+    "physics",
+    "bounce",
+    "macos",
+    "floating"
+  ],
+  "params": [
+    {
+      "name": "magnification",
+      "label": "Peak zoom scale",
+      "label_en": "Peak zoom scale",
+      "label_zh": "峰值放大倍率",
+      "type": "number",
+      "min": 1.2,
+      "max": 1.65,
+      "step": 0.04,
+      "default": 1.48
+    },
+    {
+      "name": "spread",
+      "label": "Wave radius (px)",
+      "label_en": "Wave radius (px)",
+      "label_zh": "磁吸波及半径",
+      "type": "number",
+      "min": 32,
+      "max": 72,
+      "step": 4,
+      "default": 48
+    },
+    {
+      "name": "labels",
+      "label": "Floating tooltip",
+      "label_en": "Floating tooltip",
+      "label_zh": "悬浮名称气泡",
+      "type": "boolean",
+      "default": true
+    }
+  ],
+  "prompt": "Integrate the <pg-magnetic-magnification-dock> Web Component from Peng Let for a frosted-glass floating dock pill with six jewel-tone gradient squircle icons (Files #2563EB, Chat #10B981, Notes #F59E0B, Music #F43F5E, AI #7C3AED, Prefs #334155). Pointer movement drives a real-time Gaussian bell-curve wave scaling icons up to 1.48x with elastic slot width expansion and a centered dark tooltip bubble above the active icon. Clicking any icon triggers a two-bounce decaying parabolic gravity launch and toggles its active running indicator dot. Configure magnification (1.2–1.65), spread (32–72px), and labels, and listen for pg-dock-launch events.",
+  "prompt_sections": {
+    "en": {
+      "goal": "Deliver a tactile macOS-caliber floating navigation dock with authentic Gaussian wave magnification, elastic neighbor reflow, and physical gravity-bounce app launching.",
+      "layout": "356x152px open stage bottom-anchoring a 64px frosted-glass capsule (22px radius, backdrop-filter blur(18px), 1px top specular rim) containing six 42x42px jewel-tone squircle icons with crisp SVG strokes, beneath-icon running dots, and a centered dark floating tooltip pill.",
+      "states": "Resting state displays balanced jewel-tone tiles with Files and AI running dots illuminated; hovering activates continuous Gaussian magnification (peak 1.48x) and lifts the active icon while surfacing its name bubble; clicking toggles running state with a double gravity bounce (launch) or damped press dip (quit); leaving smoothly restores 1.0x spacing.",
+      "motion": "60fps exponential damping (1 - exp(-18*dt)) drives Gaussian weights exp(-d^2 / 2*sigma^2) and elastic slot widths; launch runs a 720ms two-arc ballistic bounce (0–440ms peak -22px, 440–720ms peak -9.5px with micro squash-and-stretch on landing); zoom-safe stage pointer math and honors prefers-reduced-motion."
+    },
+    "zh": {
+      "goal": "打造媲美原生桌面质感的磁吸波浪悬浮 Dock 栏，兼具平滑高斯联动放大、邻居弹性撑开与真实重力弹跳启动反馈。",
+      "layout": "356×152px 留白舞台底部悬浮 64px 磨砂玻璃胶囊底座（22px 圆角、blur(18px) 与 1px 顶边高光），内排 6 枚 42×42px 高级宝石色渐变图标、底部运行指示点及上方居中极简深色名称气泡。",
+      "states": "静止态构图通透饱满（默认点亮 Files 与 AI 运行圆点）；鼠标滑过触发平滑高斯波浪放大（峰值 1.48× 并弹性撑宽底座）与名称气泡跟随；点击未运行图标触发双次递减重力弹跳并亮起圆点，再次点击柔和按压熄灭圆点；移出后全列平滑阻尼归位。",
+      "motion": "60fps 指数阻尼跟踪（1 - exp(-18*dt)）实时求解高斯权重 exp(-d^2 / 2*sigma^2) 与图标槽宽；点击启动执行 720ms 两段抛物线重力弹跳（0–440ms 峰值 -22px，440–720ms 峰值 -9.5px 并附带触底微压扁形变）；坐标兼容 CSS zoom 并完整适配 prefers-reduced-motion。"
+    }
+  },
+  "use_cases": {
+    "en": [
+      "Desktop-style web apps, creative workspaces, and multi-tool AI canvas toolbars",
+      "Floating bottom navigation bars for design tools, dashboards, and personal portals",
+      "Interactive quick-launchers with live running-state indicators"
+    ],
+    "zh": [
+      "桌面级 Web 应用、创意画布工作台与多工具 AI 悬浮底部导航",
+      "设计工具、效率仪表盘与个人门户站点的常驻快捷启动 Dock",
+      "带实时运行态指示灯的多模块应用切换条"
+    ]
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "id": "pg-32",
+  "name": "Drag-to-Reorder List",
+  "name_en": "Drag-to-Reorder List",
+  "name_zh": "跟手拖拽排序清单",
+  "slug": "drag-to-reorder-list",
+  "category": "Toggles",
+  "category_en": "Toggles",
+  "category_zh": "开关滑块",
+  "categories": [
+    "controls"
+  ],
+  "platforms": [
+    "app"
+  ],
+  "description": "Tactile pointer-driven sortable priority list with 6-dot grip handles, live index badges, scale(1.02) elevated drag lift with accent border, smooth spring sibling displacement, and animated Shuffle.",
+  "description_en": "Tactile pointer-driven sortable priority list with 6-dot grip handles, live index badges, scale(1.02) elevated drag lift with accent border, smooth spring sibling displacement, and animated Shuffle.",
+  "description_zh": "适用于 SaaS 后台、任务看板与表单配置页的跟手拖拽排序清单：6 点抓手图标 + 实时序号 + 迷你标签，支持鼠标/触屏直接拖拽，抓起微浮并泛起强调色边框，其余项平滑弹簧让位。",
+  "tags": [
+    "drag",
+    "reorder",
+    "sortable",
+    "list",
+    "kanban",
+    "tools",
+    "hardware"
+  ],
+  "params": [
+    {
+      "name": "density",
+      "label": "Row density",
+      "label_en": "Row density",
+      "label_zh": "行高密度",
+      "type": "select",
+      "options": [
+        "Compact",
+        "Cozy"
+      ],
+      "default": "Cozy"
+    },
+    {
+      "name": "show-index",
+      "label": "Show index",
+      "label_en": "Show index",
+      "label_zh": "显示序号",
+      "type": "boolean",
+      "default": true
+    },
+    {
+      "name": "accent",
+      "label": "Drag highlight",
+      "label_en": "Drag highlight",
+      "label_zh": "拖拽高亮色",
+      "type": "select",
+      "options": [
+        "Amber",
+        "Emerald",
+        "Ink"
+      ],
+      "default": "Amber"
+    },
+    {
+      "name": "shuffle-demo",
+      "label": "Order demo",
+      "label_en": "Order demo",
+      "label_zh": "顺序演示",
+      "button_en": "Shuffle order",
+      "button_zh": "一键打乱顺序",
+      "type": "action",
+      "action": "shuffle"
+    }
+  ],
+  "prompt": "Integrate the <pg-drag-to-reorder-list> Web Component from Penglet for a zero-dependency pointer-driven sortable list with elevated drag lift and spring sibling displacement. Load component.js as an ES module. Configure density (Compact/Cozy), show-index, and accent (Amber/Emerald/Ink) attributes, call shuffle() or reset() programmatically, and listen to pg-reorder events.",
+  "prompt_sections": {
+    "en": {
+      "goal": "Deliver a tactile, pointer-accurate drag-to-reorder list for task queues, kanban priorities, and form builders without pulling in heavy drag-and-drop libraries.",
+      "layout": "Ceramic-white / warm-anodized 18px radius deck (1px top inset specular edge) housing a compact PRIORITY QUEUE header with a Shuffle pill and 4 slot-positioned rows, each pairing a 6-dot grip icon, optional monospace index (01-04), task label, and subtle category pill.",
+      "states": "Grabbing any row lifts it to scale(1.02) with a soft multi-layer ambient shadow and 1px Amber, Emerald, or Ink border ring while dynamically scaling pointer deltas; crossing midpoint thresholds re-indexes siblings live; Compact (38px) and Cozy (45px) densities adapt slot stride cleanly.",
+      "motion": "Zero-lag 1:1 pointer tracking during active drag, 260ms cubic-bezier(0.34, 1.32, 0.64, 1) spring sibling displacement and drop settling, 180ms shadow/border bloom, and full prefers-reduced-motion support."
+    },
+    "zh": {
+      "goal": "为任务队列、看板优先级与表单字段配置提供零依赖、跟手且具备物理浮起与弹簧让位手感的拖拽排序清单。",
+      "layout": "18px 圆角陶瓷白/暖炭黑精工底座（1px 顶部高光内描边），顶栏配 PRIORITY QUEUE 标题与 Shuffle 按钮，下方 4 条等距槽位列表项各含左侧 6 点抓手图标、可选等宽序号（01–04）、任务名与迷你标签。",
+      "states": "鼠标或触屏按住任意行即轻柔浮起至 scale(1.02)，叠加柔和环境投影与 1px Amber/Emerald/Ink 高亮边框并实时跟手移动；越过相邻行中线时自动更新序号与槽位，支持 Compact（38px）与 Cozy（45px）行高及一键打乱顺序演示。",
+      "motion": "拖拽中 0 延迟 1:1 指针跟随，其余项让位与松手落位均采用 260ms cubic-bezier(0.34, 1.32, 0.64, 1) 弹簧位移曲线，浮起投影与描边 180ms 柔化过渡，完整遵循 prefers-reduced-motion。"
+    }
+  },
+  "use_cases": {
+    "en": [
+      "SaaS admin panels for ordering workflow steps, webhook rules, or sidebar navigation items",
+      "Kanban priority backlogs and AI agent tool-execution pipelines with live rank numbering",
+      "No-code form builders and table column visibility/order configuration trays"
+    ],
+    "zh": [
+      "SaaS 后台工作流步骤、字段配置与导航菜单优先级排序",
+      "任务看板待办队列与 AI Agent 工具执行链路排序面板",
+      "表单设计器与数据表格列顺序自定义浮层"
+    ]
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "id": "pg-13",
+  "name": "Context Usage Bar",
+  "name_en": "Context Usage Bar",
+  "name_zh": "上下文用量条",
+  "slug": "context-usage-bar",
+  "category": "Data",
+  "category_en": "Data",
+  "category_zh": "数据进度",
+  "categories": [
+    "data"
+  ],
+  "platforms": [
+    "web"
+  ],
+  "description": "Monochrome segmented context window bar with segment hover inspection, over-limit red warning, and one-click animated compression.",
+  "description_en": "Monochrome segmented context window bar with segment hover inspection, over-limit red warning, and one-click animated compression.",
+  "description_zh": "四段同色系上下文窗口占用条，悬停查看各段 Token 明细，超限时末段变红并支持一键动画压缩。",
+  "tags": [
+    "context",
+    "tokens",
+    "bar",
+    "compress"
+  ],
+  "params": [
+    {
+      "name": "usage-percent",
+      "label": "Total usage (%)",
+      "label_en": "Total usage (%)",
+      "label_zh": "总占用百分比 (%)",
+      "type": "number",
+      "min": 30,
+      "max": 100,
+      "step": 2,
+      "default": 88
+    },
+    {
+      "name": "show-legend",
+      "label": "Show segment legend",
+      "label_en": "Show segment legend",
+      "label_zh": "显示分段图例",
+      "type": "boolean",
+      "default": true
+    }
+  ],
+  "prompt": "Integrate the <pg-context-usage-bar> Web Component from Penglet to track segmented LLM context usage (System prompt, Conversation, Files, Tool outputs). Load component.js as an ES module with zero dependencies. Configure usage-percent (30-100) and show-legend (boolean). Turns final segment crimson above 85% with a Compress action.",
+  "prompt_sections": {
+    "en": {
+      "goal": "Visualize how system prompts, chat history, files, and tool outputs fill the context window and offer one-click compaction before truncation.",
+      "layout": "Crisp white card (18px radius) with header usage readout, a four-shade monochrome slate segmented bar, hover detail readout, optional legend, and an inline Compress warning banner when nearing limit.",
+      "states": "Hovering or focusing any segment highlights its exact token count; exceeding 85% shifts the final segment to crimson and reveals the Compress pill, which animates usage down into the safe zone.",
+      "motion": "Smooth 280ms cubic-bezier(0.22, 1, 0.36, 1) segment width compression and 180ms warning color transition; honors prefers-reduced-motion."
+    },
+    "zh": {
+      "goal": "清晰拆解系统提示、对话历史、文件与工具输出对上下文窗口的占比，并在接近上限时引导一键压缩。",
+      "layout": "纯白圆角卡片含顶部百分比读数、四段同色系深浅分段条、悬停明细提示、可切换图例以及超限时的红色提示与 Compress 胶囊按钮。",
+      "states": "悬停或聚焦任意分段即时展示该段名称与 Token 数；总占比超过 85% 时末段转红并提示接近上限，点击 Compress 后平滑压缩回安全区。",
+      "motion": "压缩时分段宽度以 280ms 物理缓出同步收缩，预警色 180ms 平滑过渡，完整兼容减弱动效。"
+    }
+  },
+  "use_cases": {
+    "en": [
+      "AI coding IDE composers tracking active context budget before auto-compaction",
+      "Long-running research chat threads showing why earlier turns should be summarized",
+      "Agent debugging panels comparing tool output bloat against system prompt size"
+    ],
+    "zh": [
+      "AI 编程工具输入框上方监控当前上下文窗口占比与一键压缩",
+      "长对话助手提示历史记录过长、建议摘要压缩以保持响应质量",
+      "Agent 调试面板中排查工具返回结果是否挤占过多上下文额度"
+    ]
+  }
+}

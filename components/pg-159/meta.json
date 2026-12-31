@@ -1,0 +1,85 @@
+{
+  "id": "pg-159",
+  "name": "Halftone Droplet Glass Tab Bar",
+  "name_en": "Halftone Droplet Glass Tab Bar",
+  "name_zh": "液滴点阵磨砂玻璃导航栏",
+  "slug": "halftone-droplet-glass-tab-bar",
+  "category": "Navigation",
+  "category_en": "Navigation",
+  "category_zh": "导航",
+  "categories": [
+    "navigation"
+  ],
+  "platforms": [
+    "app"
+  ],
+  "description": "Floating 308x64px full-pill frosted glass bottom navigation capsule on a completely transparent stage, cleanly adapting across light and dark themes with a crisp 1px specular refraction rim and restrained soft shadow. Houses five equidistant 24x24px linear SVG icons (stroke-width 1.8), each bound to its own pure monochrome accent: Home (#8B5CF6 Electric Violet), Explore (#0EA5E9 Sky Cyan), Favorites (#F43F5E Coral Rose, active by default), Alerts (#F59E0B Amber Gold), and Profile (#10B981 Emerald Green). Switching tabs launches a glossy streamlined liquid droplet in the target hue along a parabolic arc that elongates vertically into a strike; on impact, a slender vertical impact beam and micro-splash flash while the entire glass capsule tilts like a physical seesaw (up to +/-3deg with damped spring rebound), the icon pops smoothly into its solid monochrome silhouette, and a sharp high-DPR Radial Halftone Dot Matrix blooms inside the clipped glass cavity with subtle living breath. Includes an interruptible autoplay demo toggle synced bidirectionally with controls.",
+  "description_en": "Floating 308x64px full-pill frosted glass bottom navigation capsule on a completely transparent stage, cleanly adapting across light and dark themes with a crisp 1px specular refraction rim and restrained soft shadow. Houses five equidistant 24x24px linear SVG icons (stroke-width 1.8), each bound to its own pure monochrome accent: Home (#8B5CF6 Electric Violet), Explore (#0EA5E9 Sky Cyan), Favorites (#F43F5E Coral Rose, active by default), Alerts (#F59E0B Amber Gold), and Profile (#10B981 Emerald Green). Switching tabs launches a glossy streamlined liquid droplet in the target hue along a parabolic arc that elongates vertically into a strike; on impact, a slender vertical impact beam and micro-splash flash while the entire glass capsule tilts like a physical seesaw (up to +/-3deg with damped spring rebound), the icon pops smoothly into its solid monochrome silhouette, and a sharp high-DPR Radial Halftone Dot Matrix blooms inside the clipped glass cavity with subtle living breath. Includes an interruptible autoplay demo toggle synced bidirectionally with controls.",
+  "description_zh": "悬浮于完全透明舞台上的 308×64px 全圆角磨砂玻璃底部导航胶囊，自适应浅色（清透烟白磨砂 + 深炭线框）与暗色（通透熏黑玻璃 + 纯白线框）双主题，配有 1px 细腻折光高光边与克制柔影。内置 5 枚等距 24×24px（stroke-width 1.8）精致线性图标及专属单色：Home 电光紫 #8B5CF6、Explore 天青蓝 #0EA5E9、Favorites 珊瑚玫红 #F43F5E（默认激活并静置呈现完整实心图标与半调点阵光晕）、Alerts 琥珀金 #F59E0B、Profile 翡翠绿 #10B981。切换时由前激活项上方弹射目标色流线型液滴，沿抛物线弧飞跃并垂直加速拉长坠击目标；命中瞬间闪现细长垂直冲击光束与微水花，整条玻璃胶囊按位置触发真实物理跷跷板微倾（±3° 阻尼弹簧回正）与轻沉回弹，目标图标弹跳切换为单色实心，同时在胶囊内裁剪区向外放射绽放高 DPR 圆形半调点阵光晕（Radial Halftone Dot Matrix）并带微妙呼吸感。支持可即时打断的自动轮播演示开关并与控制台参数双向同步。",
+  "tags": [
+    "navigation",
+    "tabbar",
+    "halftone",
+    "droplet",
+    "glass",
+    "frosted",
+    "physics",
+    "canvas",
+    "导航栏",
+    "半调点阵",
+    "液滴",
+    "磨砂玻璃"
+  ],
+  "params": [
+    {
+      "name": "active",
+      "label": "Active tab",
+      "label_en": "Active tab",
+      "label_zh": "当前激活项",
+      "type": "select",
+      "options": [
+        "home",
+        "explore",
+        "favorites",
+        "alerts",
+        "profile"
+      ],
+      "default": "favorites"
+    },
+    {
+      "name": "autoplay",
+      "label": "Droplet autoplay",
+      "label_en": "Droplet autoplay",
+      "label_zh": "液滴自动演示",
+      "type": "boolean",
+      "default": true
+    }
+  ],
+  "prompt": "Integrate the <pg-halftone-droplet-glass-tab-bar> Web Component from Peng Let for a zero-dependency Shadow DOM 308x64px full-pill frosted glass mobile navigation bar on a transparent stage with dual light/dark theme adaptation. Contains 5 equidistant 24x24px linear SVG icons (stroke-width 1.8), each paired with a signature monochrome accent: Home (#8B5CF6), Explore (#0EA5E9), Favorites (#F43F5E, active by default with full solid icon and radial halftone dot halo), Alerts (#F59E0B), and Profile (#10B981). Switching destinations launches a streamlined high-DPR Canvas liquid droplet in a parabolic arc that elongates vertically into an impact strike with a vertical light streak, triggers a position-weighted seesaw tilt (+/-3deg spring rebound) and downward dip on the whole glass pill, morphs the target icon to solid monochrome with elastic scale pop, and blooms a crisp clipped Radial Halftone Dot Matrix glow inside the glass. Configure active ('home' | 'explore' | 'favorites' | 'alerts' | 'profile') and autoplay ('true' | 'false'), and listen for pg-tab-change and pg-param-change events.",
+  "prompt_sections": {
+    "en": {
+      "goal": "Transform mobile bottom navigation into a tactile optical sculpture where a streamlined color droplet arcs through space, strikes the glass capsule into a physical seesaw tilt, and ignites a crisp Radial Halftone Dot Matrix halo inside frosted glass.",
+      "layout": "344x158px completely transparent stage with generous upper droplet headroom, centering a 308x64px pill-radius (999px) frosted glass bar with 1px specular refraction bevel, clipped internal high-DPR halftone Canvas, external high-DPR droplet/impact overlay Canvas, and 5 equidistant 24x24px SVG icon tabs (Home, Explore, Favorites, Alerts, Profile) with roving tabindex.",
+      "states": "Defaults to Favorites (#F43F5E Coral Rose) resting in full solid monochrome silhouette with its symmetrical radial halftone dot halo fully bloomed; seamlessly adapts between crystal smoked-white glass with charcoal wireframes in light mode and obsidian translucent glass with white wireframes in dark mode; autoplay cycles wide parabolic hops every ~2.6s when visible in viewport and yields immediately on manual click or keyboard navigation.",
+      "motion": "60fps high-DPR Canvas (Math.max(devicePixelRatio, 2)) renders a 390ms velocity-aligned Bezier teardrop flight with vertical dive elongation, a 220ms vertical impact beam and micro-splash, coupled 2nd-order damped springs for whole-bar seesaw tilt (k=240, c=15.5, up to +/-3.1deg) and vertical dip (k=310, c=19, ~2.4px), and a 420ms expanding radial halftone dot shockwave with gentle idle breathing; fully honors prefers-reduced-motion."
+    },
+    "zh": {
+      "goal": "将移动端底部导航栏升华为具有流体物理与光学点阵美学的交互雕塑：流线型单色液滴沿抛物线跃击磨砂玻璃胶囊，激起跷跷板物理倾角并在玻璃内绽放锐利的半调圆形点阵光晕。",
+      "layout": "344×158px 完全透明舞台（顶部预留液滴抛物线跃迁净空），居中悬浮 308×64px 全圆角（999px）磨砂玻璃胶囊，配备 1px 折光高光边、内嵌裁剪高 DPR 半调点阵 Canvas、外层高 DPR 液滴与冲击水花 Canvas，以及 5 枚等距 24×24px（stroke-width 1.8）线性/实心双态图标按钮（Home / Explore / Favorites / Alerts / Profile）。",
+      "states": "默认激活 Favorites（珊瑚玫红 #F43F5E），静置即完整呈现居中实心爱心图标与对称半调点阵光晕；双主题无缝适配（暗色通透熏黑玻璃配白色线框，浅色清透烟白磨砂配深炭线框）；默认开启约 2.6 秒间隔的轻量视口感知自动演示，用户一旦手动点击或方向键切换立即优先响应并重置计时。",
+      "motion": "高 DPR Canvas（Math.max(devicePixelRatio, 2)）以 60fps 绘制 390ms 速度切向拉伸的流线型液滴抛物线坠落、220ms 垂直水花冲击光束、二阶阻尼弹簧驱动的整栏跷跷板倾角（k=240, c=15.5，±3.1°）与轻沉回弹（k=310, c=19），以及 420ms 径向冲击波半调点阵绽放与柔和呼吸律动；完整遵循 prefers-reduced-motion。"
+    }
+  },
+  "use_cases": {
+    "en": [
+      "Flagship iOS and Android floating bottom tab bars seeking unmistakable tactile feedback and refined graphic halftone character",
+      "Creative, social, music, and lifestyle apps pairing frosted glass chrome with vibrant per-section monochrome accents",
+      "Dual-theme transparent UI showcase components designed to blend effortlessly onto both light and dark editorial surfaces"
+    ],
+    "zh": [
+      "追求精致物理阻尼手感与独特半调光学美学的移动端 App 悬浮底部导航栏",
+      "创意、社交、影音或生活方式应用中，以单色主题色区分五大主入口的磨砂玻璃底栏",
+      "无底板全透明舞台、在浅色与暗色画布上均可无缝融入的双主题交互导航组件"
+    ]
+  }
+}

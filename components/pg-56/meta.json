@@ -1,0 +1,106 @@
+{
+  "id": "pg-56",
+  "name": "3D Perspective Carousel",
+  "name_en": "3D Perspective Carousel",
+  "name_zh": "3D 透视画廊轮播",
+  "slug": "3d-perspective-carousel",
+  "category": "Cards",
+  "category_en": "Cards",
+  "category_zh": "卡片",
+  "categories": [
+    "cards"
+  ],
+  "platforms": [
+    "app"
+  ],
+  "description": "900px-perspective 3D gallery carousel of 5 tactile CSS/SVG editorial cards with symmetric side-card rotation, real mouse/touch drag with CSS-scale compensation, and 360ms spring depth transitions.",
+  "description_en": "900px-perspective 3D gallery carousel of 5 tactile CSS/SVG editorial cards with symmetric side-card rotation, real mouse/touch drag with CSS-scale compensation, and 360ms spring depth transitions.",
+  "description_zh": "基于 900px 3D 透视舞台的 5 卡循环立体画廊轮播（纯 CSS 渐变与极简几何 SVG 封面，零外部图片）：中央主卡正对视线带 1px 高光与立体投影，左右侧卡对称 rotateY(±28deg) + translateZ(-70px) 退后；支持点击侧卡、箭头与鼠标/触屏跟手横滑，未过阈值弹性回弹。",
+  "tags": [
+    "carousel",
+    "3d",
+    "perspective",
+    "gallery",
+    "drag",
+    "swipe",
+    "cards",
+    "micro"
+  ],
+  "params": [
+    {
+      "name": "active",
+      "label": "Active card",
+      "label_en": "Active card",
+      "label_zh": "当前前置卡片",
+      "type": "select",
+      "options": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "default": "0"
+    },
+    {
+      "name": "tilt",
+      "label": "Perspective tilt",
+      "label_en": "Perspective tilt",
+      "label_zh": "透视倾角",
+      "type": "select",
+      "options": [
+        "18deg",
+        "28deg",
+        "38deg"
+      ],
+      "default": "28deg"
+    },
+    {
+      "name": "auto-play",
+      "label": "Auto-play loop",
+      "label_en": "Auto-play loop",
+      "label_zh": "自动轮播演示",
+      "type": "boolean",
+      "default": false
+    },
+    {
+      "name": "gap",
+      "label": "Card spacing",
+      "label_en": "Card spacing",
+      "label_zh": "卡片间距",
+      "type": "select",
+      "options": [
+        "compact",
+        "standard"
+      ],
+      "default": "standard"
+    }
+  ],
+  "prompt": "Integrate the <pg-3d-perspective-carousel> Web Component from Penglet for a 900px-perspective 3D gallery carousel with 5 pure CSS/SVG editorial art cards, symmetric side-card rotation, pointer/touch horizontal drag, and spring settle transitions. Load component.js as an ES module with zero dependencies. Configure active (0-4), tilt (18deg/28deg/38deg), auto-play, and gap (compact/standard) attributes, and listen to pg-carousel-change events.",
+  "prompt_sections": {
+    "en": {
+      "goal": "Showcase curated products, albums, or design stories in a tactile 3D coverflow stage where spatial depth, specular card rims, and drag physics create immediate focal hierarchy without external image bloat.",
+      "layout": "Borderless stage hosting a 900px-perspective viewport displaying 5 cyclic 148x162px rounded cards (Obsidian Vinyl, Kiln Arch, Mist Prism, Acoustic Grid, Contour Study) crafted purely with gradients and crisp geometric SVGs. The active card faces forward at full scale while left/right neighbors angle symmetrically at ±28deg and recede -70px in Z, paired with a compact ← dots → bar beneath.",
+      "states": "Clicking either flanking card, the ←/→ buttons, or indicator dots promotes the target card to center focus; dragging horizontally across the viewport biases all visible cards 1:1 in real time and commits past ±28% travel or springs cleanly back on short drags; auto-play cycles smoothly every 2.6s and pauses during active pointer grabs.",
+      "motion": "360ms cubic-bezier(0.22, 1, 0.36, 1) coordinated translate3d, rotateY, scale, and saturation transitions on commit or elastic rebound, real-time 1:1 Pointer Events drag tracking with automatic CSS-scale compensation, 240ms cubic-bezier(0.34, 1.4, 0.64, 1) active dot width elongation, 130ms scale(0.9) arrow button press, and full prefers-reduced-motion compliance."
+    },
+    "zh": {
+      "goal": "以 3D 透视封面流呈现精选产品、专辑或设计作品，借由真实空间景深、1px 边缘高光与跟手拖拽物理建立直观视觉焦点，完全零外部图片依赖。",
+      "layout": "直接悬浮于微点阵展台的 900px 透视舞台，循环展示 5 张 148×162px 纯 CSS 渐变与几何 SVG 精工卡（黑胶、暖陶拱门、冷雾棱镜、声学格栅、陶瓷等高线）；中央主卡正对视线，左右侧卡对称偏转 ±28deg 并后退 -70px，底部配紧凑 ← 圆点 → 微控条。",
+      "states": "支持点击左右侧卡、箭头、指示点或直接在舞台上水平拖拽（鼠标与触屏通用，自动补偿容器缩放比）；拖过 ±28% 间距即交错翻转切换，未过阈值松手平滑回弹；开启 auto-play 每 2.6s 自动循环且拖拽期间智能暂停。",
+      "motion": "360ms cubic-bezier(0.22, 1, 0.36, 1) 驱动多卡 translate3d、rotateY、scale 与饱和度同步交错翻转，零延迟 Pointer Events 跟手拖拽，指示点宽度伸展 240ms cubic-bezier(0.34, 1.4, 0.64, 1)，箭头按压 130ms scale(0.9)，完整遵循 prefers-reduced-motion。"
+    }
+  },
+  "use_cases": {
+    "en": [
+      "E-commerce flagship product showcases, colorways, and editorial lookbook carousels",
+      "Music, podcast, or digital collectible coverflow galleries on web and mobile apps",
+      "Onboarding feature highlight decks with tactile swipe gestures"
+    ],
+    "zh": [
+      "电商旗舰单品多款展示、设计作品集与专题画廊轮播",
+      "音乐专辑、播客封面或数字藏品应用的 3D 透视封面流",
+      "支持触屏与鼠标拖拽的新手引导或精选内容卡片舞台"
+    ]
+  }
+}

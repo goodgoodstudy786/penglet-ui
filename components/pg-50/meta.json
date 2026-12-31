@@ -1,0 +1,101 @@
+{
+  "id": "pg-50",
+  "name": "Agent Memory Pill",
+  "name_en": "Agent Memory Pill",
+  "name_zh": "AI 长期记忆浮现胶囊",
+  "slug": "agent-memory-pill",
+  "category": "Feedback",
+  "category_en": "Feedback",
+  "category_zh": "弹窗反馈",
+  "categories": [
+    "feedback"
+  ],
+  "platforms": [
+    "app"
+  ],
+  "description": "ChatGPT and Gemini-style floating memory capsule with a luminous star medallion, expandable 2-chip forgettable memory tray, and one-click luminous sweep animation when learning new preferences.",
+  "description_en": "ChatGPT and Gemini-style floating memory capsule with a luminous star medallion, expandable 2-chip forgettable memory tray, and one-click luminous sweep animation when learning new preferences.",
+  "description_zh": "对标 ChatGPT / Gemini 长期记忆交互的悬浮精工胶囊：左侧暖橙星标微光配单行精炼提示，点击丝滑展开下方 2 枚圆润记忆芯片（支持单枚点击 × 平滑缩小遗忘），底部配 Learn new 演示键一键触发柔光扫过胶囊并弹入新记忆。",
+  "tags": [
+    "memory",
+    "ai",
+    "agent",
+    "pill",
+    "chips",
+    "personalization",
+    "preferences",
+    "micro"
+  ],
+  "params": [
+    {
+      "name": "expanded",
+      "label": "Expanded by default",
+      "label_en": "Expanded by default",
+      "label_zh": "默认展开托盘",
+      "type": "boolean",
+      "default": false
+    },
+    {
+      "name": "learn",
+      "label": "Simulate learning",
+      "label_en": "Simulate learning",
+      "label_zh": "新记忆扫光演示",
+      "type": "action",
+      "action": "learnNew",
+      "button_en": "Learn new",
+      "button_zh": "触发扫光"
+    },
+    {
+      "name": "accent",
+      "label": "Highlight accent",
+      "label_en": "Highlight accent",
+      "label_zh": "高亮色",
+      "type": "select",
+      "options": [
+        "Amber",
+        "Emerald"
+      ],
+      "default": "Amber"
+    },
+    {
+      "name": "preset",
+      "label": "Memory preset",
+      "label_en": "Memory preset",
+      "label_zh": "记忆条目预设",
+      "type": "select",
+      "options": [
+        "Developer",
+        "Designer",
+        "Executive"
+      ],
+      "default": "Developer"
+    }
+  ],
+  "prompt": "Integrate the <pg-agent-memory-pill> Web Component from Penglet for a floating AI memory update capsule with an expandable 2-chip forgettable memory tray and luminous learning sweep. Load component.js as an ES module with zero dependencies. Configure expanded, accent (Amber/Emerald), and preset (Developer/Designer/Executive) attributes, call learnNew() to trigger a sweep, and listen to pg-memory-toggle, pg-memory-learn, and pg-memory-forget events.",
+  "prompt_sections": {
+    "en": {
+      "goal": "Surface AI long-term memory updates in a calm, sculptural floating capsule that stays single-line at rest while offering transparent one-click inspection and forgetting.",
+      "layout": "Borderless stage hosting a 44px frosted ceramic or warm anodized charcoal capsule (24px tinted star medallion on the left, concise single-line Memory updated prompt in the center, rotating chevron on the right). Clicking smoothly expands a compact tray of at most 2 sculpted memory chips with subtle × forget controls, accompanied by a lightweight Learn new micro-trigger below.",
+      "states": "Collapsed keeps the canvas uncluttered with a crisp single-line update; expanded reveals the 2 active memory chips; clicking × smoothly collapses and removes a chip; clicking Learn new sweeps a diagonal luminous highlight across the pill, spins the star medallion, crossfades the summary text, and pops the fresh chip into the tray.",
+      "motion": "560ms cubic-bezier(0.22, 1, 0.36, 1) luminous highlight sweep across the capsule paired with a 460ms cubic-bezier(0.34, 1.44, 0.64, 1) star micro-twirl, 280ms cubic-bezier(0.34, 1.32, 0.64, 1) CSS grid-row tray expand/collapse, 280ms chip pop-in, 210ms scale(0.84) chip forget collapse, 260ms chevron 180deg rotation, and full prefers-reduced-motion compliance."
+    },
+    "zh": {
+      "goal": "以克制且具雕塑感的悬浮胶囊呈现 AI 长期记忆写入提示，默认态单行留白不扰乱对话，展开即可透明审阅或一键遗忘单条偏好。",
+      "layout": "直接悬浮于微点阵展台的 44px 陶瓷白/暖炭黑胶囊（左置 24px 微光星标徽章、中置单行 Memory updated 精炼提示、右置可旋转展开微箭头），点击平滑展开下方至多 2 枚圆润记忆芯片与极克制 × 遗忘键，下方衬轻量 Learn new 演示微键。",
+      "states": "收起态呈现极简单行胶囊；展开态展示 2 枚当前活跃记忆芯片；点击芯片 × 平滑缩小淡出遗忘；点击 Learn new 触发一道斜向柔光扫过胶囊、星标微旋、提示文字柔焦切换并将新记忆芯片弹入托盘。",
+      "motion": "新记忆扫光 560ms cubic-bezier(0.22, 1, 0.36, 1) 同步星标微旋 460ms cubic-bezier(0.34, 1.44, 0.64, 1)，托盘网格行平滑展开/收起 280ms cubic-bezier(0.34, 1.32, 0.64, 1)，芯片弹入 280ms、遗忘缩小折叠 210ms scale(0.84)，箭头旋转 260ms，完整遵循 prefers-reduced-motion。"
+    }
+  },
+  "use_cases": {
+    "en": [
+      "ChatGPT or Gemini inline 'Memory updated' notifications embedded unobtrusively inside conversations",
+      "AI workspace personalization indicators allowing instant review and one-click memory deletion",
+      "Mobile and desktop assistant preference capsules synced across sessions"
+    ],
+    "zh": [
+      "ChatGPT / Gemini 风格的对话内嵌“记忆已更新”轻量通知胶囊",
+      "允许用户随时透明查看并一键遗忘单条偏好的 AI 个性化记忆托盘",
+      "兼顾 Web 与移动端触控体验的跨会话智能偏好浮现组件"
+    ]
+  }
+}

@@ -1,0 +1,93 @@
+{
+  "id": "pg-123",
+  "name": "Physics Flick Card Deck",
+  "name_en": "Physics Flick Card Deck",
+  "name_zh": "物理甩牌循环卡叠",
+  "slug": "physics-flick-card-deck",
+  "category": "Cards",
+  "category_en": "Cards",
+  "category_zh": "卡片",
+  "categories": [
+    "cards"
+  ],
+  "platforms": [
+    "app"
+  ],
+  "description": "Four tactile 224x156px editorial magazine-style cards stacked at staggered resting angles (-4deg / 2.5deg / -1.5deg / 0deg) in high-saturation jewel tones — Turquoise Teal (#0D9488), Sakura Rose (#E11D48), Amber Gold (#D97706), and Electric Indigo (#4F46E5) — with crisp indices (01 / 04), geometric motifs, and white display headlines. Drag the top card freely in any direction with dynamic tilt while the three cards below rise and scale smoothly to take its place; release past threshold (or flick/click) to sweep the card along a 3D arc cleanly behind the stack into the bottom slot in an infinite physics loop, or snap back via damped spring.",
+  "description_en": "Four tactile 224x156px editorial magazine-style cards stacked at staggered resting angles (-4deg / 2.5deg / -1.5deg / 0deg) in high-saturation jewel tones — Turquoise Teal (#0D9488), Sakura Rose (#E11D48), Amber Gold (#D97706), and Electric Indigo (#4F46E5) — with crisp indices (01 / 04), geometric motifs, and white display headlines. Drag the top card freely in any direction with dynamic tilt while the three cards below rise and scale smoothly to take its place; release past threshold (or flick/click) to sweep the card along a 3D arc cleanly behind the stack into the bottom slot in an infinite physics loop, or snap back via damped spring.",
+  "description_zh": "4 张 224×156px 大圆角杂志风精工卡片以自然错落倾角（-4deg / 2.5deg / -1.5deg / 0deg）叠放展台中央，采用松石青 #0D9488、樱花粉 #E11D48、琥珀金 #D97706 与电光靛 #4F46E5 高饱和配色、01 / 04 精致编号、极简几何纹样与白色大标题。按住顶层卡片可向任意方向自由拖拽并产生自然倾角，下方三张卡片随拖拽进度实时缩放上浮补位；超过阈值或轻甩松手（亦支持直接点击），卡片沿甩出方向划出优雅 3D 弧线绕至卡叠最底层无缝循环归位，未达阈值则带清脆弹簧阻尼弹回原位。",
+  "tags": [
+    "cards",
+    "deck",
+    "stack",
+    "physics",
+    "flick",
+    "swipe",
+    "spring",
+    "3d",
+    "carousel"
+  ],
+  "params": [
+    {
+      "name": "threshold",
+      "label": "Flick threshold (px)",
+      "label_en": "Flick threshold (px)",
+      "label_zh": "甩牌触发距离",
+      "type": "number",
+      "min": 48,
+      "max": 120,
+      "step": 4,
+      "default": 74
+    },
+    {
+      "name": "spread",
+      "label": "Stack tilt spread",
+      "label_en": "Stack tilt spread",
+      "label_zh": "卡叠错落张角",
+      "type": "select",
+      "options": [
+        "tight",
+        "balanced",
+        "fan"
+      ],
+      "default": "balanced"
+    },
+    {
+      "name": "flick",
+      "label": "Flick top card",
+      "label_en": "Flick top card",
+      "label_zh": "快速甩走一张",
+      "type": "action",
+      "action": "flickNext",
+      "button_en": "Flick card",
+      "button_zh": "甩走一张"
+    }
+  ],
+  "prompt": "Integrate the <pg-physics-flick-card-deck> Web Component from Peng Let for an infinite-loop physics card stack featuring four 224x156px high-saturation editorial cards (#0D9488 Teal, #E11D48 Rose, #D97706 Amber, #4F46E5 Indigo) stacked at -4deg / 2.5deg / -1.5deg / 0deg. Drag the top card omnidirectionally with dynamic tilt while underlying cards smoothly scale up to promote; flicking past threshold (or clicking) sweeps the card in a 2-phase 3D arc around to the bottom of the deck while the next card pops to front with spring overshoot. Configure threshold (48–120px) and spread (tight/balanced/fan), call flickNext() or reset(), and listen for pg-deck-flick events.",
+  "prompt_sections": {
+    "en": {
+      "goal": "Deliver an irresistibly tactile infinite-cycling card deck where every flick launches the top card on a real 3D orbital arc around to the back of the stack while the next card springs crisply forward.",
+      "layout": "324x232px perspective(1000px) stage centering four 224x156px 20px-radius satin-rimmed cards (-4deg, 2.5deg, -1.5deg, 0deg) with monospace 01 / 04 badges, bespoke geometric SVG motifs, crisp white titles, and a minimalist 4-dot active color indicator beneath.",
+      "states": "Resting stack showcases staggered jewel-tone depth; omnidirectional dragging rotates the active card proportionally to horizontal offset while interpolating depths 1–3 toward depths 0–2; releasing past threshold or at ≥460px/s (or direct tap) triggers the 3D back-of-deck re-insertion loop; short drags snap cleanly back.",
+      "motion": "60fps per-card harmonic spring engine (k=305, c=18.2 for top promotion overshoot; k=250, c=20.5 for stack layers) paired with a 500ms 2-phase 3D arc (0–230ms cubic fly-out above deck at z=60, 230–500ms z-flip behind stack at z=4 tucking into bottom slot); zoom-safe drag scaling and honors prefers-reduced-motion."
+    },
+    "zh": {
+      "goal": "打造手感极具成瘾性的无限循环物理甩牌卡叠，让每一次轻甩都能沿着真实 3D 弧线将顶层卡片绕回卡叠最底层，下一张卡片同步带弹簧过冲弹出补位。",
+      "layout": "324×232px perspective(1000px) 舞台居中叠放 4 张 224×156px、20px 圆角高饱和杂志卡片（-4deg / 2.5deg / -1.5deg / 0deg），配 01 / 04 等宽编号、几何暗纹与白色大标题，底部点缀随当前主卡变色的 4 点指示器。",
+      "states": "静止态即呈现丰满错落的层次与宝石色差；任意方向拖拽时主卡随水平位移实时偏转，下方三张同步按拖拽进度上浮放大；越过阈值、速度 ≥460px/s 或直接点击触发 3D 绕底循环洗牌，未达阈值松手清脆弹回原位。",
+      "motion": "60fps 逐卡独立谐振弹簧引擎（顶层补位过冲 k=305, c=18.2；底层队列 k=250, c=20.5）结合 500ms 两段式 3D 弧线归位（0–230ms z=60 顶层甩出至弧顶，230–500ms 切至 z=4 绕回底层归位）；拖拽坐标兼容 CSS zoom，完整适配 prefers-reduced-motion。"
+    }
+  },
+  "use_cases": {
+    "en": [
+      "Onboarding feature stories, editorial highlights, and interactive lookbooks",
+      "Flashcard study decks, daily inspiration prompts, and swipeable testimonial stacks",
+      "Mobile-first discovery cards and compact product spec showcases"
+    ],
+    "zh": [
+      "产品新手引导故事卡片、杂志专题亮点与交互式品牌画册",
+      "闪卡记忆卡组、每日灵感提示卡与可滑动用户评价堆叠",
+      "移动端发现页卡片流与高密度产品卖点紧凑展示卡叠"
+    ]
+  }
+}

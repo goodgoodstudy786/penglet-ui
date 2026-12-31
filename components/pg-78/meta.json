@@ -1,0 +1,100 @@
+{
+  "id": "pg-78",
+  "name": "Luminous Horizon Clock",
+  "name_en": "Luminous Horizon Clock",
+  "name_zh": "浮光动态山峦日夜时钟卡",
+  "slug": "luminous-horizon-clock",
+  "category": "Data",
+  "category_en": "Data",
+  "category_zh": "数据进度",
+  "categories": [
+    "data"
+  ],
+  "platforms": [
+    "app"
+  ],
+  "description": "Flagship 268x244px translucent dark optical glass world clock powered by a 60fps procedural HTML5 Canvas horizon: 4 parallax-reactive luminous mountain waves, morphing sun/crescent-moon/aurora atmospheres (Tokyo, Auckland, Reykjavik), real-time ticking clock, and Web Audio glass resonance.",
+  "description_en": "Flagship 268x244px translucent dark optical glass world clock powered by a 60fps procedural HTML5 Canvas horizon: 4 parallax-reactive luminous mountain waves, morphing sun/crescent-moon/aurora atmospheres (Tokyo, Auckland, Reykjavik), real-time ticking clock, and Web Audio glass resonance.",
+  "description_zh": "268×244px 旗舰级暗夜浮光玻璃世界时钟卡：全幅嵌入 60fps HTML5 Canvas 程序化光景（4 层随鼠标视差微动的发光起伏山峦、日出暖金太阳 / 月夜星紫月牙与漂浮星尘 / 极光冰蓝幕布），内置真实走秒纤细大号时钟与城市胶囊，点击 550ms 平滑插值切换 Tokyo / Auckland / Reykjavik 光景并伴 Web Audio 玻璃共鸣音。",
+  "tags": [
+    "clock",
+    "horizon",
+    "canvas",
+    "glass",
+    "luminous",
+    "parallax",
+    "world-clock",
+    "audio",
+    "app"
+  ],
+  "params": [
+    {
+      "name": "scene",
+      "label": "Atmosphere scene",
+      "label_en": "Atmosphere scene",
+      "label_zh": "光景场景",
+      "type": "select",
+      "options": [
+        "dawn",
+        "night",
+        "aurora"
+      ],
+      "default": "dawn"
+    },
+    {
+      "name": "show-seconds",
+      "label": "Show seconds",
+      "label_en": "Show seconds",
+      "label_zh": "显示秒数",
+      "type": "boolean",
+      "default": true
+    },
+    {
+      "name": "motion",
+      "label": "Wave pace",
+      "label_en": "Wave pace",
+      "label_zh": "流动速度",
+      "type": "select",
+      "options": [
+        "calm",
+        "lively"
+      ],
+      "default": "calm"
+    },
+    {
+      "name": "sound",
+      "label": "Glass resonance",
+      "label_en": "Glass resonance",
+      "label_zh": "玻璃共鸣音",
+      "type": "boolean",
+      "default": true
+    }
+  ],
+  "prompt": "Integrate the <pg-luminous-horizon-clock> Web Component from Penglet for a flagship 268x244px optical glass world clock with a 60fps procedural HTML5 Canvas horizon (4 luminous parallax mountain waves, sun-to-crescent-moon morph, aurora curtains, stardust), real ticking city clock (Tokyo/Auckland/Reykjavik), 550ms scene interpolation, and Web Audio glass chime. Load component.js as an ES module with zero external images or dependencies. Configure scene (dawn/night/aurora), show-seconds, motion (calm/lively), and sound, and listen to pg-horizon-scene-change events.",
+  "prompt_sections": {
+    "en": {
+      "goal": "Deliver a gallery-grade atmospheric world clock card combining real-time procedural Canvas lighting, translucent optical glass edges, mouse-driven parallax, and subtle Web Audio resonance.",
+      "layout": "268x244px dark optical glass card (26px radius, directional 1px specular catch-light rim, live bottom/side ambient edge bleed) fully backed by a DPR-aware HTML5 Canvas rendering 4 translucent glowing mountain ridges behind a sun, crescent moon, or aurora sky; topped by a frosted city switcher pill (Tokyo / Auckland / Reykjavik), minimal date readout, and slender large tabular live clock.",
+      "states": "Defaults to dawn (Tokyo UTC+9) with live second ticking; clicking the city pill or card smoothly interpolates across Tokyo (golden sunrise), Auckland (violet crescent moon + stardust), and Reykjavik (ice-cyan aurora); pointer movement adds multi-depth parallax across the 4 mountain layers and celestial orb.",
+      "motion": "60fps requestAnimationFrame animates multi-frequency cosine ridges and twinkling stars; switching scenes runs a 550ms cubic ease-out interpolation of sky gradients, mountain hues, sun-to-crescent mask, star density, and ambient glass bleed paired with a 340ms harmonic Web Audio glass resonance; pointer parallax exponentially lerps at 3px/6px/10px/15px depths with clean static prefers-reduced-motion fallback."
+    },
+    "zh": {
+      "goal": "以纯前端 HTML5 Canvas 程序化光影与暗黑通透玻璃工艺打造旗舰级世界时钟卡，兼具实时走秒、三态日夜插值与鼠标多层视差。",
+      "layout": "268×244px 暗黑通透光学玻璃卡片（26px radius、1px 方向高光描边及随场景联动的底部/侧边环境溢光），全幅 Canvas 绘制 4 层发光半透明山峦与后方太阳 / 月牙星尘 / 极光光景；顶部配磨砂城市切换胶囊（Tokyo / Auckland / Reykjavik）与极简日期，中上方为纤细大号实时等宽时钟。",
+      "states": "默认停驻 Tokyo（日出暖金、实时每秒跳动）；点击城市胶囊或卡片即可在 Tokyo（日出暖金）、Auckland（月夜星紫）与 Reykjavik（极光冰蓝）间循环切换；鼠标滑过卡片触发山峦与天体的细腻 3D 视差微动。",
+      "motion": "60fps requestAnimationFrame 驱动四层余弦波山峦与星尘呼吸闪烁；场景切换采用 550ms 三次缓出全量插值（天幕色阶、太阳↔月牙过渡、山脊高光与玻璃溢光同步变化）并触发 340ms Web Audio 玻璃共鸣音；鼠标视差按 3px / 6px / 10px / 15px 纵深平滑缓动，并在 prefers-reduced-motion 下呈现静止光影帧。"
+    }
+  },
+  "use_cases": {
+    "en": [
+      "Remote-team world clock dashboards, travel apps, and desktop ambient widgets",
+      "Weather, sunrise/sunset, and focus timer companion cards",
+      "High-craft landing page interactive showcases highlighting procedural Canvas UI"
+    ],
+    "zh": [
+      "跨国远程团队世界时钟卡片、旅行 App 与桌面氛围小组件",
+      "日出日落天气卡片与沉浸式专注计时背景时钟",
+      "展示程序化 Canvas 光学质感与视差交互的旗舰官网演示件"
+    ]
+  }
+}

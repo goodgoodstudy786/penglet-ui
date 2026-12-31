@@ -1,0 +1,89 @@
+{
+  "id": "pg-146",
+  "name": "Luminous Scrub Sparkline Card",
+  "name_en": "Luminous Scrub Sparkline Card",
+  "name_zh": "翡翠激光可刮擦实时指标卡",
+  "slug": "luminous-scrub-sparkline-card",
+  "category": "Data",
+  "category_en": "Data",
+  "category_zh": "数据进度",
+  "categories": [
+    "data"
+  ],
+  "platforms": [
+    "web",
+    "app"
+  ],
+  "description": "Deep neutral obsidian glass KPI metric card (296x192px, 24px radius) lit strictly in pure monochrome Emerald Laser Green (#10B981 / #34D399) with restrained bottom ambient glow. Top header pairs Net Revenue, live timestamp (Live · Today), rolling tabular-nums figure ($48,920), and delta pill (+18.4%) against compact 24H / 7D / 30D timeframe pills. Below, a high-DPR Canvas 2D renders a luminous smooth Bezier curve with a downward-dissolving monochrome gradient fill: gliding a pointer or finger horizontally reveals a 1px vertical laser crosshair and curve-locked glowing node that scrubs the headline figure and timestamp in real time, while switching timeframes smoothly morphs the curve and rolls the digits. Includes 4 pure monochrome dots below (Emerald, Klein Blue, Amber Gold, Leica Red).",
+  "description_en": "Deep neutral obsidian glass KPI metric card (296x192px, 24px radius) lit strictly in pure monochrome Emerald Laser Green (#10B981 / #34D399) with restrained bottom ambient glow. Top header pairs Net Revenue, live timestamp (Live · Today), rolling tabular-nums figure ($48,920), and delta pill (+18.4%) against compact 24H / 7D / 30D timeframe pills. Below, a high-DPR Canvas 2D renders a luminous smooth Bezier curve with a downward-dissolving monochrome gradient fill: gliding a pointer or finger horizontally reveals a 1px vertical laser crosshair and curve-locked glowing node that scrubs the headline figure and timestamp in real time, while switching timeframes smoothly morphs the curve and rolls the digits. Includes 4 pure monochrome dots below (Emerald, Klein Blue, Amber Gold, Leica Red).",
+  "description_zh": "296×192px 深邃中性黑曜石玻璃数据指标卡（24px 圆角），严守单色纯光原则，默认克制纯粹的翡翠激光绿（#10B981 / #34D399）底部微光与发光曲线。顶部展示 Net Revenue、动态时间（Live · Today）、大号等宽数字 $48,920 与涨跌徽章 +18.4%，右侧配 24H / 7D / 30D 周期微键；下方由高 DPR Canvas 2D 绘制顺滑发光贝塞尔曲线与向下自然消融的单色暗绿填充，支持鼠标与触屏左右刮擦唤出 1px 垂直激光准星与贴合曲线的发光光点，实时同步顶部数字与时间戳，切换周期时曲线与读数丝滑形变；底部配 4 颗纯单色切换点。",
+  "tags": [
+    "chart",
+    "sparkline",
+    "revenue",
+    "metrics",
+    "scrub",
+    "emerald",
+    "曲线",
+    "数据",
+    "指标",
+    "激光",
+    "obsidian"
+  ],
+  "params": [
+    {
+      "name": "range",
+      "label": "Timeframe",
+      "label_en": "Timeframe",
+      "label_zh": "时间周期",
+      "type": "select",
+      "options": [
+        "24h",
+        "7d",
+        "30d"
+      ],
+      "default": "7d"
+    },
+    {
+      "name": "hue",
+      "label": "Curve pure color",
+      "label_en": "Curve pure color",
+      "label_zh": "曲线纯色",
+      "type": "select",
+      "options": [
+        "emerald",
+        "cobalt",
+        "amber",
+        "crimson"
+      ],
+      "default": "emerald"
+    }
+  ],
+  "prompt": "Integrate the <pg-luminous-scrub-sparkline-card> Web Component from Peng Let for a 296x192px neutral obsidian glass KPI sparkline card rendered strictly in pure monochrome Emerald Laser Green (#10B981/#34D399, optional Klein Blue, Amber Gold, Leica Red). Top bar displays Net Revenue, dynamic timestamp (Live · Today), rolling tabular-nums headline ($48,920), delta badge (+18.4%), and 24H/7D/30D timeframe pills. High-DPR Canvas 2D (DPR >= 2) draws a smooth luminous Bezier sparkline with downward-dissolving monochrome area fill; pointer/touch scrubbing reveals a 1px vertical laser crosshair and curve-locked glowing dot updating headline value and timestamp live, and timeframe switches smoothly morph both curve and numbers. Configure range and hue attributes, and listen for pg-sparkline-change events.",
+  "prompt_sections": {
+    "en": {
+      "goal": "Craft a cross-platform precision KPI sparkline card in neutral obsidian and pure monochromatic laser light where horizontal scrubbing delivers instant, tactile telemetry inspection.",
+      "layout": "312x238px stage floating a 296x192px 24px-radius neutral obsidian card (1px micro-metal top bevel, restrained bottom pure monochrome aura): top Net Revenue + Live timestamp + $48,920 / +18.4% readout + 24H/7D/30D selector pills, lower 266x84px high-DPR Canvas Bezier sparkline, and 4 pure monochrome dots beneath.",
+      "states": "Defaults to 7D ($48,920, +18.4%) in pure Emerald Laser Green (#10B981/#34D399); pointer/touch scrubbing along the curve activates a 1px vertical laser crosshair, curve-tracking glowing node, trailing area dim, and live value/timestamp readout; pointer leave restores the summary cleanly; clicking 24H/7D/30D morphs all curve vertices and rolls the headline number.",
+      "motion": "60fps high-DPR Canvas (Math.max(devicePixelRatio, 2)) interpolates all 15 spline points and headline dollars via exponential easing (1 - exp(-10*dt)) with zero layout shift; honors prefers-reduced-motion."
+    },
+    "zh": {
+      "goal": "打造跨 Web 与移动端通用的精密黑曜石激光数据卡，以纯粹单色发光贝塞尔曲线与 1px 垂直激光准星刮擦实现极致利落的实时指标洞察。",
+      "layout": "312×238px 舞台悬浮 296×192px、24px 圆角中性黑曜石卡（1px 顶边微金属高光与底部克制单色微光）：顶部 Net Revenue / 实时时间戳 / $48,920 与 +18.4% 徽章 / 24H·7D·30D 周期键，下方 266×84px 高 DPR Canvas 贝塞尔发光曲线，底部配 4 颗纯单色切换点。",
+      "states": "默认翡翠激光绿（#10B981/#34D399）7D 周期（$48,920 · +18.4%）；鼠标或手指左右刮擦曲线即刻浮现 1px 垂直激光准星与贴线发光光点，柔和暗化右侧区域并实时跳动顶部金额与时间，移出后平滑回归汇总值；切换 24H / 7D / 30D 顺滑形变曲线与滚跳读数。",
+      "motion": "高 DPR Canvas（Math.max(devicePixelRatio, 2)）以 60fps 指数缓动（1 - exp(-10*dt)）同步插值 15 个曲线采样点与等宽金额读数，零布局抖动，完整遵循 prefers-reduced-motion。"
+    }
+  },
+  "use_cases": {
+    "en": [
+      "SaaS revenue, MRR, and inference spend KPI widgets with instant horizontal scrub telemetry",
+      "Mobile fintech, portfolio, and crypto analytics cards requiring crisp monochrome clarity",
+      "High-contrast obsidian data modules engineered to pop cleanly on light or dark galleries"
+    ],
+    "zh": [
+      "SaaS 营收、MRR 与 API 消耗实时监控卡片，支持手势/光标直接刮擦查数",
+      "移动端金融、资产趋势与交易行情的极简高对比单色指标卡",
+      "严守纯单色光学美学、在浅色与暗色控制台均能成为视觉焦点的精密数据卡"
+    ]
+  }
+}

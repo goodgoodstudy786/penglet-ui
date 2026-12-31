@@ -1,0 +1,106 @@
+{
+  "id": "pg-44",
+  "name": "Liquid AI Voice Bar",
+  "name_en": "Liquid AI Voice Bar",
+  "name_zh": "灵动液态 AI 语音助手条",
+  "slug": "liquid-ai-voice-bar",
+  "category": "AI & Voice",
+  "category_en": "AI & Voice",
+  "category_zh": "AI 语音",
+  "categories": [
+    "ai"
+  ],
+  "platforms": [
+    "app"
+  ],
+  "description": "Apple Intelligence-inspired floating 54px frosted ceramic/charcoal AI voice pill featuring a 28px rotating liquid optical orb, bottom-edge luminous silk waveform, word-by-word soft-focus streaming captions, and spring width morphing across Standby, Listening, and Speaking.",
+  "description_en": "Apple Intelligence-inspired floating 54px frosted ceramic/charcoal AI voice pill featuring a 28px rotating liquid optical orb, bottom-edge luminous silk waveform, word-by-word soft-focus streaming captions, and spring width morphing across Standby, Listening, and Speaking.",
+  "description_zh": "对标 Apple Intelligence 极简通透质感的 54px 悬浮 AI 语音助手胶囊：内嵌 28px 柔光液态球与胶囊底缘柔光声波丝带，中部逐词柔焦浮现流式字幕，支持在待机、聆听与流式回复三态间按弹簧曲线丝滑形变宽度。",
+  "tags": [
+    "voice",
+    "ai",
+    "assistant",
+    "liquid",
+    "capsule",
+    "streaming",
+    "apple",
+    "floating"
+  ],
+  "params": [
+    {
+      "name": "state",
+      "label": "Voice state",
+      "label_en": "Voice state",
+      "label_zh": "当前状态",
+      "type": "select",
+      "options": [
+        "standby",
+        "listening",
+        "speaking"
+      ],
+      "default": "speaking"
+    },
+    {
+      "name": "palette",
+      "label": "Glow palette",
+      "label_en": "Glow palette",
+      "label_zh": "柔光色系",
+      "type": "select",
+      "options": [
+        "Amber Ivory",
+        "Warm Coral",
+        "Monochrome"
+      ],
+      "default": "Amber Ivory"
+    },
+    {
+      "name": "intensity",
+      "label": "Wave glow intensity",
+      "label_en": "Wave glow intensity",
+      "label_zh": "波形柔光强度",
+      "type": "number",
+      "min": 0.2,
+      "max": 1.6,
+      "step": 0.1,
+      "default": 1
+    },
+    {
+      "name": "speed",
+      "label": "Caption speed (×)",
+      "label_en": "Caption speed (×)",
+      "label_zh": "字幕流速 (×)",
+      "type": "number",
+      "min": 0.5,
+      "max": 2,
+      "step": 0.1,
+      "default": 1
+    }
+  ],
+  "prompt": "Integrate the <pg-liquid-ai-voice-bar> Web Component from Penglet for a floating translucent AI voice assistant dock with a 28px liquid optical orb, bottom-edge luminous silk waveform, and soft-focus streaming captions. Load component.js as an ES module with zero dependencies. Configure state (standby/listening/speaking), palette (Amber Ivory/Warm Coral/Monochrome), intensity (0.2-1.6), and speed (0.5-2.0) attributes, and listen to pg-voice-bar-state events.",
+  "prompt_sections": {
+    "en": {
+      "goal": "Create an ultra-clean, translucent floating AI voice dock inspired by Apple Intelligence that communicates standby, listening, and speaking through organic liquid optics and quiet bottom-edge light.",
+      "layout": "Borderless stage hosting a 54px frosted ceramic or warm anodized charcoal pill (1px top specular bevel) morphing elastically from 196px (standby) to 274px (listening) and 326px (speaking), housing a 28px clipped liquid orb on the left, single-line masked streaming caption area, bottom-rim SVG silk waveform, right 34px Mic/Stop key, and a lightweight 3-state demo rail underneath.",
+      "states": "Standby rests as a compact 196px capsule with slow orb breathing; listening expands to 274px with lively internal fluid swirl, gentle bottom-edge acoustic wave, and live transcript fade-in; speaking expands to 326px with twin-harmonic luminous ribbon and word-by-word blur-to-sharp caption reveals; clicking the Mic/Stop key toggles cleanly between standby and active states.",
+      "motion": "380ms cubic-bezier(0.34, 1.32, 0.64, 1) capsule width spring morph, 280ms cubic-bezier(0.22, 1, 0.36, 1) per-word soft-focus blur(4px) reveal paced at 165ms/word, requestAnimationFrame 8.5/s exponential wave-amplitude easing, 260ms cubic-bezier(0.34, 1.38, 0.64, 1) 3-state thumb slide, 140ms scale(0.91) button press, and full prefers-reduced-motion compliance."
+    },
+    "zh": {
+      "goal": "打造对标 Apple Intelligence 审美的极简通透悬浮 AI 语音助手底栏，以柔光液态球、胶囊底缘丝带声波与逐词柔焦字幕呈现克制而灵动的多模态对话状态。",
+      "layout": "直接悬浮于无边框微点阵展台的 54px 磨砂陶瓷白/暖炭黑胶囊（顶部 1px 高光边 + 多层柔影），随状态在 196px（待机）/ 274px（聆听）/ 326px（流式回复）之间平滑形变；左嵌 28px 圆形裁切液态光球、底缘藏纯 SVG 柔光声波丝带、中置单行渐变遮罩字幕、右配 34px 麦克风/停止形变微键，下方衬极轻三态演示条。",
+      "states": "standby 态为紧凑待机胶囊配柔和呼吸光球；listening 态弹性展开并加速球内流体旋转、点亮底缘声波丝带与实时转写字幕；speaking 态全宽展开，底缘双谐波丝带柔光律动并逐词柔焦浮现回复内容；支持 Amber Ivory / Warm Coral / Monochrome 三套柔光色系。",
+      "motion": "胶囊宽度形变 380ms cubic-bezier(0.34, 1.32, 0.64, 1)，流式字幕按 165ms/词节奏执行 280ms cubic-bezier(0.22, 1, 0.36, 1) 柔焦浮现（blur 4px→0），声波振幅基于 requestAnimationFrame 8.5/s 指数平滑插值，三态指示滑块 260ms，微键按压 140ms scale(0.91)，完整遵循 prefers-reduced-motion。"
+    }
+  },
+  "use_cases": {
+    "en": [
+      "Floating bottom AI voice copilot bars in desktop SaaS and creative web workspaces",
+      "Mobile PWA multimodal voice docks transitioning seamlessly between standby and live speech",
+      "Minimalist AI dictation and narration overlays needing non-intrusive streaming captions"
+    ],
+    "zh": [
+      "桌面端 SaaS 与创意工作台底部的悬浮式 AI 语音助手胶囊栏",
+      "移动端与 Web 应用在待机、聆听与流式语音播报间弹性形变的多模态入口",
+      "不遮挡主画布、兼具液态光影与实时字幕反馈的轻量级 AI 语音交互条"
+    ]
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "id": "pg-69",
+  "name": "Avatar Stack & Hover Card",
+  "name_en": "Avatar Stack & Hover Card",
+  "name_zh": "协作者头像组与悬浮名片",
+  "slug": "avatar-stack-hover-card",
+  "category": "Cards",
+  "category_en": "Cards",
+  "category_zh": "卡片",
+  "categories": [
+    "cards"
+  ],
+  "platforms": [
+    "web"
+  ],
+  "description": "Borderless overlapping team avatar stack (4 pure-SVG frosted geometric circles + +6 ring) that fans out on hover with a horizontally tracking 220px ceramic mini profile card and spring-elevated active ring.",
+  "description_en": "Borderless overlapping team avatar stack (4 pure-SVG frosted geometric circles + +6 ring) that fans out on hover with a horizontally tracking 220px ceramic mini profile card and spring-elevated active ring.",
+  "description_zh": "直接悬浮于展台的团队头像叠层与动态悬浮名片：4 枚零外图纯 SVG 几何磨砂圆形头像（-10px 紧凑叠放 + 末尾 +6 计数环），悬停整组 260ms 弹簧向两侧散开；选中头像上浮 translateY(-5px) scale(1.08) 点亮暖橙外环，上方 220px 迷你名片与指向三角水平磁吸对齐并做 180ms 轻量内容切换。",
+  "tags": [
+    "avatar",
+    "stack",
+    "hover-card",
+    "presence",
+    "collaborators",
+    "team",
+    "profile",
+    "micro"
+  ],
+  "params": [
+    {
+      "name": "active",
+      "label": "Focused member",
+      "label_en": "Focused member",
+      "label_zh": "当前聚焦成员",
+      "type": "number",
+      "min": 0,
+      "max": 3,
+      "step": 1,
+      "default": 0
+    },
+    {
+      "name": "spread",
+      "label": "Default spread",
+      "label_en": "Default spread",
+      "label_zh": "默认散开排列",
+      "type": "boolean",
+      "default": false
+    },
+    {
+      "name": "show-card",
+      "label": "Profile card",
+      "label_en": "Profile card",
+      "label_zh": "显示悬浮名片",
+      "type": "boolean",
+      "default": true
+    },
+    {
+      "name": "ring",
+      "label": "Ring tone",
+      "label_en": "Ring tone",
+      "label_zh": "头像描边环",
+      "type": "select",
+      "options": [
+        "ceramic",
+        "accent"
+      ],
+      "default": "ceramic"
+    }
+  ],
+  "prompt": "Integrate the <pg-avatar-stack-hover-card> Web Component from Penglet for a borderless overlapping avatar stack with 4 pure-SVG geometric avatars, a +6 counter ring, hover fan-out expansion, spring-elevated active highlight, and a horizontally tracking 220px floating profile card. Load component.js as an ES module with zero dependencies. Configure active (0-3), spread, show-card, and ring (ceramic/accent), and listen to pg-avatar-select events.",
+  "prompt_sections": {
+    "en": {
+      "goal": "Give collaborative documents, workspaces, and design rooms a tactile presence indicator with effortless fan-out inspection and aligned profile context.",
+      "layout": "Borderless stage pairing a 220px floating ceramic/charcoal mini profile card (presence dot, name · role, quiet status line, and bottom pointer caret) directly above four 42px circular pure-SVG geometric avatars (ML, AK, SR, JD with 2.5px ceramic or accent cutout rings overlapped at -10px) plus a trailing +6 monospace count ring.",
+      "states": "Defaults to member 0 (Maya Lin · Product Design) focused with the profile card aligned overhead; hovering the stack fans the avatars smoothly to +5px gaps; hovering on desktop or clicking on touch shifts focus, elevates the selected avatar with a #FD6D20 outer ring, and glides both card and pointer caret to stay centered over the active circle.",
+      "motion": "Stack fan-out animates margin-left (-10px -> 5px) in 260ms cubic-bezier(0.34, 1.42, 0.64, 1); focused avatar lifts translateY(-5px) scale(1.08) in 220ms cubic-bezier(0.34, 1.52, 0.64, 1); floating card and bottom caret track horizontally via translate3d in 220ms cubic-bezier(0.34, 1.38, 0.64, 1) while content cross-fades in 180ms translateY(2px -> 0); rapid sweeps interrupt smoothly with full prefers-reduced-motion fallback."
+    },
+    "zh": {
+      "goal": "为协作文档、设计画布与团队工作区提供高辨识度的在线头像叠层，融合悬停散开手感与精准对齐的悬浮名片预览。",
+      "layout": "直接悬浮于微点阵展台的上下双层组合：上方为 220px 陶瓷/暖炭迷你名片（在线状态点、姓名 · 职位、状态短句及底部指向三角）；下方为 4 枚 42px 纯 SVG 几何磨砂圆形头像（ML / AK / SR / JD，带 2.5px 描边环并以 -10px 紧凑叠放）加末尾 +6 计数圆环。",
+      "states": "默认聚焦成员 0（Maya Lin · Product Design）并展示对应名片；鼠标悬停整组时头像向两侧优雅散开至 5px 间距；桌面端悬停或触屏点击任意头像均可切换聚焦，选中头像上浮并点亮 #FD6D20 暖橙外环，名片与指向三角同步水平跟随对齐。",
+      "motion": "头像散开以 260ms cubic-bezier(0.34, 1.42, 0.64, 1) 完成 margin-left（-10px → 5px）平滑过渡；选中头像以 220ms cubic-bezier(0.34, 1.52, 0.64, 1) 抬升 translateY(-5px) scale(1.08)；悬浮名片与指向三角在 220ms 内沿 translate3d 水平跟踪，内容做 180ms 微幅上浮淡入，快速扫过即时打断并完整适配 prefers-reduced-motion。"
+    }
+  },
+  "use_cases": {
+    "en": [
+      "Multiplayer canvas headers (Figma/Linear style) showing live document viewers",
+      "Project cards, pull-request reviewer stacks, and shared workspace toolbars",
+      "Community posts and event attendee summaries with quick member previews"
+    ],
+    "zh": [
+      "多人协作文档、设计画布顶部的实时协作者在线头像组",
+      "项目卡片、PR 审阅人列表与团队空间工具栏成员预览",
+      "社区动态与活动报名人数的紧凑头像叠层展示"
+    ]
+  }
+}

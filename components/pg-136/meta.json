@@ -1,0 +1,83 @@
+{
+  "id": "pg-136",
+  "name": "Luminous Subsurface Permission Card",
+  "name_en": "Luminous Subsurface Permission Card",
+  "name_zh": "浮光次表面 AI 权限开关卡",
+  "slug": "luminous-subsurface-permissions",
+  "category": "Toggles",
+  "category_en": "Toggles",
+  "category_zh": "开关滑块",
+  "categories": [
+    "controls"
+  ],
+  "platforms": [
+    "web"
+  ],
+  "description": "Deep obsidian translucent glass AI permission card (264x226px, 26px radius) infused with dramatic diagonal subsurface inner illumination—intense bottom-right chromatic bleed, subtle top-left specular fill, and a matching colored ambient floor shadow, defaulting to Neon Rose (#EC4899 / #F43F5E). Houses an Agent Access header with a live 3 / 4 readout and four interactive permission toggles (Web Search, Code Runner, File System, Auto Deploy; first three enabled by default). Each enabled permission steps up the entire card's subsurface luminescence and outer cast aura; disabling all four dims the card into stealth dark obsidian, while enabling all four launches a soft perimeter sweep light pulse. Includes 4-hue light-source dots (Rose, Violet, Cyan, Amber) underneath.",
+  "description_en": "Deep obsidian translucent glass AI permission card (264x226px, 26px radius) infused with dramatic diagonal subsurface inner illumination—intense bottom-right chromatic bleed, subtle top-left specular fill, and a matching colored ambient floor shadow, defaulting to Neon Rose (#EC4899 / #F43F5E). Houses an Agent Access header with a live 3 / 4 readout and four interactive permission toggles (Web Search, Code Runner, File System, Auto Deploy; first three enabled by default). Each enabled permission steps up the entire card's subsurface luminescence and outer cast aura; disabling all four dims the card into stealth dark obsidian, while enabling all four launches a soft perimeter sweep light pulse. Includes 4-hue light-source dots (Rose, Violet, Cyan, Amber) underneath.",
+  "description_zh": "264×226px 深邃黑曜石半透玻璃 AI 权限卡片（26px 圆角），采用强烈对角次表面内发光设计——右下角大片高饱和光晕透出玻璃边缘、左上角微弱镜面补光，底部投射同色系霓虹柔光阴影，默认高张力霓虹玫红 Rose（#EC4899 / #F43F5E）。顶部展示 Agent Access 与动态计数 3 / 4，内含 4 行交互权限微开关（Web Search、Code Runner、File System、Auto Deploy，默认开启前 3 项）。光能随权限数量实时联动：每多开一项，整卡次表面透光与外溢环境光同步增强一档；4 项全关平滑暗淡为冷寂黑曜石；4 项全开触发一次柔和的边缘扫光脉冲，底部配 4 色光源切换点。",
+  "tags": [
+    "toggle",
+    "permissions",
+    "agent",
+    "glow",
+    "glass",
+    "开关",
+    "浮光",
+    "obsidian"
+  ],
+  "params": [
+    {
+      "name": "hue",
+      "label": "Light source hue",
+      "label_en": "Light source hue",
+      "label_zh": "光源色相",
+      "type": "select",
+      "options": [
+        "rose",
+        "violet",
+        "cyan",
+        "amber"
+      ],
+      "default": "rose"
+    },
+    {
+      "name": "intensity",
+      "label": "Glow intensity (%)",
+      "label_en": "Glow intensity (%)",
+      "label_zh": "发光强度",
+      "type": "number",
+      "min": 40,
+      "max": 100,
+      "step": 1,
+      "default": 84
+    }
+  ],
+  "prompt": "Integrate the <pg-luminous-subsurface-permissions> Web Component from Peng Let for a 264x226px obsidian glass AI agent permission card (26px radius) with optical-coupled diagonal subsurface inner glow. Defaults to Neon Rose (#EC4899/#F43F5E) with 3 of 4 capabilities enabled (Web Search, Code Runner, File System on; Auto Deploy off) and a live Agent Access 3 / 4 header. Every toggled switch scales the card's bottom-right subsurface bleed, top-left specular fill, rim refraction, and external cast shadow; 0 / 4 dims into stealth obsidian while 4 / 4 triggers a luminous edge sweep pulse. Includes 4-color light-source dots (rose/violet/cyan/amber) below. Configure hue and intensity (40–100), and listen for pg-permissions-change events.",
+  "prompt_sections": {
+    "en": {
+      "goal": "Turn AI agent tool-permission toggles into an optical obsidian glass module whose physical subsurface glow directly reflects the active capability level.",
+      "layout": "284x270px stage floating a 264x226px 26px-radius obsidian glass card (intense bottom-right subsurface bleed, subtle top-left specular fill, 1px chromatic rim refraction, neon floor shadow): top Agent Access + live 3 / 4 badge, four accessible switch rows with luminous micro-switches, and a 4-color light-source dot rail below.",
+      "states": "Defaults to Neon Rose (#EC4899/#F43F5E) at 3 / 4 active (Web Search, Code Runner, File System enabled; Auto Deploy off); toggling switches dynamically updates the 0/4–4/4 readout and linearly scales every subsurface glow and aura layer; 0 / 4 dims smoothly to cool stealth obsidian; reaching 4 / 4 triggers a one-shot luminous perimeter sweep pulse.",
+      "motion": "220ms cubic-bezier(0.34, 1.48, 0.64, 1) sculpted switch thumb glide, 320ms smooth optical power transition across subsurface/aura layers, 780ms cubic-bezier(0.22, 1, 0.36, 1) full-clearance edge sweep sheen on 4 / 4, and full prefers-reduced-motion compliance."
+    },
+    "zh": {
+      "goal": "将 AI Agent 工具权限开关转化为光能联动的黑曜石浮光玻璃模块，让开启权限的数量直接以次表面透光强度与环境光晕呈现。",
+      "layout": "284×270px 舞台悬浮 264×226px、26px 圆角暗曜石半透玻璃卡（右下角强烈次表面光晕、左上角镜面补光、1px 棱角折射与底部霓虹投影）：顶部 Agent Access 与动态 3 / 4 计数徽标，中部 4 行带高饱和发光微开关的权限项，底部配 4 色光源圆点条。",
+      "states": "默认霓虹玫红（#EC4899/#F43F5E）开启前 3 项（Web Search / Code Runner / File System 开启，Auto Deploy 关闭）；每次拨动开关实时更新计数并按档位增强或减弱全卡次表面透光与外溢光晕；4 项全关暗淡为冷寂黑曜石，4 项全开触发一次柔和的边缘扫光脉冲。",
+      "motion": "开关圆钮 220ms cubic-bezier(0.34, 1.48, 0.64, 1) 弹性滑移，次表面透光与阴影 320ms 丝滑过渡，4 / 4 全开触发 780ms cubic-bezier(0.22, 1, 0.36, 1) 边缘扫光脉冲，完整适配 prefers-reduced-motion。"
+    }
+  },
+  "use_cases": {
+    "en": [
+      "AI agent capability & sandbox permission drawers (Web Search, Code Runner, File System, Auto Deploy)",
+      "Privacy, security, and API scope control cards with immediate optical status feedback",
+      "High-contrast obsidian glass toggle widgets designed to shine on both light and dark dashboards"
+    ],
+    "zh": [
+      "AI Agent 工具权限面板（联网搜索、代码沙箱、文件系统、自动部署一键控权）",
+      "安全隐私与 API 授权开关卡片，以整卡光能直观反馈权限放开程度",
+      "在浅色与暗色控制台均能一眼成为焦点的黑曜石浮光玻璃控制卡"
+    ]
+  }
+}

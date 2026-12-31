@@ -1,0 +1,83 @@
+{
+  "id": "pg-150",
+  "name": "Luminous Floating-Orb Toggle",
+  "name_en": "Luminous Floating-Orb Toggle",
+  "name_zh": "浮光晶体光珠开关",
+  "slug": "luminous-floating-orb-toggle",
+  "category": "Toggles",
+  "category_en": "Toggles",
+  "category_zh": "开关滑块",
+  "categories": [
+    "controls"
+  ],
+  "platforms": [
+    "app"
+  ],
+  "description": "Frameless, oversized smoked frosted-glass pill toggle sculpture (176x84px, 999px radius) with a 1px specular top refraction rim and zero surrounding chrome. Houses a 64px translucent frosted crystal orb enclosing a pure monochrome incandescent light core (default Electric Violet #8B5CF6 / #A855F7). In its default ON state, the right-aligned crystal orb radiates a lush velvety violet mist that softly illuminates the right inner glass wall, bottom edge, and a rich ambient floor glow pool beneath; toggling OFF dims the core into serene cool smoked glass as the floor pool dissolves. Supports both crisp spring click-toggling and real horizontal pointer dragging with subtle horizontal jelly-stretch and live 0%–100% linear optical brightening as you slide. Paired underneath with 4 pure monochrome dots (Violet, Cyan, Rose, Amber) and zero extraneous text.",
+  "description_en": "Frameless, oversized smoked frosted-glass pill toggle sculpture (176x84px, 999px radius) with a 1px specular top refraction rim and zero surrounding chrome. Houses a 64px translucent frosted crystal orb enclosing a pure monochrome incandescent light core (default Electric Violet #8B5CF6 / #A855F7). In its default ON state, the right-aligned crystal orb radiates a lush velvety violet mist that softly illuminates the right inner glass wall, bottom edge, and a rich ambient floor glow pool beneath; toggling OFF dims the core into serene cool smoked glass as the floor pool dissolves. Supports both crisp spring click-toggling and real horizontal pointer dragging with subtle horizontal jelly-stretch and live 0%–100% linear optical brightening as you slide. Paired underneath with 4 pure monochrome dots (Violet, Cyan, Rose, Amber) and zero extraneous text.",
+  "description_zh": "无外框卡片的超大尺度熏黑磨砂玻璃药丸开关雕塑（176×84px，全圆角），顶部带 1px 细腻镜面折光亮边，摒弃一切多余文案。轨道内悬浮一枚 64px 半透明磨砂晶体光球，内封纯粹高饱和单色炽亮光核（默认纯电光紫 #8B5CF6 / #A855F7）：默认开启态居右透出饱满丝绒紫光雾，柔和照亮药丸右侧内壁、底边并在正下方投射同色环境光池；关闭态滑向左侧，光核熄灭为静谧冷灰磨砂玻璃，环境光池随之消散。支持点击弹簧切换与按住光球左右真实拖拽——拖拽瞬间产生丝滑横向果冻拉伸，且从左至右拖动时内部光雾与底部环境光随 0%→100% 进度实时线性点亮；下方仅置 4 颗纯单色切换点（Violet / Cyan / Rose / Amber）。",
+  "tags": [
+    "toggle",
+    "switch",
+    "orb",
+    "glass",
+    "luminous",
+    "violet",
+    "开关",
+    "光珠",
+    "磨砂玻璃",
+    "雕塑",
+    "optical"
+  ],
+  "params": [
+    {
+      "name": "checked",
+      "label": "Checked",
+      "label_en": "Checked",
+      "label_zh": "开关状态",
+      "type": "boolean",
+      "default": true
+    },
+    {
+      "name": "hue",
+      "label": "Light color",
+      "label_en": "Light color",
+      "label_zh": "光源纯色",
+      "type": "select",
+      "options": [
+        "violet",
+        "cyan",
+        "rose",
+        "amber"
+      ],
+      "default": "violet"
+    }
+  ],
+  "prompt": "Integrate the <pg-luminous-floating-orb-toggle> Web Component from Peng Let for a frameless 176x84px smoked frosted-glass pill toggle sculpture lit strictly in pure monochrome Electric Violet (#8B5CF6/#A855F7, optional Cyan, Rose, Amber). Features a 64px translucent frosted crystal orb enclosing an incandescent light core that defaults to ON (right) with velvety internal monochrome glow mist illuminating the glass cavity and casting a rich matching floor pool beneath, and dims into quiet cool smoked glass when OFF (left). Supports both damped-spring click toggling and direct horizontal drag gestures with subtle horizontal jelly-stretch and real-time 0%–100% linear optical illumination. Configure checked and hue attributes and listen for pg-toggle-change events.",
+  "prompt_sections": {
+    "en": {
+      "goal": "Distill a binary toggle into a frameless, oversized optical glass sculpture where thick smoked acrylic, 1px specular refraction, and real-time single-hue subsurface luminescence carry the entire experience with zero UI clutter.",
+      "layout": "280x188px open stage with no outer card: a centered 176x84px pill-radius smoked frosted acrylic track (1px top glass specular bevel, soft matching ambient floor light pool) housing a 64x64px translucent crystal orb with a sealed incandescent core, paired below with only 4 pure monochrome dots.",
+      "states": "Defaults to ON (checked=true) in pure Electric Violet (#8B5CF6/#A855F7) with the orb right-aligned and casting velvety violet mist across the right inner wall and floor pool; OFF dims the core into serene cool smoked glass as ambient glow dissipates; dragging continuously maps progress 0%–100% directly to light intensity, rim reflection, and floor pool luminance.",
+      "motion": "60fps damped spring physics (stiffness 340, damping 24) drives orb travel and velocity-coupled horizontal jelly-stretch on click and drag release, with instant 1:1 pointer tracking during drag and full prefers-reduced-motion compliance."
+    },
+    "zh": {
+      "goal": "将开关控件提纯为无外框的大尺度浮光光学雕塑，摒弃一切杂乱文案，让厚润熏黑磨砂玻璃、1px 折光亮边与实时单色次表面光雾成为唯一主角。",
+      "layout": "280×188px 纯净无卡舞台居中悬浮 176×84px 全圆角熏黑磨砂玻璃药丸轨道（1px 顶边镜面高光 + 底部饱满同色环境光池），内嵌 64×64px 磨砂晶体光球与中心光核，下方仅排布 4 颗纯单色光源微点。",
+      "states": "默认开启态（checked=true）呈纯电光紫（#8B5CF6/#A855F7），光球居右照亮右侧内壁并投射饱满环境光池；关闭态滑向左端熄灭为静谧冷灰磨砂玻璃；按住光球左右拖动时，0%→100% 位移实时线性驱动光核、内壁光雾与底部环境光亮度。",
+      "motion": "60fps 物理弹簧（stiffness 340, damping 24）驱动光球滑移与速度耦合横向果冻拉伸，拖拽全程 1:1 丝滑跟手，完整遵循 prefers-reduced-motion。"
+    }
+  },
+  "use_cases": {
+    "en": [
+      "Hero smart-home dimmer, focus-mode, or spatial-audio master switches in mobile apps",
+      "Minimalist settings headers and flagship feature opt-in controls where tactile delight matters",
+      "Frameless optical glass components designed to stand out cleanly on light or dark canvases"
+    ],
+    "zh": [
+      "移动端智能家居灯光、专注模式或空间音频的焦点级主开关",
+      "极简产品设置页、核心 AI 功能总开关与高质感启动引导交互",
+      "无外框纯光学玻璃质感、在浅色与暗色画布上均能惊艳吸睛的雕塑级控件"
+    ]
+  }
+}

@@ -1,0 +1,92 @@
+{
+  "id": "pg-122",
+  "name": "3D Lenticular Card",
+  "name_en": "3D Lenticular Card",
+  "name_zh": "3D 光栅折射变画卡",
+  "slug": "3d-lenticular-card",
+  "category": "Cards",
+  "category_en": "Cards",
+  "category_zh": "卡片",
+  "categories": [
+    "cards"
+  ],
+  "platforms": [
+    "web",
+    "app"
+  ],
+  "description": "High-DPR Canvas 2D physical cylindrical lenticular prism card (264x178px) with 54 vertical acrylic micro-ribs and a sliding diagonal specular plastic reflection band. Interlaces two pre-rendered Swiss minimalist posters — Warm Morning Sun (#FEF3C7 → #F59E0B geometric solar disc, DAY · 08:00) on left tilt and Aurora Midnight (#1E1B4B → #06B6D4 polar aurora arcs, NIGHT · 23:00) on right tilt. Moving the pointer tilts the card in 3D perspective (rotateY -14deg to +14deg) while recalculating every single lenticular rib's refraction split and ridge specular highlight in real time; gently breathes side-to-side when idle.",
+  "description_en": "High-DPR Canvas 2D physical cylindrical lenticular prism card (264x178px) with 54 vertical acrylic micro-ribs and a sliding diagonal specular plastic reflection band. Interlaces two pre-rendered Swiss minimalist posters — Warm Morning Sun (#FEF3C7 → #F59E0B geometric solar disc, DAY · 08:00) on left tilt and Aurora Midnight (#1E1B4B → #06B6D4 polar aurora arcs, NIGHT · 23:00) on right tilt. Moving the pointer tilts the card in 3D perspective (rotateY -14deg to +14deg) while recalculating every single lenticular rib's refraction split and ridge specular highlight in real time; gently breathes side-to-side when idle.",
+  "description_zh": "高 DPR Canvas 2D 真实垂直圆柱光栅棱镜折射模拟卡片（264×178px），表面精刻 54 条纵向亚克力光栅微纹与随视角滑动的斜向镜面塑料反光带。底层预绘两幅高对比瑞士极简海报：左倾展现暖阳晨光（奶油金 #FEF3C7 → 琥珀橙 #F59E0B 几何太阳与粗体 DAY · 08:00），右倾折射切换至极光午夜（深邃靛蓝 #1E1B4B → 冰川青 #06B6D4 极光弧线与粗体 NIGHT · 23:00）。鼠标左右移动驱动卡片 3D 透视偏转（rotateY -14deg 至 +14deg）并逐条实时计算光栅占比与棱镜高光偏移，未悬停时自动缓慢优雅摇摆呈现立体变画魅力。",
+  "tags": [
+    "cards",
+    "lenticular",
+    "3d",
+    "prism",
+    "optics",
+    "refraction",
+    "canvas",
+    "swiss",
+    "holographic"
+  ],
+  "params": [
+    {
+      "name": "lenses",
+      "label": "Lenticular ribs",
+      "label_en": "Lenticular ribs",
+      "label_zh": "光栅条纹密度",
+      "type": "number",
+      "min": 36,
+      "max": 72,
+      "step": 2,
+      "default": 54
+    },
+    {
+      "name": "auto-sway",
+      "label": "Idle breathing sway",
+      "label_en": "Idle breathing sway",
+      "label_zh": "静止自动呼吸摇摆",
+      "type": "boolean",
+      "default": true
+    },
+    {
+      "name": "glare",
+      "label": "Acrylic reflection",
+      "label_en": "Acrylic reflection",
+      "label_zh": "镜面反光风格",
+      "type": "select",
+      "options": [
+        "prism",
+        "crisp",
+        "subtle"
+      ],
+      "default": "prism"
+    }
+  ],
+  "prompt": "Integrate the <pg-3d-lenticular-card> Web Component from Peng Let for a 60fps high-DPR Canvas 2D physical vertical lenticular prism card (264x178px). Interlaces two crisp Swiss minimalist posters — DAY · 08:00 (#FEF3C7 → #F59E0B geometric sun) and NIGHT · 23:00 (#1E1B4B → #06B6D4 aurora arcs) — across 54 vertical cylindrical acrylic lenslets with shifting rib specular highlights and a diagonal glare band. Pointer movement drives 3D perspective tilt (rotateY -14deg to +14deg) with real-time per-rib progressive refraction ripple, and auto-sways smoothly when idle. Configure lenses (36–72), auto-sway, and glare (prism/crisp/subtle), and listen for pg-lenticular-shift events.",
+  "prompt_sections": {
+    "en": {
+      "goal": "Simulate authentic physical vertical-ribbed lenticular prism optics in pure Canvas 2D so tilting a sleek collectible card produces unmistakable progressive striped Day-to-Night image flipping.",
+      "layout": "316x224px perspective(920px) stage floating a 264x178px 20px-radius thick acrylic card over a dynamically shifting floor shadow, backed by two pre-rendered high-DPR Swiss posters (DAY · 08:00 warm solar gold and NIGHT · 23:00 indigo-cyan aurora).",
+      "states": "Idle state breathes slowly through ±10deg sinusoidal sway so the interlaced vertical refraction shimmer is immediately alive; pointer hover/drag maps zoom-safe horizontal coordinates across rotateY(-14deg ~ +14deg) and rotateX(±5.2deg); keyboard arrows and Space/Enter step or flip scenes.",
+      "motion": "60fps exponential tilt easing (1 - exp(-13*dt)) drives per-rib progressive parallax (angle*1.22 + u*0.36) with real split-slice refraction, a live-shifted cylindrical Fresnel rib pattern, and a -24deg diagonal specular prism band; DPR floor at Math.max(devicePixelRatio, 2) and honors prefers-reduced-motion."
+    },
+    "zh": {
+      "goal": "在纯高 DPR Canvas 2D 中精确还原实体垂直光栅棱镜卡的光学折射机制，让每一次微倾都呈现出逐条交错闪动的昼夜变画惊艳感。",
+      "layout": "316×224px perspective(920px) 舞台悬浮呈现 264×178px、20px 圆角厚壁光栅卡片与动态地面投影；底层预绘两张高 DPR 瑞士极简海报（暖阳 DAY · 08:00 与极光 NIGHT · 23:00）。",
+      "states": "未悬停静止态以 ±10deg 优雅正弦呼吸摇摆展示实时变画；悬停或拖拽实时映射为 rotateY(-14deg ~ +14deg) 与微幅 rotateX(±5.2deg) 透视偏转，逐根重算 54 条光栅的画面占比与柱面高光；支持键盘方向键与空格快速切换视角。",
+      "motion": "60fps 指数阻尼跟踪（1 - exp(-13*dt)）驱动逐条视差波纹（angle*1.22 + u*0.36）与真实切片折射，叠加动态偏移的柱面亚克力微纹与 -24deg 斜向棱镜高光带；像素比下限锁为 Math.max(devicePixelRatio, 2)，坐标兼容 CSS zoom 并完整适配 prefers-reduced-motion。"
+    }
+  },
+  "use_cases": {
+    "en": [
+      "Collectible membership cards, album covers, and before/after feature showcases",
+      "Day/night mode teasers, weather/time-zone widgets, and luxury product hero cards",
+      "Interactive portfolio showcase pieces demonstrating optical physics on the web"
+    ],
+    "zh": [
+      "限量数字藏品卡、音乐专辑封面与方案前后对比互动展示卡",
+      "昼夜主题预览、时区/天气切换卡片与高端硬件产品主视觉卡",
+      "交互设计作品集与品牌落地页中吸睛的光学物理体验卡片"
+    ]
+  }
+}

@@ -1,0 +1,106 @@
+{
+  "id": "pg-49",
+  "name": "Live Artifact Card",
+  "name_en": "Live Artifact Card",
+  "name_zh": "AI 实时产物生成活卡片",
+  "slug": "live-artifact-card",
+  "category": "Cards",
+  "category_en": "Cards",
+  "category_zh": "卡片",
+  "categories": [
+    "cards"
+  ],
+  "platforms": [
+    "web"
+  ],
+  "description": "Claude Artifacts and Gemini Canvas-style compact live build card featuring a 68px blueprint-to-rendered laser scan thumbnail, clean 2-line status lockup, high-contrast Open key, and 2px bottom luminous progress band.",
+  "description_en": "Claude Artifacts and Gemini Canvas-style compact live build card featuring a 68px blueprint-to-rendered laser scan thumbnail, clean 2-line status lockup, high-contrast Open key, and 2px bottom luminous progress band.",
+  "description_zh": "对标 Claude Artifacts / Gemini Canvas 的实时产物生成活卡片：左侧 68×68 微缩预览窗由极简几何蓝图线框随扫描光束自左向右平滑渲染为暖橙成品，中部克制双行信息实时跳动行数与就绪态，右侧配高对比 Open ↗ 胶囊键与底部 2px 渐进光带，支持一键 Replay 重放生成全过程。",
+  "tags": [
+    "artifact",
+    "canvas",
+    "code-gen",
+    "preview",
+    "ai",
+    "streaming",
+    "blueprint",
+    "card"
+  ],
+  "params": [
+    {
+      "name": "state",
+      "label": "Build state",
+      "label_en": "Build state",
+      "label_zh": "当前状态",
+      "type": "select",
+      "options": [
+        "building",
+        "ready"
+      ],
+      "default": "building"
+    },
+    {
+      "name": "preset",
+      "label": "Artifact preset",
+      "label_en": "Artifact preset",
+      "label_zh": "产物类型预设",
+      "type": "select",
+      "options": [
+        "UI Component",
+        "Report PDF",
+        "Interactive App"
+      ],
+      "default": "UI Component"
+    },
+    {
+      "name": "speed",
+      "label": "Build speed (×)",
+      "label_en": "Build speed (×)",
+      "label_zh": "构建速度 (×)",
+      "type": "number",
+      "min": 0.5,
+      "max": 2,
+      "step": 0.1,
+      "default": 1
+    },
+    {
+      "name": "accent",
+      "label": "Scan glow",
+      "label_en": "Scan glow",
+      "label_zh": "扫描光色系",
+      "type": "select",
+      "options": [
+        "Amber",
+        "Emerald"
+      ],
+      "default": "Amber"
+    }
+  ],
+  "prompt": "Integrate the <pg-live-artifact-card> Web Component from Penglet for a Claude Artifacts / Gemini Canvas-style live generated artifact card with a 68x68 blueprint-to-rendered scan reveal thumbnail, 2-line status lockup, Open pill button, 2px bottom progress ribbon, and Replay trigger. Load component.js as an ES module with zero dependencies. Configure state (building/ready), preset (UI Component/Report PDF/Interactive App), speed (0.5-2.0), and accent (Amber/Emerald) attributes, and listen to pg-artifact-open, pg-artifact-replay, and pg-artifact-ready events.",
+  "prompt_sections": {
+    "en": {
+      "goal": "Represent live AI-generated UI components, reports, and apps inside a chat stream with sculptural clarity and zero noisy walls of code, using an optical blueprint-to-rendered scan thumbnail to convey real-time synthesis.",
+      "layout": "356px compact horizontal ceramic or warm anodized charcoal card (18px radius) anchored by a 68x68 recessed mini preview frame on the left (layered SVG blueprint grid underlay + clip-path revealed rendered artwork overlay + 2px luminous vertical scan beam), a clean 2-line title and tabular-nums line counter in the center, a high-contrast Open pill button on the right, a 2px bottom-edge luminous progress band, and a quiet Replay micro-button underneath.",
+      "states": "In building mode, the luminous scanline sweeps smoothly left-to-right from 0% to 100% while live line counts increment toward the preset total and the bottom 2px light ribbon tracks progress; on completion it pops a crisp checkmark and Ready status while lifting the Open key to full contrast. Switching presets swaps both title and miniature blueprint/rendered geometry across UI Component, Report PDF, and Interactive App; clicking Replay restarts the scan cleanly from 0%.",
+      "motion": "requestAnimationFrame 3100ms/speed eased clip-path scan reveal (0% to 100%) synchronized with the 2px vertical laser beam and bottom progress ribbon, 2400ms calm Ready dwell before loop restart in building mode, 280ms cubic-bezier(0.34, 1.56, 0.64, 1) checkmark pop, 180ms cubic-bezier(0.34, 1.48, 0.64, 1) diagonal arrow hover nudge, 150ms scale(0.94) key press, 320ms Replay icon counter-rotation, and full prefers-reduced-motion compliance."
+    },
+    "zh": {
+      "goal": "在对话流中以极具雕塑感的精炼卡片呈现 AI 实时生成的组件、报告或互动应用，拒绝堆砌密集代码行，用“蓝图线框→光学扫描渲染成品”的微缩视窗直观传递生成进程。",
+      "layout": "356px 紧凑横向陶瓷白/暖炭黑卡片（18px 圆角）：左侧 68×68 嵌入式微缩预览窗叠加底层极简蓝图线框与上层 clip-path 裁切成品层并配 2px 垂直扫描光束；中部为加粗产物名与等宽动态状态双行排版；右侧为高对比 Open ↗ 胶囊键；卡片底缘嵌 2px 渐进暖橙/翡翠光带，下方衬极轻 Replay 重放微键。",
+      "states": "building 态光束自左向右扫描 0%→100% 将蓝图实时渲染为成品，中部行数同步递增；完成后弹出对勾并切至 Ready 状态、Open 键升至满对比度；切换预设即时切换 UI Component / Report PDF / Interactive App 三套纯矢量微缩画面与标题；点击 Replay 随时一键重放完整生成扫描。",
+      "motion": "基于 requestAnimationFrame 的 3100ms/speed 平滑扫描推进（同步驱动 clip-path、2px 扫描光束与底缘光带），完成后驻留 2400ms 展示就绪态；对勾微弹 280ms cubic-bezier(0.34, 1.56, 0.64, 1)，Open 箭头悬停斜向轻移 180ms，按键按压 150ms scale(0.94)，Replay 图标逆旋 320ms，完整遵循 prefers-reduced-motion。"
+    }
+  },
+  "use_cases": {
+    "en": [
+      "Claude Artifacts, Gemini Canvas, or v0 live code and UI generation cards embedded inside chat responses",
+      "AI report builders showing live PDF, deck, or interactive prototype compilation before opening a split pane",
+      "Compact workspace artifact attachments needing visual progress cues without cluttered raw code previews"
+    ],
+    "zh": [
+      "Claude Artifacts / Gemini Canvas / v0 风格的对话内嵌实时产物生成与打开卡片",
+      "AI 报告、网页原型或互动小工具编译完成前的轻量可视化进度预览条",
+      "在保持聊天流极简留白的前提下，呈现产物类型与一键打开入口的精工附件卡"
+    ]
+  }
+}

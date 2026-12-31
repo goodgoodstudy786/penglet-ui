@@ -1,0 +1,102 @@
+{
+  "id": "pg-110",
+  "name": "True Refractive Liquid Glass",
+  "name_en": "True Refractive Liquid Glass",
+  "name_zh": "真·光学折射液态玻璃镜",
+  "slug": "true-refractive-liquid-glass",
+  "category": "Cards",
+  "category_en": "Cards",
+  "category_zh": "卡片",
+  "categories": [
+    "cards"
+  ],
+  "platforms": [
+    "web",
+    "app"
+  ],
+  "description": "High-DPR 60fps Canvas 2D true pixel-level optical liquid glass lens floating over a Swiss editorial poster (warm cream #FAF7F2, charcoal #141416 bold typography PENG LET / 2026 / OPTICAL, vivid Hermès orange #FF4F17 geometric disc & signal bar, micro-grid rulings). Uses real-time SDF surface normals and bilinear ImageData remapping to bend typography and geometry across the outer 28% curved bezel with ~1.06x center magnification, real normal-axis RGB chromatic dispersion (±2.5px crystal prism fringing), sharp pure-white specular arc, warm caustic shadow, and velocity-coupled spring jelly deformation. Includes autonomous idle cruise, instant pointer drag takeover, and a floating dock switching Droplet / Pill / Lens shapes and refraction strength.",
+  "description_en": "High-DPR 60fps Canvas 2D true pixel-level optical liquid glass lens floating over a Swiss editorial poster (warm cream #FAF7F2, charcoal #141416 bold typography PENG LET / 2026 / OPTICAL, vivid Hermès orange #FF4F17 geometric disc & signal bar, micro-grid rulings). Uses real-time SDF surface normals and bilinear ImageData remapping to bend typography and geometry across the outer 28% curved bezel with ~1.06x center magnification, real normal-axis RGB chromatic dispersion (±2.5px crystal prism fringing), sharp pure-white specular arc, warm caustic shadow, and velocity-coupled spring jelly deformation. Includes autonomous idle cruise, instant pointer drag takeover, and a floating dock switching Droplet / Pill / Lens shapes and refraction strength.",
+  "description_zh": "高 DPR 60fps 原生 Canvas 2D 真像素级光学折射液态玻璃镜：底层离屏绘制高对比瑞士杂志风海报（暖奶油白 #FAF7F2、醒目炭黑大字 PENG LET / 2026 / OPTICAL、高饱和爱马仕橙 #FF4F17 几何圆与色条及精密刻度网格）。悬浮玻璃透镜通过局部 ImageData 双线性像素重映射实现真实凸透镜光学弯折（中心微放大约 1.06×、边缘 25%+ 弧面强烈曲面扭曲拉扯）+ 沿法线真实 RGB 色散（±2.5px 水晶棱镜彩边）+ 左上角锐利纯白镜面弧光与柔和暖色焦散底影；拖拽与甩动实时驱动弹簧果冻拉伸回弹，支持水滴 / 胶囊 / 圆镜三态与折射强度切换。",
+  "tags": [
+    "cards",
+    "liquid-glass",
+    "refraction",
+    "optics",
+    "chromatic-aberration",
+    "canvas",
+    "imagedata",
+    "physics",
+    "swiss-design",
+    "draggable"
+  ],
+  "params": [
+    {
+      "name": "shape",
+      "label": "Glass shape",
+      "label_en": "Glass shape",
+      "label_zh": "玻璃形态",
+      "type": "select",
+      "options": [
+        "droplet",
+        "pill",
+        "lens"
+      ],
+      "default": "droplet"
+    },
+    {
+      "name": "strength",
+      "label": "Refraction power",
+      "label_en": "Refraction power",
+      "label_zh": "折射强度",
+      "type": "select",
+      "options": [
+        "high",
+        "soft"
+      ],
+      "default": "high"
+    },
+    {
+      "name": "dispersion",
+      "label": "RGB chromatic dispersion",
+      "label_en": "RGB chromatic dispersion",
+      "label_zh": "边缘 RGB 色散",
+      "type": "boolean",
+      "default": true
+    },
+    {
+      "name": "cruise",
+      "label": "Idle optical cruise",
+      "label_en": "Idle optical cruise",
+      "label_zh": "待机优雅巡游",
+      "type": "boolean",
+      "default": true
+    }
+  ],
+  "prompt": "Integrate the <pg-true-refractive-liquid-glass> Web Component from Peng Let for a real-time 60fps Canvas 2D pixel-refractive liquid glass lens over a Swiss editorial poster (#FAF7F2 cream paper, #141416 PENG LET / 2026 / OPTICAL display type, #FF4F17 Hermès orange circle & grid ticks). Uses SDF surface normals and bilinear ImageData pixel remapping for genuine ~1.06x center magnification, steep outer-bezel refraction bending, ±2.5px normal-axis RGB chromatic dispersion, crisp top-left white specular arc, warm caustic shadow, and velocity-driven spring jelly stretch on drag/fling. Configure shape (droplet/pill/lens), strength (high/soft), dispersion, and cruise, and listen to pg-glass-shape and pg-glass-strength events.",
+  "prompt_sections": {
+    "en": {
+      "goal": "Deliver authentic, zero-fake-blur optical liquid glass refraction in pure Canvas 2D—warping real high-contrast Swiss typography and Hermès orange geometry with true edge dispersion and springy jelly inertia.",
+      "layout": "Borderless stage centering a 320x192px rounded Swiss poster canvas (22px radius, hairline frame) beneath a freely draggable liquid glass lens, paired below with a compact translucent control capsule switching 3 glass silhouettes (Droplet, Pill, Lens) and a refraction intensity toggle (High / Soft).",
+      "states": "Defaults to shape=droplet, strength=high, dispersion=true, and cruise=true; at rest the lens glides along a slow Lissajous orbit over the bold typography and orange disc so edge bending and prism dispersion read immediately; pressing anywhere on the poster grabs the lens with velocity-reactive jelly stretch and release momentum.",
+      "motion": "60fps requestAnimationFrame solves damped position springs (k=210/c=20), velocity-coupled directional squash-and-stretch springs (k=280/c=15), and per-pixel bilinear SDF refraction + RGB chromatic offset across the active lens bounding box without per-frame heap allocations; honors prefers-reduced-motion cleanly."
+    },
+    "zh": {
+      "goal": "拒绝假毛玻璃，以原生 Canvas 2D 局部 ImageData 像素重映射打造真·光学折射液态玻璃镜，让瑞士杂志排版与爱马仕橙色块在玻璃弧面边缘真实弯曲并呈现水晶级 RGB 色散。",
+      "layout": "无外框舞台居中呈现 320×192px 圆角瑞士风海报画布（22px radius，暖奶油白底 + 炭黑粗体排版 PENG LET / 2026 / OPTICAL + 爱马仕橙几何圆与刻度网格），画布中央悬浮可任意拖拽的厚液态玻璃镜，下方悬浮极简胶囊栏切换三种形态（Droplet 水滴 / Pill 胶囊 / Lens 圆镜）与折射强度。",
+      "states": "默认 shape=droplet、strength=high、dispersion=true、cruise=true；待机时透镜沿柔和微幅路径优雅巡游，首帧即可直观看到边缘文字扭曲与彩边色散；鼠标按下即刻接管任意拖拽与甩动，松手后惯性滑行回弹并平滑恢复巡游。",
+      "motion": "60fps requestAnimationFrame 求解位置追踪弹簧（k=210/c=20）与速度耦合果冻形变弹簧（k=280/c=15），实时计算 SDF 曲面法线并在透镜包围盒内执行零 GC 分配的双线性像素重映射与 ±2.5px 红蓝通道色散；完整适配 prefers-reduced-motion。"
+    }
+  },
+  "use_cases": {
+    "en": [
+      "Hero showcase widgets demonstrating true iOS 26 / VisionOS-grade optical liquid glass physics on the web",
+      "Interactive editorial posters, design-system material playgrounds, and optical magnifier lenses",
+      "High-craft landing page focal pieces combining Swiss typography with tactile physics"
+    ],
+    "zh": [
+      "展示真·光学液态玻璃折射与边缘色散工艺的产品官网首屏王炸交互模块",
+      "瑞士平面海报互动放大镜、设计系统光学材质实验室与创意作品集主打组件",
+      "融合高对比编辑排版与可拖拽果冻物理手感的桌面端/移动端卡片交互"
+    ]
+  }
+}

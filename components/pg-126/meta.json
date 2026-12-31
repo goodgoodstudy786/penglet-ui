@@ -1,0 +1,93 @@
+{
+  "id": "pg-126",
+  "name": "Elastic Pull-to-Refresh",
+  "name_en": "Elastic Pull-to-Refresh",
+  "name_zh": "物理果冻下拉刷新列表",
+  "slug": "elastic-pull-to-refresh",
+  "category": "Feedback",
+  "category_en": "Feedback",
+  "category_zh": "弹窗反馈",
+  "categories": [
+    "feedback"
+  ],
+  "platforms": [
+    "app"
+  ],
+  "description": "Minimal Swiss mobile feed card (272x204px) featuring three crisp activity rows and a real-time quadratic Bézier elastic jelly pull-to-refresh header. Dragging downward stretches a damped jelly arc tracking horizontal finger bias while a Klein-blue (#2563EB) pull-ring arrow rotates and stretches inside; crossing the 58px threshold illuminates Release, and letting go triggers a boing spring snap-back into an 850ms spinner, morphing into an emerald (#10B981) Updated checkmark as a fresh row cascades into the top of the list. Includes a top-right ↻ button to auto-play the full refresh gesture.",
+  "description_en": "Minimal Swiss mobile feed card (272x204px) featuring three crisp activity rows and a real-time quadratic Bézier elastic jelly pull-to-refresh header. Dragging downward stretches a damped jelly arc tracking horizontal finger bias while a Klein-blue (#2563EB) pull-ring arrow rotates and stretches inside; crossing the 58px threshold illuminates Release, and letting go triggers a boing spring snap-back into an 850ms spinner, morphing into an emerald (#10B981) Updated checkmark as a fresh row cascades into the top of the list. Includes a top-right ↻ button to auto-play the full refresh gesture.",
+  "description_zh": "极简圆角移动端信息流卡片（272×204px），整齐排布 3 条瑞士微缩动态与顶部极淡 Pull down to refresh 提示。向下拖拽时顶部 SVG 贝塞尔曲线实时拉出带真实阻尼拉力的果冻弹性弧面，中央浮现克莱因蓝 #2563EB 拉环箭头随下拉距离旋转微拉；超过 58px 阈值点亮 Release，松手后果冻弧面「嘣」地回弹并无缝形变为 850ms 加载圈，随后切换为翡翠绿 #10B981 对勾 Updated 并向列表顶部错峰滑入全新动态；右上角附 ↻ 一键演示按钮。",
+  "tags": [
+    "feedback",
+    "pull-to-refresh",
+    "elastic",
+    "jelly",
+    "bezier",
+    "spring",
+    "mobile",
+    "feed",
+    "gesture"
+  ],
+  "params": [
+    {
+      "name": "threshold",
+      "label": "Pull threshold (px)",
+      "label_en": "Pull threshold (px)",
+      "label_zh": "下拉触发阈值",
+      "type": "number",
+      "min": 44,
+      "max": 78,
+      "step": 2,
+      "default": 58
+    },
+    {
+      "name": "elasticity",
+      "label": "Jelly spring feel",
+      "label_en": "Jelly spring feel",
+      "label_zh": "果冻回弹阻尼",
+      "type": "select",
+      "options": [
+        "soft",
+        "bouncy",
+        "crisp"
+      ],
+      "default": "bouncy"
+    },
+    {
+      "name": "trigger",
+      "label": "Simulate pull",
+      "label_en": "Simulate pull",
+      "label_zh": "自动演示下拉",
+      "type": "action",
+      "action": "playDemo",
+      "button_en": "Simulate pull",
+      "button_zh": "演示下拉"
+    }
+  ],
+  "prompt": "Integrate the <pg-elastic-pull-to-refresh> Web Component from Peng Let for a tactile 272x204px Swiss mobile feed card with a real-time SVG quadratic Bézier elastic jelly pull-to-refresh header. Dragging down stretches a damped rubber-band jelly arc with a Klein-blue (#2563EB) rotating pull-ring arrow; releasing past 58px snaps the arc back with underdamped boing physics into an 850ms spinner, then morphs into an emerald (#10B981) Updated checkmark while sliding a new activity row into the list. Includes a compact top-right ↻ button for one-click auto-demo. Configure threshold and elasticity (soft/bouncy/crisp), invoke playDemo() or reset(), and listen for pg-refresh-start and pg-refresh-complete events.",
+  "prompt_sections": {
+    "en": {
+      "goal": "Reproduce the unmistakable tactile delight of a native iOS rubber-band jelly pull-to-refresh gesture inside a clean Swiss-minimalist mobile feed card.",
+      "layout": "272x204px 22px-radius frosted ceramic/charcoal card housing a top 34px whisper hint bar with a 22x22px ↻ auto-demo trigger, a top-anchored SVG Bézier jelly membrane, a floating morphing indicator pill, and three 48px Swiss activity rows with colored status dots and tabular-nums timestamps.",
+      "states": "Idle shows clean feed rows and Pull down to refresh; pulling down stretches the curved membrane toward the grab point and rotates the Klein-blue arrow; crossing 58px arms solid Klein-blue Release; releasing snaps into an 850ms spinner, then flips to Emerald #10B981 Updated for 680ms while inserting a fresh row at top.",
+      "motion": "60fps dual harmonic spring solver (feed k=310, c=17.5; jelly arc k=350, c=13.5 with -420px/s snap impulse on release) drives smooth Bézier bounce; new row enters over 420ms cubic-bezier(0.22, 1.28, 0.36, 1) with 45ms staggered downstream shift; zoom-safe drag coordinates and honors prefers-reduced-motion."
+    },
+    "zh": {
+      "goal": "在极致克制的瑞士极简移动端信息流卡片中还原真实物理果冻弹性下拉刷新体验，兼具手动阻尼拖拽与一键自动演示。",
+      "layout": "272×204px、22px 圆角精工卡片，顶部集成 34px 极淡提示条与右上角 22×22px ↻ 演示按钮、顶置 SVG 二次贝塞尔果冻弧面、中央形变状态胶囊，下方整齐排布 3 条 48px 带彩色圆点与等宽时间戳的微缩动态。",
+      "states": "静止态简洁饱满；按住下拉实时拉伸弯曲果冻弧面并旋转拉伸克莱因蓝 #2563EB 箭头；越过 58px 阈值点亮 Release；松手后弧面弹回并无缝切为 850ms 旋转加载圈，随后切换翡翠绿 #10B981 对勾 Updated 并滑入全新条目。",
+      "motion": "60fps 双谐振弹簧求解（列表 k=310, c=17.5；果冻弧面 k=350, c=13.5 并注入 -420px/s 回弹冲量）呈现真实「嘣」弹回质感；新动态以 420ms cubic-bezier(0.22, 1.28, 0.36, 1) 与 45ms 错峰位移滑入；拖拽兼容 CSS zoom，完整适配 prefers-reduced-motion。"
+    }
+  },
+  "use_cases": {
+    "en": [
+      "Mobile activity streams, notification inboxes, and real-time changelog feeds",
+      "Social timelines and chat message lists needing tactile refresh feedback",
+      "Interactive prototypes showcasing native-grade mobile gesture physics on the web"
+    ],
+    "zh": [
+      "移动端动态信息流、通知收件箱与实时更新日志列表",
+      "社交时间线与消息流的高质感手势下拉刷新组件",
+      "在 Web 端演示原生级移动端物理手势体验的交互原型"
+    ]
+  }
+}

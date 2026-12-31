@@ -1,0 +1,105 @@
+{
+  "id": "pg-45",
+  "name": "AI Copilot Selection Bar",
+  "name_en": "AI Copilot Selection Bar",
+  "name_zh": "划词唤起 AI 助手悬浮条",
+  "slug": "ai-copilot-selection-bar",
+  "category": "Navigation",
+  "category_en": "Navigation",
+  "category_zh": "导航",
+  "categories": [
+    "navigation"
+  ],
+  "platforms": [
+    "web"
+  ],
+  "description": "Notion AI and Apple Writing Tools-inspired editorial text card with a softly highlighted selection, floating ceramic/charcoal AI action bar (Rewrite/Shorten/Translate), shimmer sweep streaming replacement, and elastic Replace/Retry/Discard confirmation morph.",
+  "description_en": "Notion AI and Apple Writing Tools-inspired editorial text card with a softly highlighted selection, floating ceramic/charcoal AI action bar (Rewrite/Shorten/Translate), shimmer sweep streaming replacement, and elastic Replace/Retry/Discard confirmation morph.",
+  "description_zh": "Notion AI / Apple Writing Tools 风格的划词 AI 助手卡片：极简编辑风文档与柔和选区高亮上方悬浮陶瓷/暖炭黑 AI 工具条（Rewrite / Shorten / Translate），点击触发柔光扫过与原地流式改写，浮条同步弹性形变为 Replace / Retry / Discard 确认条。",
+  "tags": [
+    "copilot",
+    "writing",
+    "selection",
+    "floating",
+    "toolbar",
+    "notion",
+    "ai",
+    "chat"
+  ],
+  "params": [
+    {
+      "name": "preset",
+      "label": "Default action",
+      "label_en": "Default action",
+      "label_zh": "默认预设动作",
+      "type": "select",
+      "options": [
+        "Rewrite",
+        "Shorten",
+        "Translate"
+      ],
+      "default": "Rewrite"
+    },
+    {
+      "name": "highlight",
+      "label": "Selection highlight",
+      "label_en": "Selection highlight",
+      "label_zh": "选中高亮色",
+      "type": "select",
+      "options": [
+        "Amber",
+        "Soft Blue",
+        "Neutral"
+      ],
+      "default": "Amber"
+    },
+    {
+      "name": "speed",
+      "label": "Streaming speed (×)",
+      "label_en": "Streaming speed (×)",
+      "label_zh": "流式生成速度 (×)",
+      "type": "number",
+      "min": 0.5,
+      "max": 2,
+      "step": 0.1,
+      "default": 1
+    },
+    {
+      "name": "restore",
+      "label": "Restore original",
+      "label_en": "Restore original",
+      "label_zh": "一键重置原句",
+      "type": "action",
+      "action": "restoreOriginal",
+      "button_en": "Reset text",
+      "button_zh": "恢复原句"
+    }
+  ],
+  "prompt": "Integrate the <pg-ai-copilot-selection-bar> Web Component from Penglet for a Notion AI / Apple Writing Tools-style inline text selection copilot with shimmer sweep, streaming replacement, and elastic confirm bar morphing. Load component.js as an ES module with zero dependencies. Configure preset (Rewrite/Shorten/Translate), highlight (Amber/Soft Blue/Neutral), and speed (0.5-2.0) attributes, call restoreOriginal() to reset text, and listen to pg-copilot-action, pg-copilot-apply, and pg-copilot-discard events.",
+  "prompt_sections": {
+    "en": {
+      "goal": "Deliver an effortless inline AI writing experience inspired by Notion AI and Apple Writing Tools where selecting a sentence summons a restrained floating action bar with live shimmer-to-stream replacement.",
+      "layout": "364px clean editorial memo card (18px radius) with top draft header, a 34px frosted ceramic or warm charcoal floating AI bar (sparkle icon + Rewrite, Shorten, Translate keys + subtle downward caret tail) suspended directly above a softly highlighted phrase inside 3-line prose.",
+      "states": "Clicking Rewrite, Shorten, or Translate triggers a diagonal luminous shimmer sweep across the highlighted text, switches the bar to a spinning sparkle status with Stop, streams the optimized copy token-by-token in place, and elastically morphs the toolbar into ✓ Replace | Retry | Discard; Replace commits text and dismisses the bar gracefully, Retry cycles an alternate phrasing, and Discard restores the original text.",
+      "motion": "560ms cubic-bezier(0.22, 1, 0.36, 1) luminous shimmer sweep across selection, 58ms/token streaming cadence with 200ms blur(3px) fade-in, 280ms cubic-bezier(0.34, 1.38, 0.64, 1) toolbar pop/dismiss morph, 620ms settle highlight fade on Replace, 130ms scale(0.94) key press, and full prefers-reduced-motion compliance."
+    },
+    "zh": {
+      "goal": "还原 Notion AI 与 Apple Writing Tools 的极简划词写作体验，通过克制的悬浮快捷条、柔光扫过与原地流式改写让文本润色自然无打扰。",
+      "layout": "364px 极简编辑风文档卡（18px 圆角），顶部设草稿面包屑与重置按钮，带柔和半透明选区高亮的核心句子正上方悬浮 34px 陶瓷白/暖炭黑 AI 工具条（✦ 图标 + Rewrite / Shorten / Translate 动作键 + 底部微尖角）。",
+      "states": "点击任意动作键时，选中文本触发斜向柔光扫过，浮条切为旋转星芒生成态并支持随时中止，随后原地逐词流式替换为优化文本；完成后浮条弹性形变为 ✓ Replace | Retry | Discard 确认条：点击 Replace 确认落盘并优雅收起浮条，点击 Retry 切换新版本重写，点击 Discard 立即恢复原句。",
+      "motion": "选中文本柔光扫过 560ms cubic-bezier(0.22, 1, 0.36, 1)，流式词元按 58ms/词以 200ms 柔焦浮现（blur 3px→0），浮条弹出与收起 280ms cubic-bezier(0.34, 1.38, 0.64, 1)，替换确认渐隐 620ms，按键按压 130ms scale(0.94)，完整遵循 prefers-reduced-motion。"
+    }
+  },
+  "use_cases": {
+    "en": [
+      "Rich-text document editors, note apps, and CMS drafts with inline AI writing assistance",
+      "Email composers and customer support reply boxes offering instant Rewrite, Shorten, and Translate",
+      "AI-native knowledge workspaces demonstrating non-destructive text refinement flows"
+    ],
+    "zh": [
+      "富文本编辑器、笔记应用与内容后台的划词 AI 润色、精简与翻译浮条",
+      "邮件撰写器与客服回复框内的一键改写及流式替换确认交互",
+      "AI 原生知识库与写作产品展示无损改写体验的招牌对话组件"
+    ]
+  }
+}

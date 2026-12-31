@@ -1,0 +1,99 @@
+{
+  "id": "pg-25",
+  "name": "Spotlight Feature Grid",
+  "name_en": "Spotlight Feature Grid",
+  "name_zh": "鼠标聚光灯特性卡",
+  "slug": "spotlight-feature-grid",
+  "category": "Cards",
+  "category_en": "Cards",
+  "category_zh": "卡片",
+  "categories": [
+    "cards"
+  ],
+  "platforms": [
+    "web"
+  ],
+  "description": "Dual Bento feature cards (12ms Latency sparkline + Zero Deps module) with continuous cross-card 1px border spotlight, subtle surface sheen, and an Auto Sweep light beam trigger.",
+  "description_en": "Dual Bento feature cards (12ms Latency sparkline + Zero Deps module) with continuous cross-card 1px border spotlight, subtle surface sheen, and an Auto Sweep light beam trigger.",
+  "description_zh": "Linear / Raycast 风格双联 Bento 特性展示卡（12ms Latency 脉冲折线 + Zero Deps 模块图标），鼠标移动连贯照亮相邻卡片 1px 边框与表面微光泽，底部配 Auto Sweep 自动扫光演示键。",
+  "tags": [
+    "bento",
+    "spotlight",
+    "feature",
+    "glow",
+    "tools",
+    "hardware"
+  ],
+  "params": [
+    {
+      "name": "radius",
+      "label": "Spotlight radius (px)",
+      "label_en": "Spotlight radius (px)",
+      "label_zh": "聚光灯半径 (px)",
+      "type": "number",
+      "min": 80,
+      "max": 240,
+      "step": 10,
+      "default": 150
+    },
+    {
+      "name": "intensity",
+      "label": "Glow intensity",
+      "label_en": "Glow intensity",
+      "label_zh": "光照强度",
+      "type": "number",
+      "min": 0.3,
+      "max": 1.5,
+      "step": 0.1,
+      "default": 1
+    },
+    {
+      "name": "hue",
+      "label": "Spotlight hue",
+      "label_en": "Spotlight hue",
+      "label_zh": "光晕色系",
+      "type": "select",
+      "options": [
+        "Amber",
+        "Warm White",
+        "Emerald"
+      ],
+      "default": "Amber"
+    },
+    {
+      "name": "auto-sweep",
+      "label": "Auto sweep beam",
+      "label_en": "Auto sweep beam",
+      "label_zh": "自动扫光演示",
+      "type": "boolean",
+      "default": false
+    }
+  ],
+  "prompt": "Integrate the <pg-spotlight-feature-grid> Web Component from Penglet for dual Bento feature cards with cross-card 1px border spotlights and an Auto Sweep demo beam. Load component.js as an ES module with zero dependencies. Configure radius (80-240), intensity (0.3-1.5), hue (Amber/Warm White/Emerald), and auto-sweep attributes, and listen to pg-spotlight-sweep events.",
+  "prompt_sections": {
+    "en": {
+      "goal": "Bring Linear- and Raycast-grade optical border illumination to compact Bento feature cards without WebGL overhead or external assets.",
+      "layout": "Two adjacent 16px radius Bento cards floating directly on a micro-dotted neutral stage—12ms Latency with a recessed sparkline chart and Zero Deps with a modular cube emblem—paired below with a compact Auto Sweep pill button.",
+      "states": "Pointer tracking projects each card's local cursor coordinates into both a 1px radial border-glow mask and a delicate surface gloss layer so light flows seamlessly across the shared center seam; toggling Auto Sweep glides the beam smoothly across both cards.",
+      "motion": "60fps requestAnimationFrame figure-8 beam sweep over 2.8s when Auto Sweep is active, 220ms opacity easing, damped press at scale(0.95), and automatic static fallback under prefers-reduced-motion."
+    },
+    "zh": {
+      "goal": "以零外部依赖与纯 CSS/DOM 光照层呈现 Linear / Raycast 级别的跨卡 1px 边框聚光灯质感，让官网双联特性卡更具精密硬件光泽。",
+      "layout": "两张紧邻的 16px 圆角 Bento 小卡直接悬浮于微点阵展台：左侧为带微型脉冲折线的 12ms Latency 卡，右侧为带极简几何模块图标的 Zero Deps 卡，底部配克制的 Auto Sweep 演示按钮。",
+      "states": "鼠标在双联区移动时实时映射双卡局部坐标，同步照亮 1px 径向边框高光与表面微光泽并在相邻边缘形成连贯跨卡光感；点击 Auto Sweep 启动柔光自动扫过双卡，支持 Amber / Warm White / Emerald 三色光晕。",
+      "motion": "开启 Auto Sweep 后通过 requestAnimationFrame 以 2.8s 周期平滑双曲线扫光，按钮具 scale(0.95) 按压阻尼，在 prefers-reduced-motion 下优雅回退至静默中缝高光。"
+    }
+  },
+  "use_cases": {
+    "en": [
+      "SaaS product landing page Bento grids highlighting latency, zero-dependency footprint, or security metrics",
+      "Developer tool homepages with interactive mouse-tracked optical card borders",
+      "Compact dark-and-light hardware spec tiles supporting automatic ambient light sweeps"
+    ],
+    "zh": [
+      "SaaS 与开发者工具官网的 Bento 特性展示网格（延迟指标、零依赖架构等）",
+      "强调鼠标实时追光与 1px 边框光影质感的现代产品介绍模块",
+      "支持深浅双色模式与自动扫光演示的紧凑硬件规格卡片组"
+    ]
+  }
+}

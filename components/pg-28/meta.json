@@ -1,0 +1,96 @@
+{
+  "id": "pg-28",
+  "name": "Morphing Action Button",
+  "name_en": "Morphing Action Button",
+  "name_zh": "全态形变提交按钮",
+  "slug": "morphing-action-button",
+  "category": "Buttons",
+  "category_en": "Buttons",
+  "category_zh": "按钮",
+  "categories": [
+    "buttons"
+  ],
+  "platforms": [
+    "web",
+    "app"
+  ],
+  "description": "Precision pill submit button that springs smoothly across idle, compact amber-ring loading, stroke-drawn emerald Published confirmation, and micro-shake error recovery.",
+  "description_en": "Precision pill submit button that springs smoothly across idle, compact amber-ring loading, stroke-drawn emerald Published confirmation, and micro-shake error recovery.",
+  "description_zh": "直接悬浮于微点阵展台的精工全态形变提交药丸按钮：点击平滑收缩为琥珀旋转光环胶囊，随后舒展为带 SVG 描边勾选动画的 Published 确认态，并支持微震动报错恢复演示。",
+  "tags": [
+    "button",
+    "submit",
+    "morph",
+    "loading",
+    "micro",
+    "hardware"
+  ],
+  "params": [
+    {
+      "name": "label",
+      "label": "Button label",
+      "label_en": "Button label",
+      "label_zh": "按钮文案",
+      "type": "string",
+      "default": "Publish changes"
+    },
+    {
+      "name": "duration",
+      "label": "Loading duration (s)",
+      "label_en": "Loading duration (s)",
+      "label_zh": "加载时长 (秒)",
+      "type": "number",
+      "min": 0.4,
+      "max": 2.5,
+      "step": 0.1,
+      "default": 1.1
+    },
+    {
+      "name": "tone",
+      "label": "Success accent",
+      "label_en": "Success accent",
+      "label_zh": "状态色系",
+      "type": "select",
+      "options": [
+        "Emerald",
+        "Amber"
+      ],
+      "default": "Emerald"
+    },
+    {
+      "name": "auto-reset",
+      "label": "Auto reset to idle",
+      "label_en": "Auto reset to idle",
+      "label_zh": "完成后自动复位",
+      "type": "boolean",
+      "default": true
+    }
+  ],
+  "prompt": "Integrate the <pg-morphing-action-button> Web Component from Penglet for a spring-morphing submit pill across idle, loading, success, and error states. Load component.js as an ES module with zero dependencies. Configure label, duration (0.4-2.5), tone (Emerald/Amber), and auto-reset attributes, call runFlow() or triggerError(), and listen to pg-action-state events.",
+  "prompt_sections": {
+    "en": {
+      "goal": "Replace static disabled submit buttons with a tactile morphing pill whose width contraction, rotating amber ring, and stroke-drawn checkmark make async mutations unmistakable.",
+      "layout": "44px tall pill button (1px top inset specular highlight, layered shadow) floating directly on a micro-dotted neutral stage above a minimalist micro control bar (Run Flow / Error / Reset).",
+      "states": "idle displays the high-contrast label; clicking enters loading and contracts smoothly to a 52px capsule housing a rotating amber conic halo; success expands into a soft Emerald or Amber capsule drawing an SVG checkmark beside Published; error fires a horizontal micro-shake with a warm-red rim and Try again recovery.",
+      "motion": "420ms cubic-bezier(0.34, 1.32, 0.64, 1) width spring morph, 340ms stroke-dashoffset checkmark draw-in, 360ms horizontal micro-shake on error, damped press at scale(0.95), and full prefers-reduced-motion support."
+    },
+    "zh": {
+      "goal": "用具备全态弹性形变与光学细节的精工药丸按钮替代呆板的禁用提交键，让表单提交、下单支付与发布保存拥有完整反馈链路。",
+      "layout": "直接悬浮于微点阵展台的 44px 高精工药丸主按钮（1px 顶部高光内描边与按压阻尼），下方配极简测试控制条（Run Flow / Error / Reset）。",
+      "states": "idle 态呈高对比主按钮；点击进入 loading 态平滑收缩为 52px 紧凑胶囊并浮现旋转琥珀细光环与微呼吸感；随后舒展为带 Emerald 或 Amber 微光的 success 确认胶囊并以 SVG 描边动画绘出勾选与 Published；error 态触发水平微震与暖红 Try again 恢复态。",
+      "motion": "宽度采用 420ms cubic-bezier(0.34, 1.32, 0.64, 1) 弹簧形变，勾选图标执行 340ms stroke-dashoffset 绘出，error 态执行 360ms 水平微震，按压具 scale(0.95) 阻尼并完整兼容 prefers-reduced-motion。"
+    }
+  },
+  "use_cases": {
+    "en": [
+      "Primary publish, deploy, and checkout buttons with built-in optimistic progress feedback",
+      "Form submission triggers transitioning smoothly between loading, Published confirmation, and retry",
+      "Compact hardware-styled CTA pills on marketing sites and AI studio toolbars"
+    ],
+    "zh": [
+      "表单提交、支付下单与发布保存场景的高辨识度主操作按钮",
+      "一体化串联提交中、成功确认与失败重试反馈的微交互触发器",
+      "独立产品官网与 AI 工作台底栏的精工药丸主按钮"
+    ]
+  }
+}

@@ -1,0 +1,108 @@
+{
+  "id": "pg-88",
+  "name": "Luminous Hold-to-Confirm Button",
+  "name_en": "Luminous Hold-to-Confirm Button",
+  "name_zh": "浮光长按充能确认按钮",
+  "slug": "luminous-hold-confirm-button",
+  "category": "Buttons",
+  "category_en": "Buttons",
+  "category_zh": "按钮",
+  "categories": [
+    "buttons"
+  ],
+  "platforms": [
+    "app"
+  ],
+  "description": "Obsidian 292x172px optical base with full-bleed DPR Canvas particle field suspending a 56px Champagne Gold sculptural glass capsule: holding depresses scale(0.96), sweeps luminous golden energy liquid across the pill while pulling 22 micro-particles inward toward the center, rebounds elastically over 240ms if released early ('Hold longer'), and erupts a crisp champagne shockwave into Confirmed with a minimalist Reset micro-key and optional rising Web Audio charge hum.",
+  "description_en": "Obsidian 292x172px optical base with full-bleed DPR Canvas particle field suspending a 56px Champagne Gold sculptural glass capsule: holding depresses scale(0.96), sweeps luminous golden energy liquid across the pill while pulling 22 micro-particles inward toward the center, rebounds elastically over 240ms if released early ('Hold longer'), and erupts a crisp champagne shockwave into Confirmed with a minimalist Reset micro-key and optional rising Web Audio charge hum.",
+  "description_zh": "292×172px 深黑曜石光学底座全幅嵌入高清 Canvas 能量粒子画布，中央悬浮 56px 香槟熔金雕塑感暗黑玻璃胶囊（Hold to Confirm + 微型进度环）：长按瞬间微压 scale(0.96)，香槟金发光能量液从左向右平滑填充，同时四周 22 颗微光粒子向中心加速汇聚；提前松手则 240ms 弹性回退并提示 Hold longer；满格瞬间迸发清澈环形冲击波切换至 Confirmed 高对比确认态（配左侧对勾图标、极简 Reset 微键与 2s 自动复位）并支持升调 Web Audio 充能低鸣。",
+  "tags": [
+    "button",
+    "hold",
+    "confirm",
+    "charge",
+    "particles",
+    "shockwave",
+    "gold",
+    "optical",
+    "glass",
+    "canvas",
+    "audio"
+  ],
+  "params": [
+    {
+      "name": "duration",
+      "label": "Hold duration",
+      "label_en": "Hold duration",
+      "label_zh": "长按蓄力时长",
+      "type": "select",
+      "options": [
+        "600ms",
+        "900ms",
+        "1400ms"
+      ],
+      "default": "900ms"
+    },
+    {
+      "name": "hue",
+      "label": "Optical hue",
+      "label_en": "Optical hue",
+      "label_zh": "光学色盘",
+      "type": "select",
+      "options": [
+        "gold",
+        "amber",
+        "emerald",
+        "cyan"
+      ],
+      "default": "gold"
+    },
+    {
+      "name": "state",
+      "label": "Button state",
+      "label_en": "Button state",
+      "label_zh": "当前状态",
+      "type": "select",
+      "options": [
+        "idle",
+        "confirmed"
+      ],
+      "default": "idle"
+    },
+    {
+      "name": "sound",
+      "label": "Charge audio",
+      "label_en": "Charge audio",
+      "label_zh": "充能物理音效",
+      "type": "boolean",
+      "default": false
+    }
+  ],
+  "prompt": "Integrate the <pg-luminous-hold-confirm-button> Web Component from Penglet for a 292x172px obsidian optical base backed by a DPR Canvas energy particle field suspending a 56px Champagne Gold glass capsule button. Holding triggers scale(0.96) press compression, sweeps luminous energy liquid left-to-right across 600ms/900ms/1400ms while pulling 18-24 luminous particles inward toward center, rebounds over 240ms with 'Hold longer' on early release, and erupts an expanding champagne shockwave ring on 100% completion into Confirmed (with left check icon) with a clickable Reset micro-button, 2s auto-reset, and muted-by-default rising Web Audio charge hum. Configure duration (600ms/900ms/1400ms), hue (gold/amber/emerald/cyan), state (idle/confirmed), and sound, and listen to pg-hold-confirm events.",
+  "prompt_sections": {
+    "en": {
+      "goal": "Prevent accidental high-stakes triggers with a tactile Champagne Gold hold-to-charge glass button whose surrounding Canvas photon particles converge inward during press and detonate into a crisp shockwave ring upon lock-in.",
+      "layout": "292x172px deep obsidian optical base (#06060A, 24px radius, 1px directional specular rim) with full-bleed DPR background and foreground Canvases, a top-right 24px mute toggle, a centered 204x56px frosted dark glass pill housing a micro progress ring icon and 'Hold to Confirm' label over a clipped left-to-right glowing liquid fill, plus a lower minimalist 'Reset' micro-pill revealed in confirmed state.",
+      "states": "Defaults to idle in Champagne Gold (#FBBF24 / #FDE68A) with 900ms hold duration and sound muted; holding enters charging with progressive liquid fill and inward particle suction; releasing early triggers an elastic rollback with 'Hold longer' feedback; reaching 100% locks into high-contrast confirmed (left checkmark icon + 'Confirmed') with a clickable Reset micro-key and graceful 2000ms auto-reset.",
+      "motion": "0ms scale(0.96) press compression on pointerdown; 60fps requestAnimationFrame advances linear charge across 600ms/900ms/1400ms while accelerating 22 radial micro-particles inward with velocity trails; early release retracts the energy liquid over 240ms cubic-bezier(0.22, 1.24, 0.36, 1); 100% completion expands an optical shockwave ring over 460ms with a dual-harmonic glass lock chime (after a subtle rising 180Hz-420Hz Web Audio charge hum when unmuted); honors prefers-reduced-motion cleanly."
+    },
+    "zh": {
+      "goal": "为高风险操作打造香槟熔金暗黑玻璃长按蓄力按钮：按住时四周微光粒子向中心加速汇聚，满格瞬间迸发清澈环形冲击波锁定确认，兼顾防误触与极强物理反馈。",
+      "layout": "292×172px 深黑曜石光学底座（#06060A、24px radius、1px 方向捕光描边），全幅底层与表层高 DPR Canvas 夹层中央悬浮 204×56px 雕塑感暗黑玻璃胶囊（内嵌微弱进度环图标、Hold to Confirm 文案与左向右推进发光能量液），右上角设 24px 静音微键，底部确认态浮现极简 Reset 微键。",
+      "states": "默认停驻 idle 态（香槟熔金 #FBBF24 / #FDE68A、900ms 蓄力时长、默认静音）；按住进入充能态并实时推进能量液与粒子汇聚；提前松手快速回退并轻提示 Hold longer；达 100% 切换高对比度发光 confirmed 态（左侧对勾图标 + Confirmed），支持即刻点击 Reset 或 2000ms 后自动优雅重置。",
+      "motion": "按下 0ms 微压 scale(0.96)；60fps requestAnimationFrame 沿 600ms/900ms/1400ms 推进能量液并驱动 22 颗微光粒子带尾迹向中心加速吸入；提前松手以 240ms cubic-bezier(0.22, 1.24, 0.36, 1) 弹性回退归零；满格瞬间 460ms 向外扩散香槟金光学冲击波纹，开启音效时伴随 180Hz→420Hz 轻柔升调低鸣与双谐波锁定时钟音；prefers-reduced-motion 下静态降级。"
+    }
+  },
+  "use_cases": {
+    "en": [
+      "Destructive action confirmations such as deleting workspaces, revoking API keys, or wiping caches",
+      "High-value transfer, live deployment, or AI autonomous execution authorization buttons",
+      "Tactile mobile and desktop press-and-hold locks requiring clear visual and acoustic progress"
+    ],
+    "zh": [
+      "删除工作区、吊销密钥、清空生产缓存等高风险防误触长按确认按钮",
+      "大额转账、生产发布与 AI 自主执行授权等高价值提交触发器",
+      "桌面端与移动端兼具视觉蓄力与物理声学反馈的长按锁定交互"
+    ]
+  }
+}

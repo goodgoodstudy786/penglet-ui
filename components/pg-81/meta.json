@@ -1,0 +1,101 @@
+{
+  "id": "pg-81",
+  "name": "Luminous Orbital Focus Dial",
+  "name_en": "Luminous Orbital Focus Dial",
+  "name_zh": "浮光精密双环计时旋钮",
+  "slug": "luminous-orbital-focus-dial",
+  "category": "Toggles",
+  "category_en": "Toggles",
+  "category_zh": "开关滑块",
+  "categories": [
+    "controls"
+  ],
+  "platforms": [
+    "app"
+  ],
+  "description": "Obsidian 264x252px concentric optical focus timer rendered on a 60fps DPR HTML5 Canvas: 60 laser-micro-etched radial ticks illuminate along a gradient light rail led by a pure-white glowing photon bead that spills multi-layer bloom across the glass, paired with continuous 360-degree unwrapped rotational drag (5-60 min), real-time countdown, 4 corner luminous hue dots with 320ms theme morphing, and optional mechanical crown Web Audio ticks.",
+  "description_en": "Obsidian 264x252px concentric optical focus timer rendered on a 60fps DPR HTML5 Canvas: 60 laser-micro-etched radial ticks illuminate along a gradient light rail led by a pure-white glowing photon bead that spills multi-layer bloom across the glass, paired with continuous 360-degree unwrapped rotational drag (5-60 min), real-time countdown, 4 corner luminous hue dots with 320ms theme morphing, and optional mechanical crown Web Audio ticks.",
+  "description_zh": "264×252px 深黑曜石精密同心光学计时旋钮：高 DPR Canvas 绘制 60 根激光微刻放射刻度、渐亮光轨与纯白高光光子圆点（实时投射外圈多层彩色溢光并抬升邻近刻度）；内嵌微凹光学玻璃表镜与真实逐秒倒计时数字、极简播放/复位/静音微键；四角点缀 4 枚微光色点支持 320ms 平滑换色，外环支持过 12 点零跳变 360° 连续旋调（5–60 分钟）与默认静音的机械表冠阻尼咔嗒音。",
+  "tags": [
+    "timer",
+    "dial",
+    "pomodoro",
+    "focus",
+    "rotary",
+    "optical",
+    "canvas",
+    "glass",
+    "audio",
+    "tools"
+  ],
+  "params": [
+    {
+      "name": "minutes",
+      "label": "Minutes (5-60)",
+      "label_en": "Minutes (5-60)",
+      "label_zh": "专注时长 (分)",
+      "type": "number",
+      "min": 5,
+      "max": 60,
+      "step": 1,
+      "default": 25
+    },
+    {
+      "name": "running",
+      "label": "Countdown active",
+      "label_en": "Countdown active",
+      "label_zh": "启动倒计时",
+      "type": "boolean",
+      "default": false
+    },
+    {
+      "name": "hue",
+      "label": "Optical hue",
+      "label_en": "Optical hue",
+      "label_zh": "浮光色相",
+      "type": "select",
+      "options": [
+        "cyan",
+        "amber",
+        "rose",
+        "violet"
+      ],
+      "default": "cyan"
+    },
+    {
+      "name": "sound",
+      "label": "Crown click sound",
+      "label_en": "Crown click sound",
+      "label_zh": "表冠微音效",
+      "type": "boolean",
+      "default": false
+    }
+  ],
+  "prompt": "Integrate the <pg-luminous-orbital-focus-dial> Web Component from Penglet for a 264x252px obsidian concentric optical focus timer rendered on a 60fps DPR HTML5 Canvas with 60 laser-etched radial ticks, a glowing white photon bead casting multi-layer glass bloom, continuous unwrapped 360-degree rotary drag (5-60 min) with zero 12-o'clock jump, real-time second-by-second countdown, 4 corner luminous hue dots with 320ms color morphing, and muted-by-default mechanical crown Web Audio clicks. Load component.js as an ES module with zero dependencies. Configure minutes (5-60, default 25), running, hue (cyan/amber/rose/violet), and sound, and listen to pg-focus-dial-change and pg-focus-dial-state events.",
+  "prompt_sections": {
+    "en": {
+      "goal": "Craft a precision horological focus timer where rotating a pure-white photon bead around 60 laser-etched optical ticks dials duration effortlessly with real-time countdown and chromatic light spill.",
+      "layout": "264x252px obsidian rounded glass card (#06060A, 26px radius, 1px directional specular rim, live edge bleed) backed by a DPR-scaled Canvas: outer ring of 60 radial ticks with illuminated gradient arc and glowing photon bead; inner 62px recessed dark optical watch crystal hosting a crisp tabular countdown readout (25:00) plus minimal Reset, Play/Pause, and mute/unmute micro-buttons; 4 corner micro luminous color dots (cyan, amber, rose, violet).",
+      "states": "Defaults to 25:00 paused in glacier cyan with sound muted; dragging anywhere along the outer ring rotates smoothly through 360 degrees (5-60 minutes) without jumping across 12 o'clock and with soft boundary resistance; clicking Play starts real-time per-second countdown with breathing photon pulse; clicking any corner dot morphs the entire dial palette over 320ms.",
+      "motion": "60fps requestAnimationFrame computes continuous unwrapped delta angles atan2(sin(da), cos(da)), Gaussian radial tick lift (+3.8px) around the photon bead, damped spring settle (k=420, c=30, ~220ms) on release, 320ms cubic ease-out RGB palette interpolation, and breathing ±15% bloom while running; each 1-minute detent triggers a 15ms Web Audio watch-crown tick (brighter on 5-minute marks) when unmuted; prefers-reduced-motion locks static frames cleanly."
+    },
+    "zh": {
+      "goal": "以精密光学腕表工艺打造双环专注计时旋钮：指尖沿 60 格微刻光环顺滑旋调时长，光子亮头实时拖曳溢光并一键启动逐秒倒计时。",
+      "layout": "264×252px 深黑曜石圆角玻璃卡片（#06060A、26px radius、1px 方向高光描边与边缘溢光），全幅高 DPR Canvas 绘制外圈 60 根放射微刻线、渐亮光轨与纯白光子亮头；内环 62px 微凹光学玻璃表镜居中呈现等宽倒计时数字（25:00）与极简复位、播放/暂停、静音微键；表盘外圈四角点缀 4 枚微光色点（冰川蓝 / 暖阳橙 / 丝绸粉 / 极光紫）。",
+      "states": "默认停驻 25:00 暂停态（冰川蓝、默认静音）；沿外环任意位置支持过 12 点零跳变的 360° 连续旋转拖拽（5–60 分钟）并带边界柔性阻尼，亦支持直接点选刻度或方向键步进；点击播放进入真实逐秒倒计时，点击四角微光色点 320ms 平滑切换全盘光色。",
+      "motion": "60fps requestAnimationFrame 驱动连续解算角度差 atan2(sin(da), cos(da))、光子邻近刻度高斯抬升（+3.8px）、松手阻尼弹簧落位（k=420、c=30、约 220ms）、320ms 三次缓出主题色插值及运行时 ±15% 光子呼吸律动；开启音效后每旋过 1 分钟触发 15ms Web Audio 表冠微咔嗒音（每 5 分钟音色微亮），prefers-reduced-motion 下静默定格渲染。"
+    }
+  },
+  "use_cases": {
+    "en": [
+      "Pomodoro focus timers, deep-work desktop companions, and ambient meditation widgets",
+      "Smart-appliance rotary duration dials and studio hardware control panels",
+      "Flagship interactive demos showcasing continuous 360-degree angle math and optical bloom"
+    ],
+    "zh": [
+      "番茄钟专注计时器、深度工作桌面小组件与冥想倒计时卡片",
+      "智能硬件旋钮定时控件与暗黑创意工具时间调节表盘",
+      "展示 360° 连续角度解算与高 DPR Canvas 光学溢光的旗舰交互范例"
+    ]
+  }
+}

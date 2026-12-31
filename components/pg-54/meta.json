@@ -1,0 +1,102 @@
+{
+  "id": "pg-54",
+  "name": "Morphing Cart Stepper",
+  "name_en": "Morphing Cart Stepper",
+  "name_zh": "电商形变加购步进器",
+  "slug": "morphing-cart-stepper",
+  "category": "Buttons",
+  "category_en": "Buttons",
+  "category_zh": "按钮",
+  "categories": [
+    "buttons"
+  ],
+  "platforms": [
+    "app"
+  ],
+  "description": "High-contrast Add-to-Bag capsule that spring-morphs into a compact mechanical [ − | 01 | + ] stepper with directional rolling digits, live sliding subtotal badge, and tactile stock-cap feedback.",
+  "description_en": "High-contrast Add-to-Bag capsule that spring-morphs into a compact mechanical [ − | 01 | + ] stepper with directional rolling digits, live sliding subtotal badge, and tactile stock-cap feedback.",
+  "description_zh": "面向电商与点餐场景的招牌形变加购步进器：数量为 0 时为高对比精工主胶囊按钮（+ Add to bag · $48），点击后以弹簧曲线平滑形变为 [ − | 01 | + ] 控制台并滑出实时小计微标；加减时数字如机械滚轮般按方向垂直翻滚，减至 0 自动收缩还原。",
+  "tags": [
+    "ecommerce",
+    "cart",
+    "stepper",
+    "counter",
+    "morphing",
+    "spring",
+    "roller",
+    "micro"
+  ],
+  "params": [
+    {
+      "name": "quantity",
+      "label": "Initial quantity",
+      "label_en": "Initial quantity",
+      "label_zh": "初始数量",
+      "type": "number",
+      "min": 0,
+      "max": 9,
+      "step": 1,
+      "default": 0
+    },
+    {
+      "name": "price",
+      "label": "Unit price",
+      "label_en": "Unit price",
+      "label_zh": "单价预设",
+      "type": "select",
+      "options": [
+        "$48",
+        "¥129",
+        "€36"
+      ],
+      "default": "$48"
+    },
+    {
+      "name": "stock-cap",
+      "label": "Stock limit notice",
+      "label_en": "Stock limit notice",
+      "label_zh": "库存上限提示",
+      "type": "boolean",
+      "default": true
+    },
+    {
+      "name": "tone",
+      "label": "Button tone",
+      "label_en": "Button tone",
+      "label_zh": "主按钮色系",
+      "type": "select",
+      "options": [
+        "Ink",
+        "Amber"
+      ],
+      "default": "Ink"
+    }
+  ],
+  "prompt": "Integrate the <pg-morphing-cart-stepper> Web Component from Penglet for an e-commerce Add-to-Bag pill that spring-morphs into a directional rolling quantity stepper with a live subtotal badge and optional stock limit feedback. Load component.js as an ES module with zero dependencies. Configure quantity (0-9), price ($48/¥129/€36), stock-cap, and tone (Ink/Amber) attributes, and listen to pg-cart-change events.",
+  "prompt_sections": {
+    "en": {
+      "goal": "Turn repetitive add-to-cart interactions into a crisp, sculptural micro-interaction that eliminates layout jumps while keeping quantity and live subtotal unmistakable.",
+      "layout": "Borderless stage hosting a 48px pill button (+ Add to bag · $48) with a 1px top specular bevel. On activation it narrows smoothly to 146px as a ceramic or charcoal [ − | 01 | + ] stepper housing a 24px clipped vertical roller drum, while an inline tabular-nums subtotal pill slides out 10px to the right.",
+      "states": "At quantity 0, renders the high-contrast Ink or Amber primary CTA; at 1+, morphs into the active stepper and displays live multiplied subtotals across $48, ¥129, or €36 presets; when stock-cap is enabled and max 5 is reached, tapping + triggers a gentle horizontal shake and fades in a quiet Max 5 per order hint; decrementing back to 0 collapses the subtotal and restores the Add to bag capsule.",
+      "motion": "320ms cubic-bezier(0.34, 1.32, 0.64, 1) capsule width and surface morph paired with a 300ms subtotal pill slide-out, 230ms cubic-bezier(0.34, 1.42, 0.64, 1) directional vertical drum digit roll (up on increment, down on decrement), 240ms subtotal scale(1.08) bump, 280ms stock-cap shake, 140ms scale(0.88) tactile key bounce, and full prefers-reduced-motion compliance."
+    },
+    "zh": {
+      "goal": "将高频电商加购与数量调节升级为零抖动的雕塑感微交互，单键形变完成从加购入口到步进器与实时小计的优雅过渡。",
+      "layout": "直接悬浮于微点阵展台的 48px 精工胶囊按钮（+ Add to bag · $48，具顶部 1px 高光边）；激活后丝滑收窄为 146px 陶瓷白/暖炭黑 [ − | 01 | + ] 步进控制台（中置 24px 裁切滚轮窗），右侧同步滑出等宽实时小计徽标。",
+      "states": "数量为 0 时展示 Ink 或 Amber 风格主按钮；≥1 时切换步进控制台并随 $48 / ¥129 / €36 单价实时计算总价；开启库存上限提示后达 5 件会以轻颤与底部极轻 Max 5 per order 提示阻断超加；减至 0 时平滑收回小计并还原主按钮。",
+      "motion": "胶囊宽度与形态切换 320ms cubic-bezier(0.34, 1.32, 0.64, 1) 同步右侧小计滑出 300ms，机械数字滚轮定向翻滚 230ms cubic-bezier(0.34, 1.42, 0.64, 1)（加向上滚入、减向下滚入），小计轻弹 240ms scale(1.08)，触顶微颤 280ms，按键回弹 140ms scale(0.88)，完整遵循 prefers-reduced-motion。"
+    }
+  },
+  "use_cases": {
+    "en": [
+      "E-commerce product detail cards and quick-shop grids with instant bag quantity adjustments",
+      "Food delivery and grocery ordering menus requiring compact inline +/- controls with live pricing",
+      "SaaS seat-count or add-on quantity selectors needing playful, tactile feedback"
+    ],
+    "zh": [
+      "电商商品卡片与快捷加购栏的零跳转数量步进与实时计价",
+      "外卖点餐、生鲜零售与咖啡下单界面的高频加减购微交互",
+      "SaaS 席位购买或插件数量配置的轻量精工控制器"
+    ]
+  }
+}

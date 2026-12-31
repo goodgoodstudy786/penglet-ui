@@ -1,0 +1,84 @@
+{
+  "id": "pg-137",
+  "name": "Orbital Light-Beam CTA Button",
+  "name_en": "Orbital Light-Beam CTA Button",
+  "name_zh": "彗星流光轨道超级 CTA 按钮",
+  "slug": "orbital-light-beam-cta",
+  "category": "Buttons",
+  "category_en": "Buttons",
+  "category_zh": "按钮",
+  "categories": [
+    "buttons"
+  ],
+  "platforms": [
+    "web"
+  ],
+  "description": "Flagship obsidian glass capsule CTA button (244x60px, 999px radius) built for AI & SaaS hero sections. Features a razor-sharp 1px orbital comet light-beam powered by a continuously rotating conic-gradient mask with a fading tail, twin volumetric bloom halo, and a soft colored diffuse light pool beneath the button. Moving the pointer glides an internal volumetric light core across the obsidian surface with restrained 3D perspective tilt. Clicking ignites an overclock sequence: crisp tactile press, 3x comet speed surge and brightness flare, smooth transition from Generate with AI to Synthesizing... with a glowing spinner, blooming after 1.1s into Ready to Ship with 8 fine luminous edge-burst particles rendered on a high-DPR Canvas, then auto-resetting after 2s. Includes Prismatic, Emerald Laser, and Crimson Nova beam theme capsules below.",
+  "description_en": "Flagship obsidian glass capsule CTA button (244x60px, 999px radius) built for AI & SaaS hero sections. Features a razor-sharp 1px orbital comet light-beam powered by a continuously rotating conic-gradient mask with a fading tail, twin volumetric bloom halo, and a soft colored diffuse light pool beneath the button. Moving the pointer glides an internal volumetric light core across the obsidian surface with restrained 3D perspective tilt. Clicking ignites an overclock sequence: crisp tactile press, 3x comet speed surge and brightness flare, smooth transition from Generate with AI to Synthesizing... with a glowing spinner, blooming after 1.1s into Ready to Ship with 8 fine luminous edge-burst particles rendered on a high-DPR Canvas, then auto-resetting after 2s. Includes Prismatic, Emerald Laser, and Crimson Nova beam theme capsules below.",
+  "description_zh": "面向 2026 AI / SaaS 官网 Hero 的旗舰级 244×60px 黑曜石圆角胶囊 CTA 按钮（999px 圆角）。通过旋转 conic-gradient 遮罩驱动一道极亮的高饱和 1px 轨道彗星流光沿边缘高速顺滑绕行，带拖尾渐隐、体积辉光与正下方柔和彩色漫反射光池。鼠标移入时内部浮现追光体积光核并伴随克制的 3D 透视微倾斜；点击触发超频点火：扎实下压回弹、彗星流光瞬间 3 倍加速高亮，文案由 Generate with AI 平滑切为带微光旋转图标的 Synthesizing...，1.1 秒后绽放为 ✓ Ready to Ship 并从边缘轻盈迸散 8 颗高 DPR Canvas 光粒，2 秒后自动复原。底部配 Prismatic、Emerald Laser、Crimson Nova 三套主题切换胶囊。",
+  "tags": [
+    "cta",
+    "beam",
+    "glow",
+    "border",
+    "按钮",
+    "流光",
+    "炫光",
+    "obsidian"
+  ],
+  "params": [
+    {
+      "name": "theme",
+      "label": "Beam theme",
+      "label_en": "Beam theme",
+      "label_zh": "光束主题",
+      "type": "select",
+      "options": [
+        "prismatic",
+        "emerald",
+        "crimson"
+      ],
+      "default": "prismatic"
+    },
+    {
+      "name": "speed",
+      "label": "Orbit speed",
+      "label_en": "Orbit speed",
+      "label_zh": "光束绕行速度",
+      "type": "select",
+      "options": [
+        "slow",
+        "normal",
+        "fast"
+      ],
+      "default": "normal"
+    }
+  ],
+  "prompt": "Integrate the <pg-orbital-light-beam-cta> Web Component from Peng Let for a flagship 244x60px dark obsidian glass pill CTA with a 1px rotating conic-gradient comet border beam, diffuse floor light pool, pointer-tracking internal volumetric glow, and subtle 3D perspective tilt. Clicking triggers a 3x orbital speed surge and bright flare as the label transitions from Generate with AI to Synthesizing... (with a glowing spinner) for 1.1s, then blooms into Ready to Ship accompanied by 8 fine luminous edge-burst particles rendered on a high-DPR Canvas (DPR >= 2) before auto-resetting after 2s. Includes Prismatic, Emerald Laser, and Crimson Nova theme switcher pills below. Configure theme (prismatic/emerald/crimson) and speed (slow/normal/fast), and listen for pg-cta-ignite and pg-cta-complete events.",
+  "prompt_sections": {
+    "en": {
+      "goal": "Deliver a hero-grade AI/SaaS primary CTA button whose obsidian crystal body, orbital comet light-beam, pointer-tracked volumetric core, and overclock ignition sequence command immediate attention on both light and dark pages.",
+      "layout": "312x188px stage centering a 244x60px 999px-radius obsidian capsule framed by a 1.5px rotating conic-gradient comet perimeter, twin blurred outer halo, diffuse colored floor reflection pool, 312x136px high-DPR Canvas overlay for edge-burst sparks, and a 3-capsule theme bar underneath.",
+      "states": "Defaults to Prismatic (cyan #22D3EE → violet #8B5CF6 → rose #EC4899) at normal orbit speed; hover activates pointer-following internal volumetric bloom and restrained ±7.5°/±9.5° 3D tilt; click fires Synthesizing... (1.1s, 3x beam acceleration + glow flare) → ✓ Ready to Ship (2.0s, 8 glowing edge particles bursting outward) → automatic return to Generate with AI.",
+      "motion": "60fps requestAnimationFrame angular velocity integration eliminates CSS keyframe jumps during 3x overdrive bursts and speed switches; pointer 3D tilt uses smooth exponential damping; burst sparks render on a Math.max(devicePixelRatio, 2) Canvas with drag decay; honors prefers-reduced-motion."
+    },
+    "zh": {
+      "goal": "打造极具仪式感的 AI / SaaS 官网 Hero 主 CTA 按钮，融合黑曜石镜面胶囊、1px 轨道彗星流光、追光体积光核、微 3D 倾角与点击超频点火反馈，在浅暗双主题均拥有极高视觉张力。",
+      "layout": "312×188px 舞台居中呈现 244×60px、999px 圆角黑曜石胶囊（1.5px 旋转 conic-gradient 彗星流光边框、双层体积辉光、底部漫反射光池与 312×136px 高 DPR 光粒画布层），下方配 Prismatic / Emerald Laser / Crimson Nova 三套光束主题切换胶囊。",
+      "states": "默认 Prismatic 棱镜流光（青-紫-玫红三色彗星）与 normal 速度；悬停移动时浮现跟随光标的内部光核并产生克制 3D 微倾角；点击触发 3 倍超频提速高亮，文案平滑切为 Synthesizing...（1.1s），随后绽放为 ✓ Ready to Ship 并从边缘迸散 8 颗细碎光粒，2 秒后自动复原。",
+      "motion": "60fps requestAnimationFrame 连续角速度积分驱动光束旋转与 3 倍超频平滑加减速（零动画跳帧），3D 倾角采用指数阻尼插值，8 颗迸散光粒以 Math.max(devicePixelRatio, 2) 高清 Canvas 渲染并带拖尾衰减，完整遵循 prefers-reduced-motion。"
+    }
+  },
+  "use_cases": {
+    "en": [
+      "Hero primary 'Generate with AI' CTA buttons on AI product landing pages and SaaS homepages",
+      "High-intent action triggers requiring crisp processing and completion delight without layout shift",
+      "Showcase obsidian luminous buttons engineered to stand out on both light editorial and dark dev surfaces"
+    ],
+    "zh": [
+      "AI 产品与 SaaS 官网首屏 Hero 区的核心「Generate with AI」主行动按钮",
+      "高意图触发按钮，以超频流光、合成中与完成光粒提供极强正向反馈且不引起布局抖动",
+      "在浅色画廊与暗黑主题官网中均可一眼聚焦的黑曜石彗星流光 CTA 按钮"
+    ]
+  }
+}

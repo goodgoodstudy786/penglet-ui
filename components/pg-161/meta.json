@@ -1,0 +1,97 @@
+{
+  "id": "pg-161",
+  "name": "Editorial Pill-Frame Gallery Carousel",
+  "name_en": "Editorial Pill-Frame Gallery Carousel",
+  "name_zh": "编辑风椭圆画框无限画廊",
+  "slug": "editorial-pill-frame-gallery",
+  "category": "Cards",
+  "category_en": "Cards",
+  "category_zh": "卡片",
+  "categories": [
+    "cards"
+  ],
+  "platforms": [
+    "web",
+    "app"
+  ],
+  "description": "High-fashion magazine editorial infinite horizontal gallery carousel on a completely transparent dual-theme stage (324px wide). Displays one full centered 200x122px pill-shaped frame (999px radius) flanked naturally by peeking neighboring frames, separated by architectural 1px vertical hairlines topped with monospace PIC 1–PIC 5 indexes and paired below with mixed uppercase sans-serif and italic serif titles (APPLE OF MY EYE, THE ART OF TOUCH, OLIVE OBSESSION, ADRIFT, BEFORE THE SHOW). All five macro-photographic artworks are locally rendered at high DPR (Math.max(devicePixelRatio, 2)) on Canvas with zero external image URLs—featuring glazed crimson droplets, raking amber woven velvet, refractive golden-olive crystal optics, a nocturnal ink-sea aerial silver capsule tender with coral cabin, and emerald theater velvet depth. Delivers seamless infinite wrap-around spring motion with tunable internal counter-parallax (default 60%, ~12% opposite frame shift), focus-breathing typography (opacity 1 to 0.28), inertial pointer/touch dragging, click-to-center peeking frames, keyboard navigation, and restrained bottom controls.",
+  "description_en": "High-fashion magazine editorial infinite horizontal gallery carousel on a completely transparent dual-theme stage (324px wide). Displays one full centered 200x122px pill-shaped frame (999px radius) flanked naturally by peeking neighboring frames, separated by architectural 1px vertical hairlines topped with monospace PIC 1–PIC 5 indexes and paired below with mixed uppercase sans-serif and italic serif titles (APPLE OF MY EYE, THE ART OF TOUCH, OLIVE OBSESSION, ADRIFT, BEFORE THE SHOW). All five macro-photographic artworks are locally rendered at high DPR (Math.max(devicePixelRatio, 2)) on Canvas with zero external image URLs—featuring glazed crimson droplets, raking amber woven velvet, refractive golden-olive crystal optics, a nocturnal ink-sea aerial silver capsule tender with coral cabin, and emerald theater velvet depth. Delivers seamless infinite wrap-around spring motion with tunable internal counter-parallax (default 60%, ~12% opposite frame shift), focus-breathing typography (opacity 1 to 0.28), inertial pointer/touch dragging, click-to-center peeking frames, keyboard navigation, and restrained bottom controls.",
+  "description_zh": "杂志画册级横向无限画廊组件（宽 324px，全透明舞台自动适配浅/暗双主题对比度）。视口居中完整呈现 200×122px 全圆角胶囊画框，左右自然探出相邻画框营造电影纵深；画框间夹有 1px 建筑感垂直细线与顶部等宽索引（PIC 1–PIC 5），下方居中排布「无衬线大写 + 斜体衬线强调」混排标题（APPLE OF MY EYE / THE ART OF TOUCH / OLIVE OBSESSION / ADRIFT / BEFORE THE SHOW）。5 幅画作零外链图片，全部由高 DPR Canvas（≥2×）本地实时绘制微距光影与胶片颗粒质感；支持无缝无限循环滑移、约 12% 反向内部光学视差平移（支持 0%–100% 调节）、焦点标题明暗呼吸（opacity 1 ↔ 0.28）、跟手惯性拖拽吸附、点击侧边探出画框居中、键盘方向键导航与极简底部控制条。",
+  "tags": [
+    "cards",
+    "gallery",
+    "carousel",
+    "editorial",
+    "magazine",
+    "parallax",
+    "pill",
+    "canvas",
+    "画廊",
+    "轮播",
+    "杂志风",
+    "视差"
+  ],
+  "params": [
+    {
+      "name": "activeIndex",
+      "label": "Active frame",
+      "label_en": "Active frame",
+      "label_zh": "当前画框",
+      "type": "select",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "default": "1"
+    },
+    {
+      "name": "autoplay",
+      "label": "Autoplay filmstrip",
+      "label_en": "Autoplay filmstrip",
+      "label_zh": "自动胶片轮播",
+      "type": "boolean",
+      "default": true
+    },
+    {
+      "name": "parallax",
+      "label": "Inner parallax (%)",
+      "label_en": "Inner parallax (%)",
+      "label_zh": "内部视差强度",
+      "type": "number",
+      "min": 0,
+      "max": 100,
+      "step": 5,
+      "default": 60
+    }
+  ],
+  "prompt": "Integrate the <pg-editorial-pill-frame-gallery> Web Component from Peng Let for a zero-dependency Shadow DOM 324px transparent dual-theme editorial infinite pill-frame gallery carousel. Centers a 200x122px pill frame (999px radius) flanked by peeking adjacent slides separated by 1px architectural vertical hairlines with monospace PIC 1–PIC 5 headers and mixed uppercase sans + italic serif titles (APPLE OF MY EYE, THE ART OF TOUCH, OLIVE OBSESSION, ADRIFT, BEFORE THE SHOW). Locally paints all five macro-photographic plates on high-DPR Canvas (Math.max(devicePixelRatio, 2)) with zero external image URLs. Supports seamless infinite wrap-around looping, tunable opposite internal optical parallax (0–100%, default 60% ≈ 12% shift), breathing caption opacity (1.0 vs 0.28), inertial pointer/touch dragging, click-to-center side frames, keyboard arrows, and restrained bottom controls. Configure activeIndex ('1'–'5'), autoplay ('true' | 'false'), and parallax (0–100), and listen for pg-gallery-change and pg-param-change events.",
+  "prompt_sections": {
+    "en": {
+      "goal": "Craft a print-editorial horizontal filmstrip carousel where pill-shaped macro photography plates glide infinitely past architectural 1px vertical hairlines with optical counter-parallax and quiet typographic hierarchy.",
+      "layout": "324px transparent dual-theme stage featuring a clipped horizontal filmstrip showing one centered 200x122px pill-radius frame (999px) with symmetric 36px peeking neighbors, 1px vertical hairline dividers with top-aligned monospace PIC 1–5 markers, centered sans-serif + italic-serif titles underneath, and an ultra-minimal bottom bar with prev/next arrows and play/pause counter.",
+      "states": "Defaults to activeIndex=1 (APPLE OF MY EYE), autoplay=true (3.2s calm cadence paused off-screen or while dragging), and parallax=60%; active slide caption and index illuminate at opacity 1 while flanking slides soften to opacity 0.28; automatically adapts hairlines, typography, and shadows across light and dark gallery themes.",
+      "motion": "60fps damped spring filmstrip solver (k=175, c=24) with modulo-5 zero-clone infinite wrap, continuous GPU-composited internal counter-parallax across oversized 296x122px high-DPR Canvas plates, inertial pointer/touch drag throw with nearest-frame snap, and full prefers-reduced-motion compliance."
+    },
+    "zh": {
+      "goal": "打造顶级杂志画册质感的横向椭圆画框无限画廊，通过 1px 建筑感竖线索引、本地高 DPR 微距摄影画作与内部反向光学视差营造静谧高级的电影滑轨透镜体验。",
+      "layout": "324px 完全透明双主题舞台，主视口居中展示 200×122px 全圆角胶囊画框，两侧各自然探出约 36px 相邻画框；画框间置 1px 垂直细线与顶部等宽 PIC 1–5 编号，下方居中排布无衬线大写 + 斜体衬线混排标题，底部配克制的前后箭头与自动轮播微控条。",
+      "states": "默认定位 PIC 1（APPLE OF MY EYE）、autoplay=true（3.2 秒舒缓自动轮播，拖拽或离屏时自动暂停）、parallax=60%；焦点标题与编号以 opacity 1 锐利点亮，侧边画框柔和退至 opacity 0.28；分割线、索引与文字自动适配浅色与暗色高对比配色。",
+      "motion": "60fps 二阶阻尼弹簧（k=175, c=24）驱动无克隆无缝循环轨道，在 296×122px 超宽幅高 DPR Canvas 画框内实时计算约 12% 反向视差平移；支持 PointerEvents 跟手惯性拖拽吸附、点击侧边探出画框居中、键盘方向键导航，并完整遵循 prefers-reduced-motion。"
+    }
+  },
+  "use_cases": {
+    "en": [
+      "Luxury lookbooks, art museum exhibitions, and editorial magazine feature carousels",
+      "Portfolio case-study strips and spatial product storytellers requiring zero-dependency offline visuals",
+      "Cross-platform Web & App hero gallery modules that adapt effortlessly to light and dark surfaces"
+    ],
+    "zh": [
+      "独立杂志专题、艺术画册与高端品牌 Lookbook 的横向精选画廊",
+      "作品集案例导览、视觉叙事卡片与移动端 App 沉浸式横滑推荐位",
+      "零外链图片风险、在浅色与暗色画布均极具高级编辑感的通用画廊组件"
+    ]
+  }
+}

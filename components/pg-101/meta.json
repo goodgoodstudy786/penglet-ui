@@ -1,0 +1,109 @@
+{
+  "id": "pg-101",
+  "name": "Concave Notch Island Nav",
+  "name_en": "Concave Notch Island Nav",
+  "name_zh": "凹槽浮岛让位底栏",
+  "slug": "concave-notch-island-nav",
+  "category": "Navigation",
+  "category_en": "Navigation",
+  "category_zh": "导航",
+  "categories": [
+    "navigation"
+  ],
+  "platforms": [
+    "app"
+  ],
+  "description": "High-DPR 60fps Canvas 2D ceramic bottom navigation bar (296px wide, #FFFFFF light / matte warm charcoal #1D1D20 dark) with 5 minimalist destinations (Home / Explore / Messages / Saved / Profile). Carves a real-time C1-tangent liquid concave cutout into the top rim beneath an elevated 42px mint-emerald (#22A86B) floating orb; switching staggers old-notch smoothing, new-notch carving, parabolic orb launch with subtle overshoot, and adjacent-icon lateral nudge, plus seamless mid-flight interruption, horizontal drag scrubbing, re-tap bounce, and muted-by-default Web Audio liquid clicks.",
+  "description_en": "High-DPR 60fps Canvas 2D ceramic bottom navigation bar (296px wide, #FFFFFF light / matte warm charcoal #1D1D20 dark) with 5 minimalist destinations (Home / Explore / Messages / Saved / Profile). Carves a real-time C1-tangent liquid concave cutout into the top rim beneath an elevated 42px mint-emerald (#22A86B) floating orb; switching staggers old-notch smoothing, new-notch carving, parabolic orb launch with subtle overshoot, and adjacent-icon lateral nudge, plus seamless mid-flight interruption, horizontal drag scrubbing, re-tap bounce, and muted-by-default Web Audio liquid clicks.",
+  "description_zh": "高 DPR 60fps 原生 Canvas 2D 驱动的 296px 温润白瓷底部导航栏（深色模式哑光暖炭黑 #1D1D20），内置首页 / 发现 / 消息 / 收藏 / 我的 5 枚统一克制线性图标。顶部随选中项实时挖出与 42px 独立薄荷翡翠绿浮钮（#22A86B，带内高光与自然接触投影）同心贴合的液态弧形凹槽；点按或横拖切换时，旧凹口先平滑抹平、新凹口错峰 42ms 下沉让位、浮钮沿弹簧弧线跃起落定，两侧相邻图标同步轻柔让位再回正，支持连续快点零跳帧衔接、再次点击轻按回弹与默认静音 Web Audio 合成微音。",
+  "tags": [
+    "navigation",
+    "bottom-nav",
+    "concave",
+    "notch",
+    "island",
+    "canvas",
+    "spring",
+    "morph",
+    "ceramic",
+    "audio"
+  ],
+  "params": [
+    {
+      "name": "active",
+      "label": "Active tab (0-4)",
+      "label_en": "Active tab (0-4)",
+      "label_zh": "激活入口 (0-4)",
+      "type": "select",
+      "options": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "default": "0"
+    },
+    {
+      "name": "accent",
+      "label": "Orb accent",
+      "label_en": "Orb accent",
+      "label_zh": "浮钮强调色",
+      "type": "select",
+      "options": [
+        "mint",
+        "amber",
+        "ink",
+        "cobalt"
+      ],
+      "default": "mint"
+    },
+    {
+      "name": "notch-depth",
+      "label": "Notch depth",
+      "label_en": "Notch depth",
+      "label_zh": "凹槽深度",
+      "type": "select",
+      "options": [
+        "deep",
+        "subtle"
+      ],
+      "default": "deep"
+    },
+    {
+      "name": "sound",
+      "label": "Liquid click audio",
+      "label_en": "Liquid click audio",
+      "label_zh": "合成微音效",
+      "type": "boolean",
+      "default": false
+    }
+  ],
+  "prompt": "Integrate the <pg-concave-notch-island-nav> Web Component from Penglet for a high-DPR 60fps Canvas 2D ceramic bottom navigation bar (296px wide, #FFFFFF light / #1D1D20 matte charcoal dark) with 5 universal destinations (Home, Explore, Messages, Saved, Profile). Dynamically carves a real-time tangent circular concave cutout along the bar's top rim cradling a 42px elevated mint-emerald (#22A86B) floating orb with specular crescent and soft contact shadow. Features staggered 42ms notch choreography, parabolic orb flight with gentle overshoot, adjacent-icon lateral nudge, horizontal drag scrubbing, re-tap cushioned press feedback, keyboard navigation, and muted-by-default Web Audio liquid clicks. Configure active (0-4), accent (mint/amber/ink/cobalt), notch-depth (deep/subtle), and sound, and listen to pg-notch-nav-change and pg-notch-nav-tap events.",
+  "prompt_sections": {
+    "en": {
+      "goal": "Elevate mobile bottom navigation into living ceramic geometry where the bar's top edge carves a real-time liquid concave cutout beneath an independent floating orb that arcs gracefully between five classic destinations.",
+      "layout": "Borderless stage centering a 316x104px high-DPR Canvas housing a 296x58px matte ceramic bar (22px radius, #FFFFFF -> #FAF9F6 light / #202024 -> #19191C dark, 1px hairline border, diffused drop shadow) with 32px upper headroom for the 42px elevated orb (mint #22A86B, amber #E27428, ink #1B1C1F, or cobalt #3B6EF5) and 5 uniform-stroke destinations (Home, Explore, Messages, Saved, Profile) backed by an accessible role='tablist' keyboard/pointer hit overlay.",
+      "states": "Defaults to active=0 (Home), accent=mint, notch-depth=deep (27px cutout vs 22px subtle), and sound muted; tapping any slot launches the orb smoothly from its live position with zero jump on rapid clicks; re-tapping the active slot triggers a cushioned downward press bounce; dragging horizontally continuously glides the cutout and orb across all 5 slots; supports ArrowLeft/ArrowRight/Home/End keyboard navigation.",
+      "motion": "60fps requestAnimationFrame solves coupled per-slot concave springs (0ms old-notch flatten k=320/c=26; 42ms staggered new-notch carve k=270/c=20 with subtle overshoot), orb flight springs (kx=250/cx=21, ky=290/cy=20 with velocity-scaled parabolic lift and 150ms icon cross-fade), and neighboring-icon lateral nudge springs (k=220/c=17); optional Web Audio emits 55-85ms pitch-stepped sine liquid clicks (490-690Hz); honors prefers-reduced-motion cleanly."
+    },
+    "zh": {
+      "goal": "以 2026 级原生 Canvas 2D 几何变形打造凹槽浮岛底栏：白瓷底座顶部随选中项实时挖出与 42px 独立浮钮同心贴合的液态弧形凹槽，在五大高频入口间轻盈跃迁。",
+      "layout": "无外框舞台居中呈现 316×104px 高 DPR Canvas，主体为 296×58px 温润白瓷圆角底座（22px radius，浅色 #FFFFFF→#FAF9F6、深色哑光暖炭黑 #202024→#19191C，1px 柔细描边与底部弥散阴影），顶部预留 32px 浮起空间托举 42px 独立薄荷翡翠绿浮钮（#22A86B，带微弧高光与接触投影），内置首页 / 发现 / 消息 / 收藏 / 我的 5 枚统一线宽图标与无障碍 tablist 交互层。",
+      "states": "默认停驻 active=0（首页）、accent=mint、notch-depth=deep（27px 深凹口 / 22px 轻凹口）、默认静音；支持点击切换、按住横拖实时挖槽扫览与键盘方向键巡航；再次点击当前入口仍有柔和下压回弹反馈，任意时刻高频连点均从当前物理坐标无缝衔接零跳帧。",
+      "motion": "60fps requestAnimationFrame 联立求解多槽位凹口弹簧（0ms 旧凹口 k=320/c=26 抹平，错峰 42ms 新凹口 k=270/c=20 下沉过冲回正）、浮钮抛物线跃起弹簧（kx=250、ky=290 + 150ms 图标交叉淡换）及两侧相邻图标轻柔侧移让位弹簧（k=220/c=17）；开启音效后发出 55–85ms 柔和 Web Audio 液态微音（490–690Hz）；prefers-reduced-motion 下瞬时切态。"
+    }
+  },
+  "use_cases": {
+    "en": [
+      "Flagship iOS and Android consumer app bottom navigation bars with tactile spatial hierarchy",
+      "Editorial mobile web PWAs showcasing hardware-grade Canvas 2D geometry morphing",
+      "Interactive motion design references demonstrating staggered spring choreography"
+    ],
+    "zh": [
+      "追求高级白瓷质感与液态几何形变手感的移动端 C 端 App 底部主导航栏",
+      "强调轻盈空间层级与物理反馈的移动端 PWA 与跨端应用底栏",
+      "展示高 DPR Canvas 2D 实时贝塞尔/圆弧相切凹槽与错峰弹簧动效的标杆组件"
+    ]
+  }
+}

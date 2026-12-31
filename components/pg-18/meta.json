@@ -1,0 +1,101 @@
+{
+  "id": "pg-18",
+  "name": "Multi-Agent Handoff",
+  "name_en": "Multi-Agent Handoff",
+  "name_zh": "多 Agent 协作交接条",
+  "slug": "multi-agent-handoff",
+  "category": "Data",
+  "category_en": "Data",
+  "category_zh": "数据进度",
+  "categories": [
+    "data"
+  ],
+  "platforms": [
+    "web"
+  ],
+  "description": "Tactile hardware signal-rail relay of three frosted-ceramic / anodized nodes (Researcher, Coder, Reviewer) with kinetic amber light packets, spring-elastic hover lift, and a live status console.",
+  "description_en": "Tactile hardware signal-rail relay of three frosted-ceramic / anodized nodes (Researcher, Coder, Reviewer) with kinetic amber light packets, spring-elastic hover lift, and a live status console.",
+  "description_zh": "悬浮于微点阵展台的硬件信号轨多 Agent 交接条（Researcher → Coder → Reviewer），含暖琥珀信号光脉冲、活跃旋转细光环、弹簧微抬悬停手感与实时状态控制台。",
+  "tags": [
+    "agents",
+    "handoff",
+    "multi-agent",
+    "micro",
+    "signal",
+    "hardware"
+  ],
+  "params": [
+    {
+      "name": "active-agent",
+      "label": "Active agent",
+      "label_en": "Active agent",
+      "label_zh": "当前活跃 Agent",
+      "type": "select",
+      "options": [
+        "Researcher",
+        "Coder",
+        "Reviewer"
+      ],
+      "default": "Coder"
+    },
+    {
+      "name": "auto-play",
+      "label": "Auto handoff demo",
+      "label_en": "Auto handoff demo",
+      "label_zh": "开启自动交接演示",
+      "type": "boolean",
+      "default": false
+    },
+    {
+      "name": "speed",
+      "label": "Signal flow speed",
+      "label_en": "Signal flow speed",
+      "label_zh": "信号流速度",
+      "type": "number",
+      "min": 0.5,
+      "max": 2,
+      "step": 0.1,
+      "default": 1
+    },
+    {
+      "name": "spacing",
+      "label": "Rail spacing",
+      "label_en": "Rail spacing",
+      "label_zh": "轨道间距",
+      "type": "select",
+      "options": [
+        "Compact",
+        "Balanced",
+        "Airy"
+      ],
+      "default": "Balanced"
+    }
+  ],
+  "prompt": "Integrate the <pg-multi-agent-handoff> Web Component from Penglet for tactile multi-agent orchestration (Researcher -> Coder -> Reviewer). Load component.js as an ES module with zero dependencies. Configure active-agent, auto-play, speed (0.5-2.0), and spacing (Compact/Balanced/Airy) attributes, call stepNext(), and listen to pg-agent-handoff events.",
+  "prompt_sections": {
+    "en": {
+      "goal": "Turn abstract multi-agent delegation into a legible, hardware-inspired signal relay where users feel the baton pass across specialists without reading verbose traces.",
+      "layout": "Three 50px circular hardware pucks (Researcher, Coder, Reviewer) floating directly on a micro-dotted neutral stage, joined by 3px recessed signal grooves above a compact ceramic/anodized status console with mini pulse bar and Next trigger.",
+      "states": "Completed nodes show an emerald corner LED and filled upstream rail; the active node illuminates a rotating warm-amber fine halo while kinetic light packets glide along the incoming groove; hovering or clicking any node lifts it elastically and updates the status capsule with action, progress, and monospace duration.",
+      "motion": "Spring-overshoot 320ms cubic-bezier(0.34, 1.56, 0.64, 1) hover elevation (-4px, scale(1.08)), 2.4s rotating active conic ring, kinetic rail bursts, and damped press at scale(0.94); honors prefers-reduced-motion."
+    },
+    "zh": {
+      "goal": "将抽象的多 Agent 分工交接转化为直观的硬件信号流体验，用户无需展开冗长日志即可直观感受接力进度与实时状态。",
+      "layout": "三个 50px 磨砂陶瓷/阳极氧化圆盘节点（Researcher、Coder、Reviewer）直接悬浮于微点阵展台，由 3px 凹槽信号轨连接，下方配紧凑状态控制台、脉冲进度条与 Next 交接触发键。",
+      "states": "已完成节点亮起翡翠绿微 LED 并点亮上游轨道；活跃节点外圈旋转暖琥珀细光环且光脉冲沿轨滑行；悬停或点击任意节点带弹性微抬并即时切换下方动作描述、迷你进度条与等宽耗时。",
+      "motion": "悬停采用 320ms 物理弹簧曲线（-4px、scale(1.08)），活跃外环 2.4s 匀速流转，交接时触发信号光脉冲，按压具 scale(0.94) 下沉阻尼并完整适配 prefers-reduced-motion。"
+    }
+  },
+  "use_cases": {
+    "en": [
+      "Live orchestration header inside multi-agent coding studios (Researcher -> Coder -> Reviewer)",
+      "Interactive subagent handoff strip embedded above streamed assistant replies",
+      "Compact workflow monitor letting operators inspect per-agent status and latency on hover"
+    ],
+    "zh": [
+      "多 Agent 编程工作台顶部的实时分工交接信号条（Researcher → Coder → Reviewer）",
+      "流式回答上方展示子 Agent 接力进度的可交互微组件",
+      "悬停即可查看各角色状态、进度与耗时的轻量级协作监控条"
+    ]
+  }
+}

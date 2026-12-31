@@ -1,0 +1,106 @@
+{
+  "id": "pg-57",
+  "name": "Product Variant Swatch Bar",
+  "name_en": "Product Variant Swatch Bar",
+  "name_zh": "材质色卡与磁吸尺码器",
+  "slug": "product-variant-swatch-bar",
+  "category": "Toggles",
+  "category_en": "Toggles",
+  "category_zh": "开关滑块",
+  "categories": [
+    "controls"
+  ],
+  "platforms": [
+    "app"
+  ],
+  "description": "Apple Store-inspired two-tier product selector combining 4 sculpted 26px material spheres with spring focus rings, live stock pulse, a 300ms magnetic sliding size rail, and damped sold-out shake feedback.",
+  "description_en": "Apple Store-inspired two-tier product selector combining 4 sculpted 26px material spheres with spring focus rings, live stock pulse, a 300ms magnetic sliding size rail, and damped sold-out shake feedback.",
+  "description_zh": "对标 Apple Store 精工审美的双层无外框商品规格选择器：上层排布材质名垂直微滚、实时库存呼吸绿点与 4 枚 26px 立体材质球形色卡（暖陶橙 / 曜石炭 / 陶瓷白 / 钛金属灰，带 2px 弹性聚焦环）；下层为 XS–XL 磁吸滑动尺码条，支持按色卡映射售罄尺码并在误点时轻颤提示 Restocking soon。",
+  "tags": [
+    "ecommerce",
+    "swatch",
+    "variant",
+    "size-picker",
+    "color",
+    "magnetic",
+    "spring",
+    "apple-store"
+  ],
+  "params": [
+    {
+      "name": "finish",
+      "label": "Material finish",
+      "label_en": "Material finish",
+      "label_zh": "材质色卡",
+      "type": "select",
+      "options": [
+        "terracotta",
+        "obsidian",
+        "ceramic",
+        "titanium"
+      ],
+      "default": "terracotta"
+    },
+    {
+      "name": "size",
+      "label": "Selected size",
+      "label_en": "Selected size",
+      "label_zh": "当前尺码",
+      "type": "select",
+      "options": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "default": "M"
+    },
+    {
+      "name": "sold-out-demo",
+      "label": "Show sold-out size",
+      "label_en": "Show sold-out size",
+      "label_zh": "展示售罄尺码",
+      "type": "boolean",
+      "default": true
+    },
+    {
+      "name": "density",
+      "label": "Layout density",
+      "label_en": "Layout density",
+      "label_zh": "布局密度",
+      "type": "select",
+      "options": [
+        "compact",
+        "standard"
+      ],
+      "default": "standard"
+    }
+  ],
+  "prompt": "Integrate the <pg-product-variant-swatch-bar> Web Component from Penglet for an Apple Store-grade finish swatch and magnetic sliding size selector with per-finish sold-out availability feedback. Load component.js as an ES module with zero dependencies. Configure finish (terracotta/obsidian/ceramic/titanium), size (XS/S/M/L), sold-out-demo, and density (compact/standard) attributes, and listen to pg-variant-change and pg-variant-soldout events.",
+  "prompt_sections": {
+    "en": {
+      "goal": "Elevate e-commerce color and size picking into a quiet, tactile hardware interaction with realistic spherical finish swatches, fluid magnetic sliding selection, and clear non-intrusive out-of-stock cues.",
+      "layout": "Borderless two-tier 292px layout (266px compact): top row pairs a vertical-rolling finish name and breathing emerald In stock indicator on the left with four 26px 3D spherical swatches (Terracotta #FD6D20, Obsidian #1E1D1B, Ceramic #ECE9E2, Titanium #8C8A85) on the right; bottom tier renders a recessed 5-slot XS/S/M/L/XL segmented track backed by a high-contrast sliding magnetic pill.",
+      "states": "Selecting a finish snaps the 2px outer focus ring onto the chosen sphere, rolls the finish title vertically, and updates per-finish sold-out availability (marked with muted opacity and a fine diagonal slash); tapping an available size glides the magnetic thumb smoothly underneath; tapping a sold-out size triggers a horizontal shake and briefly swaps the status line to Restocking soon for 1.6s.",
+      "motion": "220ms cubic-bezier(0.34, 1.48, 0.64, 1) elastic focus-ring scale transition, 170ms cubic-bezier(0.22, 1, 0.36, 1) vertical finish-name roll, 300ms cubic-bezier(0.34, 1.34, 0.64, 1) magnetic size-thumb spring glide, 260ms damped horizontal shake on sold-out click with 1600ms status recovery, 2400ms emerald stock dot breathing, and full prefers-reduced-motion compliance."
+    },
+    "zh": {
+      "goal": "打造媲美 Apple Store 买手页的精工材质色卡与尺码选择器，以立体球形色卡、磁吸滑块与克制的售罄微反馈取代传统生硬的边框按钮。",
+      "layout": "无冗余外框的双层紧凑结构（标准 292px / 紧凑 266px）：上层左侧为材质名垂直滚窗与呼吸绿点库存标，右侧排布 4 枚 26px 立体球形材质色卡（暖陶橙、曜石炭、陶瓷白、钛金属灰）；下层为内置高对比磁吸滑块的 5 格 XS/S/M/L/XL 分段轨道。",
+      "states": "点击不同色卡时 2px 弹性聚焦环套入目标球体、材质名垂直微滚切换，并按色卡映射对应的售罄尺码（低透明度 + 精致斜线划痕）；点击可用尺码驱动底层磁吸滑块丝滑跟随；误点售罄尺码触发轻微水平摇头并在顶部短暂提示 Restocking soon（1.6s 后恢复）。",
+      "motion": "色卡聚焦环 220ms cubic-bezier(0.34, 1.48, 0.64, 1) 弹性缩放，材质名 170ms 垂直微滚，尺码磁吸滑块 300ms cubic-bezier(0.34, 1.34, 0.64, 1) 弹簧位移，售罄摇头阻尼 260ms 配 1600ms 状态回落，库存绿点 2400ms 呼吸，完整遵循 prefers-reduced-motion。"
+    }
+  },
+  "use_cases": {
+    "en": [
+      "Apparel, footwear, and consumer hardware product pages combining finish swatches and size pickers",
+      "Quick-view e-commerce drawers needing real-time stock status and tactile sold-out feedback",
+      "Design-led configurators pairing tactile material spheres with compact segmented options"
+    ],
+    "zh": [
+      "消费电子、服饰与工业设计单品详情页的材质配色与尺码二合一选择器",
+      "支持按颜色联动库存与售罄轻提示的电商快捷加购浮层",
+      "追求 Apple Store 级精致微交互的产品配置器与规格切换组件"
+    ]
+  }
+}

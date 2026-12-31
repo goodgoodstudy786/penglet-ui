@@ -1,0 +1,84 @@
+{
+  "id": "pg-129",
+  "name": "Multimodal AI Prompt Capsule",
+  "name_en": "Multimodal AI Prompt Capsule",
+  "name_zh": "多模态 AI 胶囊指令框",
+  "slug": "multimodal-ai-prompt-capsule",
+  "category": "Forms",
+  "category_en": "Forms",
+  "category_zh": "表单输入",
+  "categories": [
+    "forms"
+  ],
+  "platforms": [
+    "web",
+    "app"
+  ],
+  "description": "Floating double-layer porcelain white (obsidian #16171B in dark mode) multimodal AI prompt capsule (312px) with mode-reactive 1px border shimmer. Features a top context attachment bar (design-spec.pdf, hero-v2.png) with spring-collapse dismissal and one-click + Attach restore, live text input with quick-fill spark that morphs into a high-DPR Canvas 2D indigo-cyan fluid voice waveform in Voice Mode, a 3-mode spring-gliding selector (Fast #10B981, Think #4F46E5, Search #0EA5E9), and a launch-animated Send button triggering a 2s breathing Generating response state.",
+  "description_en": "Floating double-layer porcelain white (obsidian #16171B in dark mode) multimodal AI prompt capsule (312px) with mode-reactive 1px border shimmer. Features a top context attachment bar (design-spec.pdf, hero-v2.png) with spring-collapse dismissal and one-click + Attach restore, live text input with quick-fill spark that morphs into a high-DPR Canvas 2D indigo-cyan fluid voice waveform in Voice Mode, a 3-mode spring-gliding selector (Fast #10B981, Think #4F46E5, Search #0EA5E9), and a launch-animated Send button triggering a 2s breathing Generating response state.",
+  "description_zh": "悬浮双层瓷白（暗色模式磨砂黑曜石 #16171B）多模态 AI 胶囊指令框（312px），外圈自带 1px 模式感应高光描边与柔和弥散底影。顶部排布 design-spec.pdf 与 hero-v2.png 微型附件胶囊（支持弹簧收起删除与 + Attach 一键恢复）；中部支持真实文字输入与快捷填充，切换语音态时丝滑形变为高 DPR Canvas 2D 靛蓝-青色多轨流体声波带；底部集成 Fast（翡翠绿）/ Think（电光靛 #4F46E5）/ Search（天青蓝 #0EA5E9）三档弹簧滑块与纸飞机起飞发送动效，触发 2 秒流式呼吸生成态。",
+  "tags": [
+    "forms",
+    "ai",
+    "input",
+    "prompt",
+    "voice",
+    "语音",
+    "输入框",
+    "multimodal",
+    "capsule"
+  ],
+  "params": [
+    {
+      "name": "mode",
+      "label": "Reasoning mode",
+      "label_en": "Reasoning mode",
+      "label_zh": "默认模式",
+      "type": "select",
+      "options": [
+        "fast",
+        "think",
+        "search"
+      ],
+      "default": "think"
+    },
+    {
+      "name": "glow",
+      "label": "Border glow (%)",
+      "label_en": "Border glow (%)",
+      "label_zh": "流光边框强度",
+      "type": "number",
+      "min": 0,
+      "max": 100,
+      "step": 5,
+      "default": 65
+    }
+  ],
+  "prompt": "Integrate the <pg-multimodal-ai-prompt-capsule> Web Component from Peng Let for a double-layer porcelain/obsidian (#16171B) multimodal AI prompt bar (312px) with mode-reactive border illumination. Includes spring-dismissible file attachment chips (design-spec.pdf, hero-v2.png) with + Attach recovery, live prompt input that morphs into a high-DPR Canvas 2D indigo-cyan fluid voice waveform on mic toggle, a 3-mode spring-thumb selector (Fast #10B981, Think #4F46E5, Search #0EA5E9), and a launch-animated Send action displaying a 2s streaming Generating response indicator. Configure mode and glow (0–100), and listen for pg-mode-change, pg-voice-toggle, and pg-prompt-send events.",
+  "prompt_sections": {
+    "en": {
+      "goal": "Craft a flagship 2026 multimodal AI composer that unites file context chips, live fluid voice waves, reasoning mode switching, and expressive send feedback in one restrained double-layer capsule.",
+      "layout": "312px 24px-radius mode-reactive outer bezel framing a porcelain/obsidian inner composer: top 26px context attachment strip, middle 38px input/voice-waveform well with inline spark quick-fill, collapsible streaming status bar, and bottom toolbar pairing a 3-slot segmented pill with circular mic and mode-tinted Send buttons.",
+      "states": "Defaults to Think (#4F46E5) with two active attachment chips; dismissing chips collapses them smoothly until + Attach appears; toggling mic swaps the input for live indigo-cyan acoustic ribbons and timer; switching Fast/Think/Search updates border glow and Send accent in unison; sending launches the paper-plane icon and reveals a 2000ms breathing Generating response bar.",
+      "motion": "Mode thumb glides over 280ms cubic-bezier(0.34, 1.38, 0.64, 1); chips collapse over 240ms cubic-bezier(0.32, 1.15, 0.36, 1); Send plane fires diagonally across 640ms while the streaming bar expands over 260ms; voice Canvas renders 3 enveloped sine ribbons at 60fps with DPR Math.max(devicePixelRatio, 2); honors prefers-reduced-motion."
+    },
+    "zh": {
+      "goal": "打造兼具文件上下文、实时流体语音波、多模式推理切换与纸飞机发送反馈的 2026 旗舰多模态 AI 胶囊指令框。",
+      "layout": "312px、24px 圆角模式感应流光外框包裹瓷白/黑曜石 #16171B 胶囊主体：顶部 26px 附件条、中部 38px 输入与声波双态槽、可展开流式生成状态条，底部左侧三档弹簧模式胶囊与右侧语音/发送圆形按钮。",
+      "states": "默认 Think 模式（电光靛 #4F46E5）并展示两枚精致附件胶囊；点击 × 弹性收起，清空后自动出现 + Attach 恢复；切换麦克风形变为靛青流体声波与计时器；切换 Fast/Think/Search 同步联动外框微光与发送主色；点击发送触发纸飞机起飞与 2000ms 流式呼吸态后自动复原。",
+      "motion": "模式滑块 280ms cubic-bezier(0.34, 1.38, 0.64, 1) 弹性滑动；附件芯片 240ms 平滑收起；发送图标 640ms 斜向起飞循环，生成状态条 260ms 弹性展开；语音态 60fps 高 DPR Canvas 实时渲染 3 条包络流体声波；完整适配 prefers-reduced-motion。"
+    }
+  },
+  "use_cases": {
+    "en": [
+      "AI copilot bars, agentic coding chat composers, and multimodal search boxes",
+      "Document Q&A workspaces supporting PDF/image context chips and voice dictation",
+      "SaaS command hubs combining Fast, Reasoning, and Web Search modes"
+    ],
+    "zh": [
+      "AI 副驾驶对话栏、Agent 编程输入框与多模态搜索指令栏",
+      "支持 PDF/图片上下文附件与实时语音听写的文档问答工作台",
+      "集成极速、深度思考与联网搜索三档模式的 SaaS 智能入口"
+    ]
+  }
+}

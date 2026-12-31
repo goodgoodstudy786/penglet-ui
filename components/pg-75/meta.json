@@ -1,0 +1,97 @@
+{
+  "id": "pg-75",
+  "name": "Sliding Toolbar Tooltip",
+  "name_en": "Sliding Toolbar Tooltip",
+  "name_zh": "磁吸跟随工具栏提示气泡",
+  "slug": "sliding-toolbar-tooltip",
+  "category": "Feedback",
+  "category_en": "Feedback",
+  "category_zh": "弹窗反馈",
+  "categories": [
+    "feedback"
+  ],
+  "platforms": [
+    "web"
+  ],
+  "description": "Borderless 48px 5-action ceramic toolbar with a 200ms magnetic pill highlight and a single shared zero-flicker Tooltip that glides horizontally with 240ms spring inertia, adaptive width interpolation, and monospace shortcut badges.",
+  "description_en": "Borderless 48px 5-action ceramic toolbar with a 200ms magnetic pill highlight and a single shared zero-flicker Tooltip that glides horizontally with 240ms spring inertia, adaptive width interpolation, and monospace shortcut badges.",
+  "description_zh": "无外框悬浮的 48px 五键精工陶瓷工具栏（Search / Filter / Share / Export / Settings）配单一磁吸跟随 Tooltip：指针滑过或点击各图标时，底层高亮块 200ms 弹簧跟随，上方气泡不闪烁重建而是带着 240ms 弹簧惯性水平滑向新图标正上方，宽度自适应伸缩并伴 140ms 文案与快捷键切换。",
+  "tags": [
+    "tooltip",
+    "toolbar",
+    "magnetic",
+    "sliding",
+    "shortcut",
+    "icons",
+    "editor",
+    "tools"
+  ],
+  "params": [
+    {
+      "name": "active",
+      "label": "Active tool",
+      "label_en": "Active tool",
+      "label_zh": "当前高亮图标",
+      "type": "number",
+      "min": 0,
+      "max": 4,
+      "step": 1,
+      "default": 1
+    },
+    {
+      "name": "placement",
+      "label": "Tooltip side",
+      "label_en": "Tooltip side",
+      "label_zh": "气泡位置",
+      "type": "select",
+      "options": [
+        "top",
+        "bottom"
+      ],
+      "default": "top"
+    },
+    {
+      "name": "show-shortcut",
+      "label": "Shortcut badge",
+      "label_en": "Shortcut badge",
+      "label_zh": "显示快捷键",
+      "type": "boolean",
+      "default": true
+    },
+    {
+      "name": "always-open",
+      "label": "Keep open",
+      "label_en": "Keep open",
+      "label_zh": "默认常显气泡",
+      "type": "boolean",
+      "default": true
+    }
+  ],
+  "prompt": "Integrate the <pg-sliding-toolbar-tooltip> Web Component from Penglet for a borderless 48px 5-button ceramic toolbar paired with a single shared sliding tooltip that glides horizontally across icons with adaptive width and shortcut keycaps. Load component.js as an ES module with zero dependencies. Configure active (0-4), placement (top/bottom), show-shortcut, and always-open, and listen to pg-toolbar-select events.",
+  "prompt_sections": {
+    "en": {
+      "goal": "Eliminate jarring tooltip blink-and-respawn across dense icon toolbars by gliding a single shared tooltip with elastic horizontal inertia and adaptive width.",
+      "layout": "Borderless stage centering a 228x48px rounded ceramic/charcoal toolbar housing 5 minimal linear SVG buttons (Search ⌘K, Filter F, Share S, Export E, Settings ,) over a 40x36px sliding highlight pill, paired with a high-contrast 30px tooltip bubble (label + monospace keycap + centered caret) above or below the active icon.",
+      "states": "Defaults to index 1 (Filter F) with the tooltip parked directly overhead; sweeping the mouse across buttons or tapping on touch shifts both the inner highlight pill and overhead tooltip continuously without unmount/remount flicker; when always-open is off, the bubble hides softly until hover or keyboard focus.",
+      "motion": "Inner toolbar highlight tracks at 44px pitch in 200ms cubic-bezier(0.34, 1.38, 0.64, 1); shared tooltip glides along translate3d in 240ms cubic-bezier(0.34, 1.38, 0.64, 1) while interpolating exact layout width in 200ms cubic-bezier(0.22, 1, 0.36, 1) and cross-fading text/keycap in 140ms translateY(2px -> 0); fast pointer sweeps interrupt seamlessly with full prefers-reduced-motion degradation."
+    },
+    "zh": {
+      "goal": "解决多图标工具栏提示气泡频繁闪烁重建的割裂感，以单一共享磁吸滑移 Tooltip 实现流畅连贯的悬浮阅读体验。",
+      "layout": "直接悬浮于展台的 228×48px 圆角陶瓷 / 暖炭工具栏，内置 5 枚极简线性图标键（Search ⌘K / Filter F / Share S / Export E / Settings ,）与 40×36px 底层磁吸高亮块；正上方或正下方配高对比 30px 提示气泡（文案 + 等宽快捷键徽标 + 居中指向三角）。",
+      "states": "默认停驻第 1 项（Filter F）并常显提示气泡；鼠标在 5 个图标间连续滑动或移动端逐个点击时，底层高亮块与气泡同步平滑跟随；关闭 always-open 时气泡仅在悬停或键盘聚焦期间轻柔显现。",
+      "motion": "工具栏高亮块按 44px 步距以 200ms cubic-bezier(0.34, 1.38, 0.64, 1) 磁吸跟随；共享 Tooltip 以 240ms cubic-bezier(0.34, 1.38, 0.64, 1) 沿 translate3d 惯性滑移并同步在 200ms 内自适应伸缩宽度，内部文字与快捷键做 140ms 轻柔交错切换，高频扫过无缝打断并完整支持 prefers-reduced-motion。"
+    }
+  },
+  "use_cases": {
+    "en": [
+      "SaaS canvas editors, rich-text floating bars, and image toolbars",
+      "Dashboard action pills with discoverable keyboard shortcuts",
+      "Compact mobile and desktop quick-tool docks requiring zero-flicker hints"
+    ],
+    "zh": [
+      "SaaS 文档编辑器、设计画布底部与顶部悬浮操作工具栏",
+      "需要清晰提示快捷键的仪表盘快捷操作胶囊条",
+      "桌面端与移动端高频图标按钮组的无闪烁跟随提示控件"
+    ]
+  }
+}

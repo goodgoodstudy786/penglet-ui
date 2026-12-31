@@ -1,0 +1,86 @@
+{
+  "id": "pg-121",
+  "name": "3D Field Passport",
+  "name_en": "3D Field Passport",
+  "name_zh": "3D 烫金护照与互动盖章卡",
+  "slug": "3d-field-passport",
+  "category": "Cards",
+  "category_en": "Cards",
+  "category_zh": "卡片",
+  "categories": [
+    "cards"
+  ],
+  "platforms": [
+    "web",
+    "app"
+  ],
+  "description": "Tactile 176x232px 3D royal navy-blue (#1B365D) leather passport embossed with a champagne-gold (#E5C17B) meridian globe emblem, PASSPORT · PENG LET foil lettering, layered linen paper edge thickness, and a peeking warm-white × coral-red (#F43F5E) physical boarding pass (TYO → SFO). Click the cover for a real 3D spine-hinged rotateY(-150deg) flip revealing watermarked ivory pages, click or drag the boarding pass with damped spring physics to reveal SEAT 1A · GATE 12, and tap anywhere on the inner page to thump authentic porous-ink TOKYO / PARIS / NEW YORK / APPROVED entry stamps.",
+  "description_en": "Tactile 176x232px 3D royal navy-blue (#1B365D) leather passport embossed with a champagne-gold (#E5C17B) meridian globe emblem, PASSPORT · PENG LET foil lettering, layered linen paper edge thickness, and a peeking warm-white × coral-red (#F43F5E) physical boarding pass (TYO → SFO). Click the cover for a real 3D spine-hinged rotateY(-150deg) flip revealing watermarked ivory pages, click or drag the boarding pass with damped spring physics to reveal SEAT 1A · GATE 12, and tap anywhere on the inner page to thump authentic porous-ink TOKYO / PARIS / NEW YORK / APPROVED entry stamps.",
+  "description_zh": "精致 176×232px 3D 皇家深海蓝 #1B365D 皮革质感护照本，封面压印香槟金 #E5C17B 极简地球经纬徽章与 PASSPORT · PENG LET 烫金字，右侧可见多层纸张书页厚度，并探出一截暖白 × 珊瑚红 #F43F5E 实体登机牌（TYO → SFO）。点击封面沿左侧书脊执行真实 3D 翻页打开（rotateY(-150deg)）露出暖米白双页水印内页；点击或横向抽拉登机牌带弹簧阻尼顺滑展示 SEAT 1A · GATE 12；翻开后点击内页任意处立刻以随机倾角盖上带真实油墨颗粒感的 TOKYO / PARIS / NEW YORK / APPROVED 纪念章，右上角极简 Close 一键合上。",
+  "tags": [
+    "cards",
+    "passport",
+    "3d",
+    "foil",
+    "boarding-pass",
+    "stamp",
+    "travel",
+    "canvas",
+    "spring"
+  ],
+  "params": [
+    {
+      "name": "open",
+      "label": "Open passport",
+      "label_en": "Open passport",
+      "label_zh": "翻开护照内页",
+      "type": "boolean",
+      "default": false
+    },
+    {
+      "name": "boarding-pass",
+      "label": "Pull boarding pass",
+      "label_en": "Pull boarding pass",
+      "label_zh": "抽出登机牌",
+      "type": "boolean",
+      "default": false
+    },
+    {
+      "name": "stamp",
+      "label": "Apply entry stamp",
+      "label_en": "Apply entry stamp",
+      "label_zh": "盖一枚入境章",
+      "type": "action",
+      "action": "stampNow",
+      "button_en": "Stamp page",
+      "button_zh": "盖入境章"
+    }
+  ],
+  "prompt": "Integrate the <pg-3d-field-passport> Web Component from Peng Let for a tactile 176x232px 3D royal deep-blue (#1B365D) leather passport with champagne-gold (#E5C17B) foil globe embossing, stacked paper page thickness, and a warm-white × coral-red (#F43F5E) pullable boarding pass (TYO → SFO, SEAT 1A · GATE 12). Clicking the cover performs a 3D spine-hinged rotateY(-150deg) page turn onto cream watermarked inner pages where clicking anywhere stamps high-DPR porous-ink TOKYO / PARIS / NEW YORK / APPROVED visa marks with bounce feedback. Configure open and boarding-pass, invoke stampNow() or reset(), and listen for pg-passport-toggle, pg-boarding-pass-toggle, and pg-passport-stamp events.",
+  "prompt_sections": {
+    "en": {
+      "goal": "Craft a collectible physical travel passport card that pairs royal navy leather gold-foil embossing with three distinct tactile micro-interactions: 3D spine opening, spring-pulled boarding pass, and porous-ink visa stamping.",
+      "layout": "356x254px perspective(1250px) stage centering a 176x232px deep-blue (#1B365D) stitched leather cover with a champagne-gold (#E5C17B) meridian emblem, layered right-edge paper thickness, and a warm-white × coral-red (#F43F5E) boarding pass peeking at right; opening shifts the spine cleanly to reveal dual ivory watermarked pages and a top-right Close pill.",
+      "states": "Closed resting state highlights the embossed leather cover and peeking TYO → SFO boarding pass; dragging or clicking the pass slides it out via spring damping to expose SEAT 1A · GATE 12; clicking the cover flips to rotateY(-150deg) enabling direct inner-page ink stamping (cycling TOKYO blue, PARIS red, NEW YORK forest green, APPROVED navy) and live stamp count on the left identity page.",
+      "motion": "Cover hinge rotates over 700ms cubic-bezier(0.26, 0.94, 0.34, 1) while the spread glides into frame over 680ms; boarding pass settles via damped harmonic spring (k=260, c=18.5); each high-DPR Canvas ink stamp hits with a 230ms scale(1.32) → scale(0.94) → scale(1) thump and micro page recoil; zoom-safe click coordinates and honors prefers-reduced-motion."
+    },
+    "zh": {
+      "goal": "打造一件兼具收藏级工艺与三重实体交互的 3D 烫金护照卡：左侧书脊 3D 翻页、阻尼弹簧抽拉登机牌，以及内页高 DPR 油墨颗粒感互动盖章。",
+      "layout": "356×254px perspective(1250px) 舞台居中呈现 176×232px 皇家深海蓝 #1B365D 压线皮革护照本，封面压印香槟金 #E5C17B 经纬地球徽章与烫金字，右侧带多层纸张厚度感与暖白×珊瑚红 #F43F5E 探出登机牌；翻开后书脊平滑右移完整展示暖米白双页水印内页与右上角 Close 按钮。",
+      "states": "闭合静止态构图饱满、材质对比强烈；点击或拖动登机牌平滑抽出展示 SEAT 1A · GATE 12，再点收回；点击封面翻转至 rotateY(-150deg) 激活内页空白处点击盖章，按序以随机倾角盖出蓝/红/墨绿/深蓝 TOKYO / PARIS / NEW YORK / APPROVED 印章，左侧身份页同步累计印章枚数。",
+      "motion": "封面沿书脊以 700ms cubic-bezier(0.26, 0.94, 0.34, 1) 真实 3D 翻页，主体同步 680ms 居中补位；登机牌采用阻尼谐振弹簧（k=260, c=18.5）抽拉归位；每次盖章以 230ms scale(1.32) → scale(0.94) → scale(1) 轻弹压印并触发纸页微震；坐标兼容详情弹窗 CSS zoom，完整适配 prefers-reduced-motion。"
+    }
+  },
+  "use_cases": {
+    "en": [
+      "Travel booking confirmations, airline loyalty passes, and digital boarding cards",
+      "Conference attendee badges, gamified city-check-in collectibles, and milestone passports",
+      "Interactive brand storytelling cards for hospitality, lifestyle, and creator membership clubs"
+    ],
+    "zh": [
+      "机票行程确认卡、航空常旅客电子会员护照与互动登机牌",
+      "大会参会通行证、城市打卡集章活动与产品里程碑护照彩蛋",
+      "高端酒店、生活方式品牌与创作者俱乐部会员权益互动展示卡"
+    ]
+  }
+}

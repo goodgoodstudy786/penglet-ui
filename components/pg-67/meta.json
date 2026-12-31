@@ -1,0 +1,103 @@
+{
+  "id": "pg-67",
+  "name": "Spring Accordion",
+  "name_en": "Spring Accordion",
+  "name_zh": "弹簧手风琴折叠面板",
+  "slug": "spring-accordion",
+  "category": "Feedback",
+  "category_en": "Feedback",
+  "category_zh": "弹窗反馈",
+  "categories": [
+    "feedback"
+  ],
+  "platforms": [
+    "web"
+  ],
+  "description": "Crisp 284px ceramic accordion using zero-jitter CSS grid-template-rows (0fr -> 1fr) transitions, 240ms rotating + -> x or chevron indicators, optional separated floating-card elevation, and single/multi-expand modes.",
+  "description_en": "Crisp 284px ceramic accordion using zero-jitter CSS grid-template-rows (0fr -> 1fr) transitions, 240ms rotating + -> x or chevron indicators, optional separated floating-card elevation, and single/multi-expand modes.",
+  "description_zh": "284px 精工陶瓷三项手风琴面板：采用 CSS grid-template-rows（0fr → 1fr）配合 280ms 弹簧曲线实现零抖动丝滑展开/收起，正文同步 200ms 柔显上浮，右侧 + 图标 240ms 旋转 45° 变暖橙 ×（可切换 chevron），支持整体卡片与独立浮起两种模式。",
+  "tags": [
+    "accordion",
+    "collapse",
+    "faq",
+    "disclosure",
+    "spring",
+    "grid",
+    "micro"
+  ],
+  "params": [
+    {
+      "name": "open-index",
+      "label": "Open item",
+      "label_en": "Open item",
+      "label_zh": "默认展开项",
+      "type": "select",
+      "options": [
+        "0",
+        "1",
+        "2",
+        "none"
+      ],
+      "default": "0"
+    },
+    {
+      "name": "multiple",
+      "label": "Allow multiple",
+      "label_en": "Allow multiple",
+      "label_zh": "允许展开多项",
+      "type": "boolean",
+      "default": false
+    },
+    {
+      "name": "variant",
+      "label": "Layout variant",
+      "label_en": "Layout variant",
+      "label_zh": "卡片形态",
+      "type": "select",
+      "options": [
+        "card",
+        "separated"
+      ],
+      "default": "card"
+    },
+    {
+      "name": "icon",
+      "label": "Indicator icon",
+      "label_en": "Indicator icon",
+      "label_zh": "展开图标",
+      "type": "select",
+      "options": [
+        "plus",
+        "chevron"
+      ],
+      "default": "plus"
+    }
+  ],
+  "prompt": "Integrate the <pg-spring-accordion> Web Component from Penglet for a 284px ceramic accordion powered by grid-template-rows (0fr -> 1fr) spring transitions, 240ms + -> x or chevron rotation, card/separated variants, and single or multiple expansion. Load component.js as an ES module with zero dependencies. Configure open-index (0/1/2/none), multiple, variant (card/separated), and icon (plus/chevron), and listen to pg-accordion-toggle events.",
+  "prompt_sections": {
+    "en": {
+      "goal": "Elevate the everyday FAQ and disclosure accordion with zero-jitter CSS Grid height interpolation, warm ceramic craft, and crisp icon choreography.",
+      "layout": "Borderless stage centering a 284px container holding 3 concise rows (Zero dependencies?, Dark mode included?, Commercial license?) rendered either as a single 18px-radius ceramic/charcoal card with 1px hairline dividers or as 3 separated 14px floating cards, each pairing a clean title with a 20px circular + or chevron indicator on the right.",
+      "states": "Defaults to item 0 expanded so both collapsed and open structures are immediately legible; clicking or pressing Enter/Space on any row toggles it (auto-collapsing siblings unless multiple is enabled); in separated mode, open rows subtly elevate translateY(-1.5px) with warm-orange border accent and expanded vertical spacing.",
+      "motion": "Panel containers interpolate grid-template-rows from 0fr to 1fr in 280ms cubic-bezier(0.22, 1, 0.36, 1) with zero height snap; answer copy fades in with translateY(-4px -> 0) over 200ms cubic-bezier(0.22, 1, 0.36, 1); right-side + rotates 45deg into #FD6D20 × (or chevron flips 180deg) in 240ms cubic-bezier(0.34, 1.48, 0.64, 1); rapid clicks interrupt seamlessly with full prefers-reduced-motion fallback."
+    },
+    "zh": {
+      "goal": "将最常见的折叠手风琴打磨出 Apple / Linear 级陶瓷触感与零抖动物理展开体验，保持极致克制与高可读性。",
+      "layout": "展台居中呈现 284px 三项精炼折叠面板（Zero dependencies? / Dark mode included? / Commercial license?），支持整体 18px 圆角卡片（1px 柔细分隔线）与独立 14px 浮起卡片两种形态，右侧配 20px 圆形 + / chevron 指示器。",
+      "states": "默认展开第 0 项以清晰展现完整结构；点击或按 Enter / Space 切换展开状态（单选模式自动收起其余项，开启 multiple 支持多项并存）；separated 模式下展开项轻微浮起 translateY(-1.5px) 并拉开上下间距与暖橙描边。",
+      "motion": "面板高度采用 grid-template-rows: 0fr → 1fr 配合 280ms cubic-bezier(0.22, 1, 0.36, 1) 零抖动平滑展开，正文同步在 200ms 内完成淡入与 translateY(-4px → 0) 轻移；右侧 + 图标以 240ms cubic-bezier(0.34, 1.48, 0.64, 1) 旋转 45° 变为暖橙 #FD6D20 ×（chevron 翻转 180°），高频切换可平滑打断并完整支持 prefers-reduced-motion。"
+    }
+  },
+  "use_cases": {
+    "en": [
+      "Product landing page FAQs, pricing clarifications, and license details",
+      "Settings drawers, filter groups, and mobile checkout detail disclosures",
+      "Documentation callouts and compact SaaS sidebar property inspectors"
+    ],
+    "zh": [
+      "产品官网 FAQ、定价说明与授权条款的精工折叠展示",
+      "设置面板、筛选条件分组与移动端订单明细展开区",
+      "文档页轻量折叠说明与 SaaS 侧边栏属性检查器"
+    ]
+  }
+}

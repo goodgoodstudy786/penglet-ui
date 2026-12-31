@@ -1,0 +1,76 @@
+{
+  "id": "pg-10",
+  "name": "File Generation",
+  "name_en": "File Generation",
+  "name_zh": "文件生成进度",
+  "slug": "file-generation",
+  "category": "Data",
+  "category_en": "Data",
+  "category_zh": "数据进度",
+  "categories": [
+    "data"
+  ],
+  "platforms": [
+    "web"
+  ],
+  "description": "Artifact creation progress feed where generated files appear sequentially with sizes, progress fills, and one-click save confirmation.",
+  "description_en": "Artifact creation progress feed where generated files appear sequentially with sizes, progress fills, and one-click save confirmation.",
+  "description_zh": "按序展示 Agent 生成 report.pdf、chart.png 等文件的进度条、大小与完成后保存回执。",
+  "tags": [
+    "files",
+    "artifacts",
+    "generation",
+    "download"
+  ],
+  "params": [
+    {
+      "name": "file-count",
+      "label": "File count (2-5)",
+      "label_en": "File count (2-5)",
+      "label_zh": "文件数量 (2-5)",
+      "type": "number",
+      "min": 2,
+      "max": 5,
+      "step": 1,
+      "default": 3
+    },
+    {
+      "name": "speed",
+      "label": "Generation speed (ms)",
+      "label_en": "Generation speed (ms)",
+      "label_zh": "生成速度 (ms)",
+      "type": "number",
+      "min": 250,
+      "max": 1000,
+      "step": 50,
+      "default": 480
+    }
+  ],
+  "prompt": "Integrate the <pg-file-generation> Web Component from Penglet to display sequential file generation (report.pdf, chart.png, summary.md) with progress bars and simulated Download confirmation. Load component.js as an ES module with zero dependencies. Configure file-count (2-5) and speed (ms).",
+  "prompt_sections": {
+    "en": {
+      "goal": "Give users clear artifact-by-artifact visibility as an agent writes reports, charts, and summaries, ending with an obvious save action.",
+      "layout": "Sky-tinted light container hosting crisp white file rows, each pairing a file icon, filename, byte size, progress fill, and a Download pill upon completion.",
+      "states": "Starts idle with a Generate pill; clicking reveals files one by one from writing (animated sky progress bar) to ready (Download pill -> Saved confirmation), plus Regenerate.",
+      "motion": "180ms upward slide-in for newly appearing file rows and smooth width fill on progress bars, honoring prefers-reduced-motion."
+    },
+    "zh": {
+      "goal": "让用户直观看到 Agent 逐个生成报告、图表与摘要文件的进度，并在完成后立刻提供清晰的保存操作。",
+      "layout": "淡天蓝卡片内嵌白色文件条目，每行依次呈现文件类型图标、文件名、体积大小、进度条及完成后的 Download 按钮。",
+      "states": "初始态点击 Generate 开始逐个浮现文件，经历写入中（天蓝进度条推进）与就绪（点击 Download 显示 Saved 回执），支持随时重新生成。",
+      "motion": "新文件行以 180ms 轻柔上浮淡入，进度条平滑填充，完整响应 prefers-reduced-motion。"
+    }
+  },
+  "use_cases": {
+    "en": [
+      "Data analysis agents exporting PDF reports, PNG charts, and CSV datasets",
+      "Code generation workspaces streaming newly scaffolded project files",
+      "Slide deck or document assistants delivering downloadable bundles"
+    ],
+    "zh": [
+      "数据分析 Agent 导出 PDF 报告、PNG 图表与 CSV 明细表",
+      "代码生成助手按序输出新建脚手架文件与说明文档",
+      "演示文稿或文档助手打包生成可下载交付件"
+    ]
+  }
+}

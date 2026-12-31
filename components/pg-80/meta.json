@@ -1,0 +1,98 @@
+{
+  "id": "pg-80",
+  "name": "Luminous Pull-Cord Switch",
+  "name_en": "Luminous Pull-Cord Switch",
+  "name_zh": "浮光物理拉绳开关卡",
+  "slug": "luminous-pull-cord-switch",
+  "category": "Toggles",
+  "category_en": "Toggles",
+  "category_zh": "开关滑块",
+  "categories": [
+    "controls"
+  ],
+  "platforms": [
+    "app"
+  ],
+  "description": "Obsidian 264x248px optical glass card hosting a 60fps DPR-scaled HTML5 Canvas pull-cord lamp: a machined dark metallic socket casts a volumetric light cone filled with 16 rising glowing dust motes, while a Bézier glowing cord and 18px 3D glass bead deliver progressive pull resistance, short-pull damped pendulum rebound, 260ms threshold bloom, and optional dual-pulse Web Audio switch clicks.",
+  "description_en": "Obsidian 264x248px optical glass card hosting a 60fps DPR-scaled HTML5 Canvas pull-cord lamp: a machined dark metallic socket casts a volumetric light cone filled with 16 rising glowing dust motes, while a Bézier glowing cord and 18px 3D glass bead deliver progressive pull resistance, short-pull damped pendulum rebound, 260ms threshold bloom, and optional dual-pulse Web Audio switch clicks.",
+  "description_zh": "264×248px 深黑曜石圆角玻璃开关卡：全幅 60fps 高 DPR Canvas 绘制顶部微凸暗金属灯座、二次贝塞尔物理摆动发光拉绳与 18px 立体发光玻璃拉珠；默认点亮态投射圆锥形体积光束、16 颗缓慢漂浮光尘及四周温润环境溢光；下拉施加渐进弹性阻力，短拉回弹轻摆不切换，过阈值即触发 260ms 体积光绽放/收束与默认静音的双脉冲机械开关音效，亦支持直接轻点切换。",
+  "tags": [
+    "switch",
+    "pull-cord",
+    "lamp",
+    "volumetric",
+    "particles",
+    "physics",
+    "canvas",
+    "glass",
+    "audio",
+    "micro"
+  ],
+  "params": [
+    {
+      "name": "lit",
+      "label": "Ambient light",
+      "label_en": "Ambient light",
+      "label_zh": "开关灯状态",
+      "type": "boolean",
+      "default": true
+    },
+    {
+      "name": "hue",
+      "label": "Light hue",
+      "label_en": "Light hue",
+      "label_zh": "体积光色相",
+      "type": "select",
+      "options": [
+        "amber",
+        "cyan",
+        "violet",
+        "rose"
+      ],
+      "default": "amber"
+    },
+    {
+      "name": "dust",
+      "label": "Floating dust",
+      "label_en": "Floating dust",
+      "label_zh": "漂浮光尘",
+      "type": "boolean",
+      "default": true
+    },
+    {
+      "name": "sound",
+      "label": "Switch sound",
+      "label_en": "Switch sound",
+      "label_zh": "开关机械音",
+      "type": "boolean",
+      "default": false
+    }
+  ],
+  "prompt": "Integrate the <pg-luminous-pull-cord-switch> Web Component from Penglet for a 264x248px obsidian optical glass pull-cord switch rendered on a 60fps DPR HTML5 Canvas with a volumetric light cone, 16 rising glowing dust motes, quadratic Bézier cord physics, an 18px 3D glass bead with progressive elastic pull resistance, short-pull pendulum rebound, 260ms volumetric bloom/contract, tap-to-toggle support, and muted-by-default dual-pulse Web Audio switch clicks. Load component.js as an ES module with zero dependencies. Configure lit (default true), hue (amber/cyan/violet/rose), dust, and sound, and listen to pg-pull-cord-change events.",
+  "prompt_sections": {
+    "en": {
+      "goal": "Turn a binary ambient switch into a tactile physical pull-cord lamp card where progressive downward tension clicks across a threshold to ignite a volumetric light cone inside dark optical glass.",
+      "layout": "264x248px deep obsidian rounded glass card (#06060A, 26px radius, 1px directional specular rim, live internal Ambient Edge Bleed) backed by a full-bleed DPR Canvas: top centered dark metallic micro-convex lamp socket, hanging quadratic Bézier glowing cord, 18px 3D glass pull bead with upper-left specular reflection, top-right mute/unmute micro-button, and bottom status capsule (Ambient On) alternating with a subtle OFF caption (Pull cord to switch).",
+      "states": "Defaults to ON (lit true) in warm amber so the volumetric light cone and 16 rising dust motes illuminate immediately; pulling down stretches the cord against exponential resistance while expanding a threshold ring around the bead; short pulls below 26px rebound without toggling; crossing 26px toggles state immediately; quick taps on the bead or Space/Enter keys also toggle cleanly.",
+      "motion": "60fps requestAnimationFrame drives exponential pull resistance 50*(1-exp(-dy/50)), 2D damped spring-pendulum physics (vertical k=390/c=22, horizontal k=148/c=6.2 yielding 2 smooth pendulum swings on release), 260ms cubic ease-out volumetric light bloom/collapse, and gently drifting lighter-composited dust motes; crossing threshold fires a 22ms-spaced dual-pulse Web Audio mechanical click when unmuted; prefers-reduced-motion locks static frames cleanly."
+    },
+    "zh": {
+      "goal": "将二元开关升级为富有阻尼与光影反馈的暗夜拉绳开关卡：下拉发光拉绳感受渐进阻力，拉过阈值咔哒点亮整张玻璃体积光束。",
+      "layout": "264×248px 深黑曜石圆角玻璃卡片（#06060A、26px radius、1px 方向高光描边及四边随动环境溢光），全幅高 DPR Canvas 绘制顶部微凸暗金属灯座、发光二次贝塞尔拉绳、18px 立体玻璃拉珠与渐进阈值光环；右上角配显性静音/开启微按钮，底部按状态优雅切换 Ambient On 发光胶囊或克制暗夜提示 Pull cord to switch。",
+      "states": "默认开启（lit=true，暖阳琥珀光色）第一时间呈现体积光束与 16 颗缓慢上升发光微尘；按住拉珠或绳体下拉呈现渐进弹性阻力与阈值光环扩张；未过 26px 阈值松手仅弹性回弹轻摆不切态，拉过阈值即刻切换；亦支持直接轻点拉珠或键盘 Space/Enter 快捷切换。",
+      "motion": "60fps requestAnimationFrame 驱动指数级弹性下拉阻力 50*(1-exp(-dy/50)) 与 2D 弹簧单摆求解（纵向 k=390/c=22 利落回弹、横向 k=148/c=6.2 形成 2 次阻尼轻摆），过阈值以 260ms 三次缓出丝滑绽放/收束圆锥体积光与四边溢光；开启音效后触发 22ms 间隔的 Web Audio 双脉冲机械咔哒音，prefers-reduced-motion 下呈现静态帧。"
+    }
+  },
+  "use_cases": {
+    "en": [
+      "Smart-home ambient lighting controls, focus-mode toggles, and dark-mode switches",
+      "Playful interactive hero widgets and creative studio portfolio cards",
+      "Micro-interaction references combining Canvas volumetric lighting with spring-pendulum physics"
+    ],
+    "zh": [
+      "智能家居氛围灯开关、专注模式触发器与暗黑主题切换小组件",
+      "官网互动展示卡片与创意工作室高质感物理玩具组件",
+      "融合 Canvas 体积光、漂浮微尘与弹簧单摆物理的微交互示范"
+    ]
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "id": "pg-46",
+  "name": "Browser Takeover Card",
+  "name_en": "Browser Takeover Card",
+  "name_zh": "AI 接管浏览器预览卡",
+  "slug": "browser-takeover-card",
+  "category": "Cards",
+  "category_en": "Cards",
+  "category_zh": "卡片",
+  "categories": [
+    "cards"
+  ],
+  "platforms": [
+    "web"
+  ],
+  "description": "Computer-use autonomous browser preview card with a minimal address bar, live Agent status pill, Bezier-moving AI pointer with click ripples over wireframe UI, and instant Take Over / Pause handoff controls.",
+  "description_en": "Computer-use autonomous browser preview card with a minimal address bar, live Agent status pill, Bezier-moving AI pointer with click ripples over wireframe UI, and instant Take Over / Pause handoff controls.",
+  "description_zh": "面向 Computer-Use 与自主浏览器 Agent 的迷你预览接管卡：顶栏配极简地址栏与微呼吸状态标，视口内带 AI 胶囊标签的光标沿贝塞尔轨迹平滑移动并触发点击波纹；点击 Take Over 后外框柔光由暖橙平顺转为翡翠绿并即时交出人工控制权。",
+  "tags": [
+    "browser",
+    "agent",
+    "takeover",
+    "computer-use",
+    "approval",
+    "handoff",
+    "cursor",
+    "autonomous"
+  ],
+  "params": [
+    {
+      "name": "control",
+      "label": "Control state",
+      "label_en": "Control state",
+      "label_zh": "控制状态",
+      "type": "select",
+      "options": [
+        "agent",
+        "paused",
+        "user_takeover"
+      ],
+      "default": "agent"
+    },
+    {
+      "name": "loop",
+      "label": "Auto-loop steps",
+      "label_en": "Auto-loop steps",
+      "label_zh": "自动演示步骤循环",
+      "type": "boolean",
+      "default": true
+    },
+    {
+      "name": "url",
+      "label": "Target URL",
+      "label_en": "Target URL",
+      "label_zh": "目标网址预设",
+      "type": "select",
+      "options": [
+        "app.stripe.com/billing",
+        "github.com/org/pulls",
+        "linear.app/sprint"
+      ],
+      "default": "app.stripe.com/billing"
+    },
+    {
+      "name": "show-trail",
+      "label": "Show cursor path",
+      "label_en": "Show cursor path",
+      "label_zh": "显示 AI 光标轨迹",
+      "type": "boolean",
+      "default": true
+    }
+  ],
+  "prompt": "Integrate the <pg-browser-takeover-card> Web Component from Penglet for an autonomous computer-use browser preview with human-in-the-loop Take Over and Pause handoff. Load component.js as an ES module with zero dependencies. Configure control (agent/paused/user_takeover), loop, url, and show-trail attributes, and listen to pg-browser-control and pg-browser-step events.",
+  "prompt_sections": {
+    "en": {
+      "goal": "Give users transparent visibility and one-click human takeover over autonomous browser agents performing multi-step web actions inside a compact hardware-grade preview frame.",
+      "layout": "356px ceramic or warm charcoal mini browser frame (18px radius) with a 36px chrome bar (monochrome dots, locked URL pill, breathing Agent status badge), 116px abstract wireframe viewport with dashed SVG cursor trajectory and AI-tagged pointer, and a 44px bottom control deck housing Pause and Take Over / Hand back to AI keys.",
+      "states": "In agent mode a warm coral aura frames the browser while the AI cursor glides along Bezier curves across 5 steps with click ripples and live step counts; paused suspends motion cleanly; clicking Take Over shifts the outer aura to soft emerald, updates status to You have control, fades out the AI cursor, lets users click wireframe items directly, and morphs the button into Hand back to AI.",
+      "motion": "760ms cubic ease-in-out quadratic Bezier pointer flight via requestAnimationFrame with 1150ms dwell beats, 420ms cubic-bezier(0.22, 1, 0.36, 1) click ripple expansion, 320-340ms outer aura color shift from coral to emerald, 220ms cursor fade, 140ms scale(0.94) deck button press, and full prefers-reduced-motion compliance."
+    },
+    "zh": {
+      "goal": "为自主浏览器 Agent 与 Computer-Use 产品提供透明可控的迷你实时视口，让用户随时一键接管或暂停自动化操作。",
+      "layout": "356px 陶瓷白/暖炭黑迷你浏览器框架（18px 圆角），顶栏含极简地址栏与微呼吸状态标（Agent · 3/5），中部 116px 抽象线框视口内含虚线轨迹与带 AI 胶囊标签的指针，底部 44px 控制栏提供操作日志、Pause 与 Take Over / Hand back to AI 微键。",
+      "states": "agent 态外框亮起克制暖橙柔光，AI 指针沿贝塞尔曲线自动遍历 5 步操作并触发点击波纹；paused 态即刻暂停；点击 Take Over 后外框光晕柔和过渡为翡翠绿、状态切换为 You have control、AI 光标优雅淡出并允许直接点击视口元素，主按钮同步变为 Hand back to AI 随时交回。",
+      "motion": "AI 指针通过 requestAnimationFrame 执行 760ms 三次缓入缓出二次贝塞尔飞行（每步驻留 1150ms），点击波纹扩散 420ms cubic-bezier(0.22, 1, 0.36, 1)，外框暖橙→翡翠绿光晕过渡 320-340ms，光标隐现 220ms，控制键按压 140ms scale(0.94)，完整遵循 prefers-reduced-motion。"
+    }
+  },
+  "use_cases": {
+    "en": [
+      "Computer-use AI agents showing live headless browser actions with instant human takeover",
+      "Sensitive web checkout, billing, or form-submission handoff cards requiring user intervention",
+      "Autonomous workflow monitors displaying step-by-step web navigation inside chat timelines"
+    ],
+    "zh": [
+      "Manus / Antigravity 类自主浏览器 Agent 的实时执行预览与人工接管卡片",
+      "涉及支付、登录验证或敏感表单提交时的 Human-in-the-loop 交接审批组件",
+      "嵌入对话流中的多步网页自动化执行进度与状态监视器"
+    ]
+  }
+}

@@ -1,0 +1,90 @@
+{
+  "id": "pg-118",
+  "name": "Peelable 3D Foil Sticker",
+  "name_en": "Peelable 3D Foil Sticker",
+  "name_zh": "真实 3D 可撕金属箔贴纸",
+  "slug": "peelable-3d-foil-sticker",
+  "category": "Cards",
+  "category_en": "Cards",
+  "category_zh": "卡片",
+  "categories": [
+    "cards"
+  ],
+  "platforms": [
+    "app"
+  ],
+  "description": "True 60fps high-DPR Canvas 2D peel-off sticker built with genuine perpendicular-bisector fold clipping, exact affine mirror reflection, and dynamic crease cast shadows. Covers an embossed champagne-gold VIP secret card (UNLOCKED · PENG LET #120 · VIP ACCESS) beneath an electric cobalt-blue (#1D4ED8) × cream-white Swiss sticker that rests with an inviting 3D curled corner showing iridescent silver foil backing. Dragging past 62% tears the sticker cleanly away with a Re-stick button to replay; releasing earlier springs it right back flat.",
+  "description_en": "True 60fps high-DPR Canvas 2D peel-off sticker built with genuine perpendicular-bisector fold clipping, exact affine mirror reflection, and dynamic crease cast shadows. Covers an embossed champagne-gold VIP secret card (UNLOCKED · PENG LET #120 · VIP ACCESS) beneath an electric cobalt-blue (#1D4ED8) × cream-white Swiss sticker that rests with an inviting 3D curled corner showing iridescent silver foil backing. Dragging past 62% tears the sticker cleanly away with a Re-stick button to replay; releasing earlier springs it right back flat.",
+  "description_zh": "60fps 高 DPR 原生 Canvas 2D 真实折痕裁剪 + 仿射镜像映射 + 动态投影的 3D 可撕贴纸。底层为香槟金压印 VIP 秘密彩蛋卡（UNLOCKED · PENG LET #120 · VIP ACCESS），表层覆盖电光钴蓝 #1D4ED8 × 奶油白瑞士排版贴纸，静止态右下角自带微微翘起的炫彩银箔卷边与贴地阴影。按住斜向拖拽实时计算垂直平分折线并流动呈现金属箔背胶高光；进度 <62% 松手弹性啪嗒弹回，≥62% 彻底撕飞露出彩蛋，右下角浮现 Re-stick 键一键贴回重玩。",
+  "tags": [
+    "cards",
+    "sticker",
+    "peel",
+    "3d",
+    "foil",
+    "holographic",
+    "canvas",
+    "physics",
+    "easter-egg"
+  ],
+  "params": [
+    {
+      "name": "peeled",
+      "label": "Fully peeled",
+      "label_en": "Fully peeled",
+      "label_zh": "完全撕开态",
+      "type": "boolean",
+      "default": false
+    },
+    {
+      "name": "foil",
+      "label": "Back foil finish",
+      "label_en": "Back foil finish",
+      "label_zh": "金属箔背胶质感",
+      "type": "select",
+      "options": [
+        "holographic",
+        "silver",
+        "champagne"
+      ],
+      "default": "holographic"
+    },
+    {
+      "name": "restick",
+      "label": "Re-stick sticker",
+      "label_en": "Re-stick sticker",
+      "label_zh": "重新贴回",
+      "type": "action",
+      "action": "restick",
+      "button_en": "Re-stick",
+      "button_zh": "贴回重玩"
+    }
+  ],
+  "prompt": "Integrate the <pg-peelable-3d-foil-sticker> Web Component from Peng Let for a genuine 60fps high-DPR Canvas 2D peel-off metallic foil sticker using real perpendicular-bisector fold geometry and exact affine reflection. Features an embossed champagne-gold VIP card underneath an electric cobalt-blue #1D4ED8 Swiss sticker with a resting 3D curled bottom-right corner. Dragging dynamically updates fold clipping, iridescent silver foil backing sheen, and crease shadows; releasing below 62% snaps back via damped spring, while ≥62% peels away completely and reveals a Re-stick pill. Configure peeled and foil (holographic/silver/champagne), and listen for pg-sticker-peel and pg-sticker-restick events.",
+  "prompt_sections": {
+    "en": {
+      "goal": "Reproduce the unmistakable tactile thrill of peeling a holographic foil seal off a limited-edition collector card using authentic Canvas 2D geometric folding rather than flat CSS flips.",
+      "layout": "300x196px high-DPR Canvas stage centering a 260x168px rounded collector card: brushed champagne-gold guilloché VIP pass underneath, electric cobalt-blue #1D4ED8 cream-typography sticker above with a pre-lifted bottom-right dog-ear curl, and a frosted Re-stick pill appearing at bottom-right once fully peeled.",
+      "states": "Rests at ~12% curled corner revealing silver holographic backing and cast shadow; dragging lifts the fold crease dynamically across the diagonal; releasing under 62% springs smoothly back flat; releasing at ≥62% flies the sticker off to reveal UNLOCKED · PENG LET #120 · VIP ACCESS and displays Re-stick.",
+      "motion": "60fps Canvas computes perpendicular bisector clipping and 2x3 reflection matrix each frame, paired with damped harmonic spring return (k=255, c=17.5), traveling champagne sheen, and shifting holographic foil gradients; zoom-safe pointer coordinates and honors prefers-reduced-motion."
+    },
+    "zh": {
+      "goal": "以真实垂直平分折线裁剪与仿射镜面反射替代生硬 CSS 翻转，在纯 Canvas 2D 中还原揭开限量金属箔封条贴纸的实体物理乐趣。",
+      "layout": "300×196px 高 DPR Canvas 舞台居中呈现 260×168px 圆角卡：底层为香槟金扭索暗纹压印 VIP 彩蛋卡，表层为电光钴蓝 #1D4ED8 奶油白瑞士排版贴纸（默认右下角微翘卷边），撕开后右下角浮现极简磨砂 Re-stick 按钮。",
+      "states": "静止态即露出一角炫彩银箔卷边与贴地阴影；拖拽时折线、底层彩蛋露出区与背面炫彩银箔同步实时变换；进度 <62% 松手带弹簧阻尼啪嗒回弹，≥62% 顺势飞离完整展现 UNLOCKED · PENG LET #120 · VIP ACCESS 并激活 Re-stick。",
+      "motion": "60fps 每帧实时计算垂直平分折线裁剪与精准反射矩阵，搭配阻尼谐振弹簧回弹（k=255, c=17.5）、香槟金流动扫光与炫彩箔面渐变；鼠标坐标兼容详情弹窗 CSS zoom，完整适配 prefers-reduced-motion。"
+    }
+  },
+  "use_cases": {
+    "en": [
+      "Revealable promo codes, founder pass serial numbers, and digital gift cards",
+      "Interactive product launch teasers and collectible membership perks",
+      "Playful milestone unlocks and gamified onboarding rewards"
+    ],
+    "zh": [
+      "营销活动隐藏兑换码、限量会员通行证编号与数字礼品卡揭晓",
+      "新品发布彩蛋预告卡、潮流联名权益卡互动模块",
+      "产品里程碑解锁与趣味化新用户奖励揭秘卡片"
+    ]
+  }
+}

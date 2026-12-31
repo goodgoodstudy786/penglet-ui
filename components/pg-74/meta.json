@@ -1,0 +1,102 @@
+{
+  "id": "pg-74",
+  "name": "Tactile Checkbox List",
+  "name_en": "Tactile Checkbox List",
+  "name_zh": "弹簧勾选复选框清单",
+  "slug": "tactile-checkbox-list",
+  "category": "Toggles",
+  "category_en": "Toggles",
+  "category_zh": "开关滑块",
+  "categories": [
+    "controls"
+  ],
+  "platforms": [
+    "web",
+    "app"
+  ],
+  "description": "Clean 276px 3-item ceramic checklist card featuring a live progress pill (1 / 3 -> Done ✓), spring box bounce, 220ms SVG stroke-dashoffset hand-drawn checkmarks, and smooth 240ms strikethrough transitions.",
+  "description_en": "Clean 276px 3-item ceramic checklist card featuring a live progress pill (1 / 3 -> Done ✓), spring box bounce, 220ms SVG stroke-dashoffset hand-drawn checkmarks, and smooth 240ms strikethrough transitions.",
+  "description_zh": "276px 极简三行陶瓷勾选清单卡：顶部标题与实时等宽进度胶囊（1 / 3 配微型进度条，全选 220ms 弹性变为翡翠绿 Done ✓）；点击整行触发复选框弹簧回弹、SVG stroke-dashoffset 220ms 一笔手绘对勾与 240ms 细删除线柔和淡化。",
+  "tags": [
+    "checkbox",
+    "checklist",
+    "todo",
+    "onboarding",
+    "progress",
+    "stroke",
+    "form",
+    "tools"
+  ],
+  "params": [
+    {
+      "name": "checked-count",
+      "label": "Checked items",
+      "label_en": "Checked items",
+      "label_zh": "已勾选数量",
+      "type": "number",
+      "min": 0,
+      "max": 3,
+      "step": 1,
+      "default": 1
+    },
+    {
+      "name": "strikethrough",
+      "label": "Strikethrough text",
+      "label_en": "Strikethrough text",
+      "label_zh": "勾选删除线",
+      "type": "boolean",
+      "default": true
+    },
+    {
+      "name": "accent",
+      "label": "Accent style",
+      "label_en": "Accent style",
+      "label_zh": "高亮色调",
+      "type": "select",
+      "options": [
+        "amber",
+        "ink"
+      ],
+      "default": "amber"
+    },
+    {
+      "name": "density",
+      "label": "Row density",
+      "label_en": "Row density",
+      "label_zh": "行距密度",
+      "type": "select",
+      "options": [
+        "compact",
+        "regular"
+      ],
+      "default": "regular"
+    }
+  ],
+  "prompt": "Integrate the <pg-tactile-checkbox-list> Web Component from Penglet for a 276px 3-row ceramic setup checklist with a live progress badge (1 / 3 -> Done ✓), spring checkbox bounce, 220ms SVG stroke-dashoffset drawn checkmarks, and 240ms strikethrough animation. Load component.js as an ES module with zero dependencies. Configure checked-count (0-3), strikethrough, accent (amber/ink), and density (compact/regular), and listen to pg-checklist-change events.",
+  "prompt_sections": {
+    "en": {
+      "goal": "Transform routine onboarding and task checklists into a tactile ceramic card where every tick rewards the user with a crisp pen-stroke checkmark and live completion badge.",
+      "layout": "Borderless stage centering a 276px ceramic/charcoal card (18px radius): header pairs Setup checklist with a monospace progress pill (20px micro-bar + 1 / 3 counter); below sit 3 full-width interactive rows (Connect custom domain, Invite core teammates, Enable billing alerts) with 18px rounded-square checkboxes.",
+      "states": "Defaults to 1 of 3 checked so checked and unchecked contrast immediately; clicking any row or pressing Space/Enter toggles state and scales the micro-progress track; completing all 3 items morphs the progress pill into a soft emerald Done ✓ badge.",
+      "motion": "Toggling fires a 240ms cubic-bezier(0.34, 1.56, 0.64, 1) checkbox bounce (scale 0.88 -> 1.08 -> 1) alongside a 220ms cubic-bezier(0.22, 1, 0.36, 1) SVG stroke-dashoffset draw-in (1 -> 0) and 240ms scaleX(0 -> 1) strikethrough with 0.54 muted opacity; reaching 3/3 pops the progress pill into Done ✓ over 220ms; rapid clicks interrupt cleanly with full prefers-reduced-motion fallback."
+    },
+    "zh": {
+      "goal": "将日常引导清单与任务复选框重塑为富有仪式感的精工陶瓷卡片，以手绘对勾与即时进度反馈提升完成愉悦度。",
+      "layout": "展台居中呈现 276px 陶瓷 / 暖炭黑卡片（18px radius）：顶部左侧为 Setup checklist 标题，右侧配带 20px 微型进度条的等宽计数胶囊（1 / 3）；下方排布 3 行整行可点勾选项（Connect custom domain / Invite core teammates / Enable billing alerts）与 18px 圆角方框。",
+      "states": "默认第 1 项已勾选以清晰呈现状态对比；点击整行或按 Space / Enter 即时切换并推进顶部微轨；全部 3 项勾选后右上角进度胶囊弹性变为柔和翡翠绿 Done ✓。",
+      "motion": "勾选瞬间 0ms 触发 240ms cubic-bezier(0.34, 1.56, 0.64, 1) 复选框回弹（scale 0.88→1.08→1），白色对勾以 SVG stroke-dashoffset 220ms 一笔划出，文字同步以 240ms scaleX(0→1) 划过细删除线并柔和降透明度至 0.54；全选达成时胶囊 220ms 弹变为 Done ✓，高频点击即时可打断并完整适配 prefers-reduced-motion。"
+    }
+  },
+  "use_cases": {
+    "en": [
+      "SaaS workspace onboarding checklists and account setup cards",
+      "Task drawers, release pre-flight checks, and compact todo widgets",
+      "Multi-select filter cards with animated completion feedback"
+    ],
+    "zh": [
+      "SaaS 新手引导清单、工作区初始化配置进度卡片",
+      "轻量任务清单、发布前检查列表与侧边栏待办微件",
+      "带即时进度与完成徽章的多选筛选设置卡片"
+    ]
+  }
+}

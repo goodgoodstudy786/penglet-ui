@@ -1,0 +1,104 @@
+{
+  "id": "pg-38",
+  "name": "Radial Fan-Out Dial",
+  "name_en": "Radial Fan-Out Dial",
+  "name_zh": "径向扇形悬浮轮盘",
+  "slug": "radial-fan-out-dial",
+  "category": "Navigation",
+  "category_en": "Navigation",
+  "category_zh": "导航",
+  "categories": [
+    "navigation"
+  ],
+  "platforms": [
+    "app"
+  ],
+  "description": "Floating 54px precision anodized FAB hub surrounded by a micro-tick compass ring that rotates + to × and launches 4 satellite orbs (Prompt/Upload/Voice/Share) along exact polar arcs with spring overshoot and +4px magnetic hover pull.",
+  "description_en": "Floating 54px precision anodized FAB hub surrounded by a micro-tick compass ring that rotates + to × and launches 4 satellite orbs (Prompt/Upload/Voice/Share) along exact polar arcs with spring overshoot and +4px magnetic hover pull.",
+  "description_zh": "直接悬浮于微点阵展台的 54px 精密悬浮轮盘主按钮：点击时中心 + 弹性旋转 45° 变为 × 并点亮柔光环，4 颗 42px 卫星功能球（Prompt / Upload / Voice 语音 / Share）按 0/35/70/105ms 阶梯沿极坐标弧线弹性发射，悬停径向外吸 +4px。",
+  "tags": [
+    "fab",
+    "radial",
+    "dial",
+    "menu",
+    "floating",
+    "polar",
+    "voice",
+    "micro",
+    "hardware"
+  ],
+  "params": [
+    {
+      "name": "arc",
+      "label": "Fan arc preset",
+      "label_en": "Fan arc preset",
+      "label_zh": "展开角度预设",
+      "type": "select",
+      "options": [
+        "180° Arc",
+        "270° Orbit",
+        "90° Corner"
+      ],
+      "default": "180° Arc"
+    },
+    {
+      "name": "radius",
+      "label": "Fan radius (px)",
+      "label_en": "Fan radius (px)",
+      "label_zh": "展开半径 (px)",
+      "type": "number",
+      "min": 62,
+      "max": 96,
+      "step": 2,
+      "default": 78
+    },
+    {
+      "name": "default-open",
+      "label": "Default expanded",
+      "label_en": "Default expanded",
+      "label_zh": "默认展开",
+      "type": "boolean",
+      "default": true
+    },
+    {
+      "name": "accent",
+      "label": "Accent color",
+      "label_en": "Accent color",
+      "label_zh": "强调色",
+      "type": "select",
+      "options": [
+        "Amber",
+        "Emerald",
+        "Ink"
+      ],
+      "default": "Amber"
+    }
+  ],
+  "prompt": "Integrate the <pg-radial-fan-out-dial> Web Component from Penglet for a floating hardware FAB dial that launches 4 polar satellite actions with spring overshoot and radial magnetic hover pull. Load component.js as an ES module with zero dependencies. Configure arc (180° Arc/270° Orbit/90° Corner), radius, default-open, and accent (Amber/Emerald/Ink) attributes, and listen to pg-dial-toggle and pg-dial-select events.",
+  "prompt_sections": {
+    "en": {
+      "goal": "Elevate standard floating action buttons into a tactile radial command dial with instrument-ring geometry, staggered polar spring launch, and magnetic radial hover attraction.",
+      "layout": "Floating borderless 280x224px stage anchored by a 54px dual-bezel circular hub button (+ icon), surrounded by a subtle dashed instrument tick ring and 4 42px ceramic/anodized satellite orbs (Prompt, Upload, Voice, Share) with outward-facing monospace tooltips.",
+      "states": "Clicking the hub rotates + by 45deg into × with a glowing Amber/Emerald/Ink aura while launching satellites across 180deg Top Arc, 270deg Orbit, or 90deg Corner Fan coordinates; hovering a satellite pulls it +4px outward radially with a 1px accent border and tooltip; clicking pulses the hub and collapses gracefully.",
+      "motion": "300ms cubic-bezier(0.34, 1.48, 0.64, 1) hub + to × rotation, 360ms cubic-bezier(0.34, 1.52, 0.64, 1) polar launch staggered at 0ms / 35ms / 70ms / 105ms, 180ms +4px radial hover attraction, 420ms selection pulse ring, and full prefers-reduced-motion compliance."
+    },
+    "zh": {
+      "goal": "将移动端与画布工具常见的悬浮主按钮升级为具备仪表盘微刻度环、极坐标弹性发射与径向磁吸手感的精工轮盘。",
+      "layout": "直接悬浮于 280×224px 无边框展台中的 54px 双描边圆形主按钮（内置 + 号），外圈衬极淡仪表盘虚线刻度环，周围环布 4 颗 42px 陶瓷/阳极氧化卫星功能球（Prompt / Upload / Voice / Share）及朝外自适应等宽标签。",
+      "states": "点击主钮时 + 旋转 45° 变形为 × 并点亮 Amber / Emerald / Ink 微光环，4 颗卫星球支持 180° 上半弧、270° 环绕与 90° 角落扇形三档展开；悬停任意卫星球沿径向外吸 +4px 并亮起 1px 强调描边与标签；点击触发选中脉冲并优雅收拢。",
+      "motion": "主钮 +→× 旋转 300ms cubic-bezier(0.34, 1.48, 0.64, 1)，卫星球按 0ms / 35ms / 70ms / 105ms 阶梯以 360ms cubic-bezier(0.34, 1.52, 0.64, 1) 过冲弹射，悬停外吸 180ms，选中脉冲 420ms，完整遵循 prefers-reduced-motion。"
+    }
+  },
+  "use_cases": {
+    "en": [
+      "Mobile app and PWA floating quick-create action dials (Prompt, Upload, Voice, Share)",
+      "Infinite canvas and whiteboard toolbars requiring compact multi-action radial triggers",
+      "AI assistant workspaces offering instant one-thumb multimodal input switching"
+    ],
+    "zh": [
+      "移动端 App 与 H5 页面底部的快捷创建悬浮轮盘（提示词 / 上传 / 语音 / 分享）",
+      "无限画布与白板工具中的径向扇形快捷工具触发器",
+      "AI 工作台内一键切换多模态输入方式的高识别度悬浮主按钮"
+    ]
+  }
+}

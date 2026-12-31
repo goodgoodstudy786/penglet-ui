@@ -1,0 +1,81 @@
+{
+  "id": "pg-164",
+  "name": "Plasma Fluid Fast-Charge Card",
+  "name_en": "Plasma Fluid Fast-Charge Card",
+  "name_zh": "熔岩等离子快充仪表卡",
+  "slug": "plasma-fluid-fast-charge-card",
+  "category": "Data",
+  "category_en": "Data",
+  "category_zh": "数据进度",
+  "categories": [
+    "data"
+  ],
+  "platforms": [
+    "app"
+  ],
+  "description": "Sculptural 248x296px matte obsidian industrial fast-charge card (44px radius) floating solo on a completely transparent stage with zero external controls or clutter. Features centered Apple-inspired typography ('Charge up.', oversized 54px tabular rolling odometer digits inside individually masked top/bottom fade viewports, a tightly paired dynamic-color % sign, and live charging status text), a 4-point milestone axis (0 / 40 / 80 / 100) illuminating white as charge surpasses each threshold, and a thick recessed 204x68px glass charging tube (22px radius). Inside the tube, a high-DPR Canvas (Math.max(devicePixelRatio, 2)) continuously synthesizes multi-layered turbulent plasma smoke and silk energy filaments with a softly feathered organic wave front and live inner-wall specular reflections—morphing smoothly from molten flame red-orange (0–22%) through warm amber (23–45%) and lime green (46–62%) into luminous emerald plasma green (63–100%). An embedded right-side white lightning icon smoothly submerges into the emerald haze past 82% and fades cleanly above 95%. Defaults to 64% ('Fast charging · 38 min left'); drag horizontally along the tube for real-time 0–100% scrubbing, or click the upper card to toggle a continuous 5%–99% fast-charge cycle.",
+  "description_en": "Sculptural 248x296px matte obsidian industrial fast-charge card (44px radius) floating solo on a completely transparent stage with zero external controls or clutter. Features centered Apple-inspired typography ('Charge up.', oversized 54px tabular rolling odometer digits inside individually masked top/bottom fade viewports, a tightly paired dynamic-color % sign, and live charging status text), a 4-point milestone axis (0 / 40 / 80 / 100) illuminating white as charge surpasses each threshold, and a thick recessed 204x68px glass charging tube (22px radius). Inside the tube, a high-DPR Canvas (Math.max(devicePixelRatio, 2)) continuously synthesizes multi-layered turbulent plasma smoke and silk energy filaments with a softly feathered organic wave front and live inner-wall specular reflections—morphing smoothly from molten flame red-orange (0–22%) through warm amber (23–45%) and lime green (46–62%) into luminous emerald plasma green (63–100%). An embedded right-side white lightning icon smoothly submerges into the emerald haze past 82% and fades cleanly above 95%. Defaults to 64% ('Fast charging · 38 min left'); drag horizontally along the tube for real-time 0–100% scrubbing, or click the upper card to toggle a continuous 5%–99% fast-charge cycle.",
+  "description_zh": "248×296px、44px 大圆角哑光深黑曜石苹果工业风快充雕塑卡，独立悬浮于完全透明舞台之上（零多余外置点缀与按钮）。顶部居中排布极简 Charge up. 引导语、54px 超大号上下渐隐遮罩纵滚里程表数字、随电量动态变色的 % 符号及实时状态副标；中间为 0 / 40 / 80 / 100 四段刻度轴，进度越过即平滑点亮纯白。底部核心为 204×68px（22px 圆角）厚润深凹玻璃充能管，内置高 DPR（≥2×）Canvas 实时涡流等离子引擎——以羽化有机波前与多层湍流烟雾、光丝纹路及上下内壁反光呈现真实能量流体，随电量由熔岩红橙（0–22%）→ 琥珀暖金（23–45%）→ 青柠黄绿（46–62%）→ 翡翠等离子绿（63–100%）无缝蜕变；右侧纯白闪电在 82% 后平滑浸没于绿雾并于 95%+ 优雅隐退。默认停驻 64%（Fast charging · 38 min left），支持按住充能槽左右直接拖拽实时调节 0%–100%，点击卡片上半区启停 5%→99% 丝滑自动快充循环。",
+  "tags": [
+    "data",
+    "battery",
+    "charging",
+    "plasma",
+    "fluid",
+    "odometer",
+    "canvas",
+    "obsidian",
+    "快充",
+    "电池",
+    "等离子",
+    "仪表卡"
+  ],
+  "params": [
+    {
+      "name": "level",
+      "label": "Charge level (%)",
+      "label_en": "Charge level (%)",
+      "label_zh": "当前电量 (%)",
+      "type": "number",
+      "min": 0,
+      "max": 100,
+      "step": 1,
+      "default": 64
+    },
+    {
+      "name": "autoplay",
+      "label": "Fast-charge cycle",
+      "label_en": "Fast-charge cycle",
+      "label_zh": "自动快充循环",
+      "type": "boolean",
+      "default": false
+    }
+  ],
+  "prompt": "Integrate the <pg-plasma-fluid-fast-charge-card> Web Component from Peng Let for a zero-dependency Shadow DOM 248x296px matte obsidian industrial fast-charge card (44px radius, completely transparent outer stage with zero extra external buttons). Features centered 'Charge up.' label, 54px tabular rolling odometer digits with individual vertical top/bottom fade masks, a dynamic thermal-colored % glyph, adaptive status copy ('Fast charging · 38 min left' at default 64%), a 0 / 40 / 80 / 100 milestone axis, and a recessed 204x68px (22px radius) glass tube powered by a high-DPR Canvas (Math.max(devicePixelRatio, 2)) rendering real-time multi-layer turbulent plasma smoke, glowing silk filaments, feathered leading meniscus, inner-wall reflections, and a right-side lightning icon that submerges past 82%. Supports horizontal scrubbing directly on the tube (0–100%) and clicking the upper card to toggle a 5%–99% fast-charge demo loop. Configure level (0–100) and autoplay ('true' | 'false'), and listen for pg-charge-change and pg-param-change events.",
+  "prompt_sections": {
+    "en": {
+      "goal": "Distill a mobile fast-charging readout into a pure matte-obsidian hardware sculpture combining masked watchOS-style rolling odometer typography with a living high-DPR Canvas turbulent plasma fluid tube.",
+      "layout": "276x326px completely transparent stage floating only the 248x296px 44px-radius matte obsidian card (#090A0D -> #14151B, subtle top curved rim highlight, soft diffused shadow), structured vertically into centered Charge up. + 54px masked odometer readout + dynamic status subtitle, a 0 / 40 / 80 / 100 milestone bar, and a 204x68px recessed curved-glass plasma tube with embedded right-side lightning bolt.",
+      "states": "Defaults to level=64 and autoplay=false ('Fast charging · 38 min left', 0 and 40 ticks lit white, emerald-green % glyph, gently swirling emerald plasma); dragging horizontally along the tube scrubs 0%–100% live across molten flame red-orange (0–22%), warm amber (23–45%), lime (46–62%), and emerald plasma (63–100%) while submerging the lightning glyph above 82%; clicking the upper card toggles a smooth 5%–99% demo cycle.",
+      "motion": "60fps high-DPR Canvas (Math.max(devicePixelRatio, 2)) renders offscreen multi-layer drifting vortex smoke clouds, harmonic silk energy ribbons, and an organically feathered leading wave front with damped fill-level spring tracking (k=180, c=22); directional dual-tumbler odometer reels roll upward/downward through soft linear-gradient fade masks; honors prefers-reduced-motion."
+    },
+    "zh": {
+      "goal": "以苹果工业设计美学打造纯粹的哑光黑曜石快充雕塑卡，将上下渐隐遮罩纵滚里程表大数字与高 DPR Canvas 实时涡流等离子流体充能管融为一体。",
+      "layout": "276×326px 完全透明舞台仅悬浮一张 248×296px、44px 大圆角哑光黑曜石卡片（#090A0D→#14151B，顶部克制弧面高光与自然弥散底影），自上而下为居中 Charge up.、54px 遮罩滚轮大数字与动态状态副标、0 / 40 / 80 / 100 刻度横轴及 204×68px 厚润凹槽玻璃等离子管。",
+      "states": "默认 level=64、autoplay=false（显示 Fast charging · 38 min left，0 与 40 亮白，% 呈亮绿，翡翠等离子烟雾轻盈流动）；按住充能槽左右拖拽实时调节 0%–100%，流体色温由熔岩红橙→琥珀暖金→青柠黄绿→翡翠亮绿无缝渐变，越过 82% 浸没右侧闪电；点击卡片上半区启停 5%→99% 自动快充循环。",
+      "motion": "高 DPR Canvas（Math.max(devicePixelRatio, 2)）以 60fps 离屏合成多层湍流烟雾云团、正弦能量光丝与羽化有机波前（阻尼弹簧 k=180, c=22 追踪液面），配合方向感知双滚筒数字遮罩动效与视口感知节能暂停，完整遵循 prefers-reduced-motion。"
+    }
+  },
+  "use_cases": {
+    "en": [
+      "iOS/Android lock-screen charging widgets, EV battery telemetry cards, and spatial wearable power readouts",
+      "Hardware companion apps for headphones, power banks, and smart devices seeking Apple-grade industrial polish",
+      "Interactive Canvas fluid-simulation and masked odometer showcases on light or dark galleries"
+    ],
+    "zh": [
+      "移动端锁屏快充组件、新能源车机电池状态卡与穿戴设备电量仪表",
+      "耳机、移动电源与智能硬件伴随 App 的极简苹果工业风充电界面",
+      "展示高 DPR Canvas 涡流等离子流体模拟与机械纵滚数字美学的标杆数据卡"
+    ]
+  }
+}

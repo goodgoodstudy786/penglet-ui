@@ -1,0 +1,104 @@
+{
+  "id": "pg-106",
+  "name": "Liquid Droplet Stepper",
+  "name_en": "Liquid Droplet Stepper",
+  "name_zh": "液滴汇入物理计数器",
+  "slug": "liquid-droplet-stepper",
+  "category": "Buttons",
+  "category_en": "Buttons",
+  "category_zh": "按钮",
+  "categories": [
+    "buttons"
+  ],
+  "platforms": [
+    "app"
+  ],
+  "description": "High-DPR 60fps Canvas 2D sculptural liquid counter (264px wide, zero outer frame): a 64px matte obsidian-ink central capsule (#141417 light / warm ivory #F4F3F0 dark) with oversized rolling monospace digits (default 04), flanked by 42px satellite '-' and '+' keys. Tapping '+' or dragging right pulls a mercury-like droplet across a real-time Metaball bridge into the capsule, triggering elastic 2D jelly squash-and-stretch deformation, an upward digit roll, and a rising-pitch Web Audio water-droplet tone; decrementing pulls a reverse droplet out into '-' and shakes softly at zero.",
+  "description_en": "High-DPR 60fps Canvas 2D sculptural liquid counter (264px wide, zero outer frame): a 64px matte obsidian-ink central capsule (#141417 light / warm ivory #F4F3F0 dark) with oversized rolling monospace digits (default 04), flanked by 42px satellite '-' and '+' keys. Tapping '+' or dragging right pulls a mercury-like droplet across a real-time Metaball bridge into the capsule, triggering elastic 2D jelly squash-and-stretch deformation, an upward digit roll, and a rising-pitch Web Audio water-droplet tone; decrementing pulls a reverse droplet out into '-' and shakes softly at zero.",
+  "description_zh": "高 DPR 60fps 原生 Canvas 2D 雕塑感液滴计数器（264px 宽，无多余外框）：中央为 64px 高哑光墨黑主胶囊（#141417，深色模式自动切为温润象牙白 #F4F3F0，带顶部弧形高光与底部弥散影），内置超大高对比等宽滚轮数字（默认 04），左右微距悬浮 42px 圆形微触键（- / +）。点击 + 或向右拖拽胶囊时，一颗墨黑液滴从 + 键拉出丝滑 Metaball 粘连液桥脱离并汇入主体，融合瞬间主胶囊产生细腻果冻弹性挤压膨胀并向上翻动数字，同时响起音调随数值递增的 Web Audio 水滴音；递减则反向拉出液滴回流，归零轻抖反馈，支持高频连续快点。",
+  "tags": [
+    "buttons",
+    "stepper",
+    "counter",
+    "metaball",
+    "droplet",
+    "liquid",
+    "jelly",
+    "canvas",
+    "spring",
+    "audio"
+  ],
+  "params": [
+    {
+      "name": "count",
+      "label": "Initial count (0-20)",
+      "label_en": "Initial count (0-20)",
+      "label_zh": "初始数值 (0-20)",
+      "type": "number",
+      "min": 0,
+      "max": 20,
+      "step": 1,
+      "default": 4
+    },
+    {
+      "name": "tone",
+      "label": "Surface tone",
+      "label_en": "Surface tone",
+      "label_zh": "胶囊色调",
+      "type": "select",
+      "options": [
+        "ink",
+        "amber",
+        "cobalt"
+      ],
+      "default": "ink"
+    },
+    {
+      "name": "viscosity",
+      "label": "Bridge viscosity",
+      "label_en": "Bridge viscosity",
+      "label_zh": "液桥粘稠度",
+      "type": "select",
+      "options": [
+        "crisp",
+        "gooey"
+      ],
+      "default": "gooey"
+    },
+    {
+      "name": "sound",
+      "label": "Water droplet audio",
+      "label_en": "Water droplet audio",
+      "label_zh": "水滴音阶微音",
+      "type": "boolean",
+      "default": false
+    }
+  ],
+  "prompt": "Integrate the <pg-liquid-droplet-stepper> Web Component from Peng Let for a high-DPR 60fps Canvas 2D liquid-mercury stepper (264px wide, borderless stage) featuring a 64px matte obsidian-ink center capsule (#141417 light / warm ivory #F4F3F0 dark) with oversized rolling monospace digits (00-20, default 04) flanked by 42px '-' and '+' keys. Supports multi-droplet queuing on rapid clicks and horizontal drag-to-step: droplets detach and fuse via real-time Metaball tangent bridges, inducing elastic 2D jelly squash-and-stretch on impact, vertical rolling digits, zero-floor shake feedback, and pitch-scaled Web Audio water-droplet chimes. Configure count (0-20), tone (ink/amber/cobalt), viscosity (crisp/gooey), and sound, and listen to pg-droplet-change and pg-droplet-limit events.",
+  "prompt_sections": {
+    "en": {
+      "goal": "Transform a humble +/- quantity stepper into tactile liquid sculpture where every increment physically detaches a mercury droplet from '+' and fuses it into the central capsule with elastic jelly mass.",
+      "layout": "Borderless stage centering a 288x112px high-DPR Canvas holding a 116x64px matte obsidian-ink pill (#242429 -> #0C0C0F light / #FFFFFF -> #E4E2DB ivory dark, also supporting amber #DF6B20 and cobalt #2563EB, with curved top specular highlight and grounded diffused shadow) displaying oversized 28px tabular-nums monospace rolling digits, flanked at +/-102px by 42px circular '-' and '+' micro-keys plus an accessible role='spinbutton' drag zone and quiet corner audio toggle.",
+      "states": "Defaults to count=4 (04), tone=ink, viscosity=gooey (26px bridge span vs 17px crisp), and sound muted; rapid clicks launch concurrent queued droplets smoothly without frame drops; dragging the capsule horizontally pulls a live pre-detachment Metaball tether and steps cleanly across +/-26px thresholds; hitting 0 or 20 triggers a crisp horizontal micro-shake on the boundary button.",
+      "motion": "60fps requestAnimationFrame drives queued droplets along cubic ease-in-out trajectories (speed 2.75/s gooey, 3.7/s crisp) with real-time quadratic Bezier Metaball tangent bridges at both detachment and fusion; at 78% arrival progress, coupled 2D jelly springs (k=290/c=15.5) deliver horizontal compression + vertical swell rebound while the monospace drum spring (k=240/c=23) rolls the digit smoothly; optional Web Audio synthesizes 54-88ms sine water-droplet sweeps scaling upward from 430Hz (+24Hz per step); honors prefers-reduced-motion cleanly."
+    },
+    "zh": {
+      "goal": "将常见的加减计数器重塑为水银液滴物理雕塑：每次加数都从 + 键拉丝脱离一颗墨黑液滴并汇入中央胶囊，撞击瞬间产生细腻果冻挤压回弹与滚轮翻数，让数值增减充满真实质量感。",
+      "layout": "无外框舞台居中悬浮 288×112px 高 DPR Canvas：中央为 116×64px 哑光墨黑主胶囊（#242429→#0C0C0F，深色模式自动切为温润象牙白 #FFFFFF→#E4E2DB，另支持 amber 暖阳橙 / cobalt 钴蓝，带顶部弧形高光与底部弥散影），内嵌 28px 高对比等宽滚轮数字，左右微距悬浮 42px 圆形 - / + 微触键，配无障碍 spinbutton 拖拽热区与角落音效微键。",
+      "states": "默认 count=4（04）、tone=ink、viscosity=gooey（26px 粘稠液桥 / crisp 17px 利落液桥）、默认静音；高频连续快点支持多颗液滴排队依次汇入不卡顿；按住中央胶囊左右拖动会实时拉出预脱离液桥，越过 ±26px 阈值连续增减；触及 0 或 20 边界时对应侧键轻抖提示。",
+      "motion": "60fps requestAnimationFrame 驱动队列液滴沿三次缓动轨迹滑行（gooey 2.75/s、crisp 3.7/s），在脱离与汇入两端实时绘制二次贝塞尔 Metaball 切线液桥；汇入 78% 节点触发主胶囊 2D 果冻耦合弹簧（k=290/c=15.5，先水平微压垂直鼓胀再弹性回正）与等宽滚轮数字弹簧（k=240/c=23）；开启音效时合成 54–88ms 随数值升高而音调递增的正弦水滴音（430Hz 起每档 +24Hz）；prefers-reduced-motion 下瞬时切态。"
+    }
+  },
+  "use_cases": {
+    "en": [
+      "E-commerce checkout quantity steppers, seat selectors, and specialty coffee/restaurant order pickers",
+      "Audio, lighting, and smart-home companion apps needing high-tactility discrete level steppers",
+      "AI generation batch-size or token-multiplier controls where physical playfulness delights users"
+    ],
+    "zh": [
+      "精品电商购物车数量增减器、票务选座与精品咖啡/餐饮点单计数控件",
+      "音频设备、智能家居与创意硬件 App 中追求实体手感的参数步进器",
+      "AI 生成数量、批次倍率等需要高愉悦度微交互的数值调节组件"
+    ]
+  }
+}

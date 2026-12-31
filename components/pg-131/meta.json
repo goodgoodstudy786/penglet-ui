@@ -1,0 +1,83 @@
+{
+  "id": "pg-131",
+  "name": "Tactile Slide-to-Confirm Rail",
+  "name_en": "Tactile Slide-to-Confirm Rail",
+  "name_zh": "物理阻尼滑动确认轨",
+  "slug": "tactile-slide-to-confirm",
+  "category": "Buttons",
+  "category_en": "Buttons",
+  "category_zh": "按钮",
+  "categories": [
+    "buttons"
+  ],
+  "platforms": [
+    "app"
+  ],
+  "description": "Precision 296x58px recessed confirmation rail (brushed light porcelain in light mode, charcoal titanium in dark mode) with a sculptural specular thumb and trailing theme-gradient fill. Dragging smoothly fades out the shimmering center prompt and drifting double chevrons; releasing below 85% snaps back via underdamped harmonic spring physics, while reaching ≥85% contracts the rail into a centered 900ms loading orb before blooming into a confirmed success pill with elastic checkmark, high-DPR Canvas micro-particle diffusion, and a compact ↺ reset trigger. Includes three 2026 business themes: Pay $48 (#10B981), Deploy v2.4 (#2563EB), and Approve Agent (#E11D48).",
+  "description_en": "Precision 296x58px recessed confirmation rail (brushed light porcelain in light mode, charcoal titanium in dark mode) with a sculptural specular thumb and trailing theme-gradient fill. Dragging smoothly fades out the shimmering center prompt and drifting double chevrons; releasing below 85% snaps back via underdamped harmonic spring physics, while reaching ≥85% contracts the rail into a centered 900ms loading orb before blooming into a confirmed success pill with elastic checkmark, high-DPR Canvas micro-particle diffusion, and a compact ↺ reset trigger. Includes three 2026 business themes: Pay $48 (#10B981), Deploy v2.4 (#2563EB), and Approve Agent (#E11D48).",
+  "description_zh": "精工 296×58px 内凹质感滑动确认轨（浅色拉丝瓷感轨道 + 纯白立体高光滑块；暗色深炭钛金属轨道 + 抛光金属滑块）。拖拽滑块时后方拉出饱满流光渐变条，中央扫光提示与流动双箭头 ›› 随进度渐隐；未达 85% 松手触发真实过冲弹簧物理回弹；达到 ≥85% 吸附锁死并弹性收缩为居中 900ms 加载态，随后绽放为圆润成功确认态（弹性对勾 + 高 DPR Canvas 微粒子轻扩散 + 右侧 ↺ 重置按钮）；底部一键切换 Pay $48（翡翠绿 #10B981）/ Deploy v2.4（钴蓝 #2563EB）/ Approve Agent（莓果红 #E11D48）。",
+  "tags": [
+    "buttons",
+    "slider",
+    "confirm",
+    "payment",
+    "deploy",
+    "滑动确认",
+    "支付",
+    "physics",
+    "spring"
+  ],
+  "params": [
+    {
+      "name": "theme",
+      "label": "Business theme",
+      "label_en": "Business theme",
+      "label_zh": "业务主题",
+      "type": "select",
+      "options": [
+        "pay",
+        "deploy",
+        "approve"
+      ],
+      "default": "pay"
+    },
+    {
+      "name": "threshold",
+      "label": "Confirm threshold (%)",
+      "label_en": "Confirm threshold (%)",
+      "label_zh": "确认触发阈值",
+      "type": "number",
+      "min": 70,
+      "max": 95,
+      "step": 1,
+      "default": 85
+    }
+  ],
+  "prompt": "Integrate the <pg-tactile-slide-to-confirm> Web Component from Peng Let for a recessed 296x58px physical slide-to-confirm rail with brushed porcelain (light) and anodized titanium (dark) craft. Dragging the specular thumb pulls a luminous gradient fill behind it while fading the shimmering prompt; releasing below threshold (default 85%) triggers damped harmonic spring rebound, while releasing ≥85% elastically contracts the rail into a centered 900ms spinner orb before blooming into a success pill with animated checkmark, high-DPR Canvas micro-particles, and a ↺ reset button. Switch between Pay $48 (#10B981), Deploy v2.4 (#2563EB), and Approve Agent (#E11D48) via bottom capsules or theme/threshold params, and listen for pg-confirm-complete and pg-confirm-reset events.",
+  "prompt_sections": {
+    "en": {
+      "goal": "Prevent accidental high-stakes actions (payments, production deploys, AI agent approvals) with an unmistakably tactile physical slide-to-confirm rail that rewards completion with spring morphing.",
+      "layout": "316x146px stage layering a high-DPR micro-particle Canvas over a 296x58px recessed stadium rail housing a 48x48px specular thumb, shimmering prompt text with drifting ›› chevrons, and a bottom 3-theme switcher capsule (Pay $48 · Deploy v2.4 · Approve Agent).",
+      "states": "Idle shows brushed recessed rail with traveling light sheen; dragging tracks PointerEvents 1:1 and arms the thumb at ≥85%; releasing early rebounds via harmonic spring; releasing at ≥85% contracts rail width (296px → 58px) into a 900ms loading spinner, then expands to a 244px confirmed pill with checkmark, micro-particle scatter, and ↺ reset.",
+      "motion": "Rebound solves 60fps harmonic spring (k=300, c=18.8) with subtle zero-crossing overshoot; width morphs across 360ms cubic-bezier(0.32, 1.18, 0.36, 1); checkmark strokes over 360ms alongside 18 high-DPR Canvas particles with exponential drag; zoom-safe drag coordinates and honors prefers-reduced-motion."
+    },
+    "zh": {
+      "goal": "以高工艺实体内凹滑动确认轨防范支付、生产发布与 Agent 审批等高危误触，并在确认瞬间提供极具仪式感的收缩加载与成功绽放反馈。",
+      "layout": "316×146px 舞台叠加高 DPR 微粒子 Canvas，居中排布 296×58px 内凹精工滑轨、48×48px 立体高光滑块与扫光提示文案，底部配三套业务场景切换胶囊（Pay $48 · Deploy v2.4 · Approve Agent）。",
+      "states": "静止态展现拉丝轨道质感与流动扫光；PointerEvents 拖拽实时拉出流光渐变条并渐隐提示，达到 ≥85% 滑块点亮待确认；未达阈值松手弹性过冲回弹；达到阈值收缩为 58px 居中加载圆 900ms，随即绽放为 244px 成功胶囊与微粒子扩散及 ↺ 重置键。",
+      "motion": "未达阈值以 60fps 阻尼谐振弹簧（k=300, c=18.8）带微过冲弹回起点；轨道宽度以 360ms cubic-bezier(0.32, 1.18, 0.36, 1) 弹性收缩与绽放；成功对勾 360ms 描边并释放 18 颗高 DPR Canvas 扩散粒子；拖拽坐标兼容 CSS zoom，完整适配 prefers-reduced-motion。"
+    }
+  },
+  "use_cases": {
+    "en": [
+      "Checkout payment authorization, one-slide crypto/fiat transfers, and subscription upgrades",
+      "Production CI/CD deployment gates, database migrations, and destructive action confirmations",
+      "High-stakes AI agent tool-call approvals requiring intentional human sign-off"
+    ],
+    "zh": [
+      "电商/SaaS 快捷支付确认、转账授权与大额订单提交防误触",
+      "生产环境发布部署、数据库变更与不可逆高危操作的二次确认轨",
+      "AI Agent 敏感工具调用与自动化执行前的人工强意图审批"
+    ]
+  }
+}

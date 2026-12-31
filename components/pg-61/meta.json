@@ -1,0 +1,102 @@
+{
+  "id": "pg-61",
+  "name": "Voice Note Waveform Pill",
+  "name_en": "Voice Note Waveform Pill",
+  "name_zh": "可拖拽声波语音条",
+  "slug": "voice-note-waveform-pill",
+  "category": "AI & Voice",
+  "category_en": "AI & Voice",
+  "category_zh": "AI 语音",
+  "categories": [
+    "ai"
+  ],
+  "platforms": [
+    "app"
+  ],
+  "description": "Sculpted 56px voice message capsule with a morphing 38px play/pause button, 28 scrubbable acoustic bars with warm-orange progress fill and live playhead pulse, countdown timer, and 1×/1.5×/2× speed toggle.",
+  "description_en": "Sculpted 56px voice message capsule with a morphing 38px play/pause button, 28 scrubbable acoustic bars with warm-orange progress fill and live playhead pulse, countdown timer, and 1×/1.5×/2× speed toggle.",
+  "description_zh": "56px 圆润精工语音消息胶囊：左侧 38px 高对比播放/暂停键平滑形变，中部 28 根圆角声波条支持点击与触屏拖拽精准跳转（已播暖橙 #FD6D20，播放中指针附近实时律动），右侧配等宽倒计时与 1×/1.5×/2× 机械倍速切换键。",
+  "tags": [
+    "voice",
+    "audio",
+    "waveform",
+    "player",
+    "scrub",
+    "speed",
+    "message",
+    "pill"
+  ],
+  "params": [
+    {
+      "name": "playing",
+      "label": "Playback state",
+      "label_en": "Playback state",
+      "label_zh": "播放状态",
+      "type": "boolean",
+      "default": false
+    },
+    {
+      "name": "speed",
+      "label": "Playback speed",
+      "label_en": "Playback speed",
+      "label_zh": "播放倍速",
+      "type": "select",
+      "options": [
+        "1x",
+        "1.5x",
+        "2x"
+      ],
+      "default": "1x"
+    },
+    {
+      "name": "progress",
+      "label": "Progress (%)",
+      "label_en": "Progress (%)",
+      "label_zh": "播放进度 (%)",
+      "type": "number",
+      "min": 0,
+      "max": 100,
+      "step": 1,
+      "default": 42
+    },
+    {
+      "name": "tone",
+      "label": "Capsule tone",
+      "label_en": "Capsule tone",
+      "label_zh": "胶囊色调",
+      "type": "select",
+      "options": [
+        "ceramic",
+        "dark-pill"
+      ],
+      "default": "ceramic"
+    }
+  ],
+  "prompt": "Integrate the <pg-voice-note-waveform-pill> Web Component from Penglet for a 56px scrubbable voice note capsule featuring a morphing play/pause button, 28 acoustic bars with warm-orange fill and real-time playhead animation, monospace countdown, and 1x/1.5x/2x speed pill. Load component.js as an ES module with zero dependencies. Configure playing, speed (1x/1.5x/2x), progress (0-100), and tone (ceramic/dark-pill), and listen to pg-voice-toggle, pg-voice-seek, and pg-voice-speed events.",
+  "prompt_sections": {
+    "en": {
+      "goal": "Deliver a tactile, silent-visual voice message player with precision waveform scrubbing, real speed-scaled progression, and crisp hardware-inspired controls.",
+      "layout": "Borderless stage hosting a 286x56px rounded-pill capsule (ceramic adaptive light/dark or dark-pill warm charcoal) containing a 38px circular high-contrast Play/Pause button on the left, 28 varied rounded acoustic bars across the center, and a tabular-nums countdown (0:14) paired with a 24px speed toggle pill (1× / 1.5× / 2×) on the right.",
+      "states": "Rests at 42% warm-orange progress (0:14 remaining of 24s); clicking Play advances smoothly at 1x, 1.5x, or 2x speed and auto-resets to 0% on completion; clicking or dragging horizontally along the bars scrubs progress with instant scale-compensated precision; clicking the speed pill cycles 1× -> 1.5× -> 2× with warm-orange active highlight.",
+      "motion": "Play triangle and Pause twin bars cross-morph via 220ms cubic-bezier(0.34, 1.4, 0.64, 1) scale/rotation (0.6->1, ±25deg) plus a 220ms warm-orange focus ring; active playback runs a 60fps requestAnimationFrame loop modulating 3-4 bars near the playhead with sinusoidal scaleY(±24%) while scrubbing lifts the touched bar scaleY(1.18); speed pill snaps at 150ms cubic-bezier(0.34, 1.56, 0.64, 1) with full prefers-reduced-motion fallback."
+    },
+    "zh": {
+      "goal": "打造一枚触感精工、支持精准声波拖拽与真实倍速推进的语音消息胶囊，为聊天、播客与语音备忘录提供高完成度交互体验。",
+      "layout": "直接悬浮于微点阵展台的 286×56px 圆角语音胶囊（支持随主题自适应的 ceramic 陶瓷态与恒定暖炭黑 dark-pill 态），左侧 38px 高对比圆形播放/暂停键，中部 28 根高低错落的圆角声波竖条，右侧等宽倒计时（0:14）与 24px 倍速微胶囊（1× / 1.5× / 2×）。",
+      "states": "默认停驻 42% 暖橙进度（剩余 0:14 / 总长 24s）；点击播放后按当前倍速（1× / 1.5× / 2×）真实推进，播完自动归零停止；直接在声波条上点击或左右拖拽可自动补偿缩放比精准跳转；点击倍速键循环切换并在非 1× 时亮起暖橙微标。",
+      "motion": "播放三角形与双竖暂停条以 220ms cubic-bezier(0.34, 1.4, 0.64, 1) 完成缩放旋转互换（scale 0.6↔1、±25deg）并点亮柔和暖橙外晕；播放期间以 60fps requestAnimationFrame 驱动指针附近 3-4 根声波条做 ±24% 正弦微律动，拖拽时指针处声波条轻抬 scaleY(1.18)；倍速键以 150ms 弹簧回弹，完整支持 prefers-reduced-motion 降级。"
+    }
+  },
+  "use_cases": {
+    "en": [
+      "Messaging apps, team chats, and AI voice-memo timelines with inline scrubbable audio bubbles",
+      "Podcast clip previews, audio comments, and customer support call snippets",
+      "Mobile-first social feeds requiring fast 1.5x/2x playback speed switching inside compact pills"
+    ],
+    "zh": [
+      "即时通讯、团队协作与 AI 语音备忘录时间线中的语音消息气泡",
+      "播客片段试听、语音评论与客服录音摘要播放条",
+      "移动端高频支持 1.5×/2× 倍速与单指声波拖拽跳转的轻量音频控件"
+    ]
+  }
+}

@@ -1,0 +1,106 @@
+{
+  "id": "pg-112",
+  "name": "Shredder Delete Button",
+  "name_en": "Shredder Delete Button",
+  "name_zh": "碎纸机确认删除按钮",
+  "slug": "shredder-delete-button",
+  "category": "Buttons",
+  "category_en": "Buttons",
+  "category_zh": "按钮",
+  "categories": [
+    "buttons"
+  ],
+  "platforms": [
+    "web"
+  ],
+  "description": "Two-step Swiss-industrial destructive confirmation pill. First click opens a precision top slot that slides up a miniature warm-white document card while transitioning the capsule to vermilion-red Confirm Shred (with a 3s auto-cancel timer and inline × cancel button). Second click pulls the paper slip smoothly into the feed slot with subtle mechanical vibration, ejecting 6–10 high-DPR Canvas 2D fluttering paper strips from the bottom slit before morphing into a calm Deleted + Undo state.",
+  "description_en": "Two-step Swiss-industrial destructive confirmation pill. First click opens a precision top slot that slides up a miniature warm-white document card while transitioning the capsule to vermilion-red Confirm Shred (with a 3s auto-cancel timer and inline × cancel button). Second click pulls the paper slip smoothly into the feed slot with subtle mechanical vibration, ejecting 6–10 high-DPR Canvas 2D fluttering paper strips from the bottom slit before morphing into a calm Deleted + Undo state.",
+  "description_zh": "瑞士极简工业风二段式安全删除胶囊。首次点击在按钮顶部细槽中优雅滑出一张印有极简横线与橙色页眉的暖白微型文档卡，按钮切换为朱砂红 Confirm Shred 警示态（内置 3 秒自动柔和取消进度线及右侧 × 取消键）；二次点击将纸卡顺滑吸入细槽并伴随细腻机械微震，同时底部细槽通过高 DPR Canvas 2D 物理模拟吐出 6–10 条带重力与微摆动渐隐飘落的细纸条，随后平滑形变为克制的 Deleted + 可点击 Undo 恢复态。",
+  "tags": [
+    "buttons",
+    "delete",
+    "confirm",
+    "shredder",
+    "destructive",
+    "undo",
+    "canvas",
+    "micro-interaction"
+  ],
+  "params": [
+    {
+      "name": "label",
+      "label": "Idle label",
+      "label_en": "Idle label",
+      "label_zh": "初始文案",
+      "type": "text",
+      "default": "Delete File"
+    },
+    {
+      "name": "confirm-label",
+      "label": "Confirm label",
+      "label_en": "Confirm label",
+      "label_zh": "确认态文案",
+      "type": "text",
+      "default": "Confirm Shred"
+    },
+    {
+      "name": "timeout",
+      "label": "Auto-cancel (s)",
+      "label_en": "Auto-cancel (s)",
+      "label_zh": "自动取消倒计时（秒）",
+      "type": "number",
+      "min": 2,
+      "max": 6,
+      "step": 1,
+      "default": 3
+    },
+    {
+      "name": "strips",
+      "label": "Paper strips",
+      "label_en": "Paper strips",
+      "label_zh": "碎纸条数量",
+      "type": "number",
+      "min": 6,
+      "max": 10,
+      "step": 1,
+      "default": 8
+    },
+    {
+      "name": "reset",
+      "label": "Reset state",
+      "label_en": "Reset state",
+      "label_zh": "重置状态",
+      "type": "action",
+      "action": "reset",
+      "button_en": "Reset",
+      "button_zh": "重置"
+    }
+  ],
+  "prompt": "Integrate the <pg-shredder-delete-button> Web Component from Peng Let for a tactile two-step destructive confirmation button. Features a precision top paper-feed slit that raises a warm-white miniature document card on first click (entering vermilion-red Confirm Shred state with 3s auto-cancel timer and × cancel button), pulls the slip into the slot with restrained mechanical vibration on second click, ejects fluttering paper strips on a high-DPR Canvas 2D layer from the bottom slit, and morphs into a calm Deleted pill with a clickable Undo action. Configure label, confirm-label, timeout, and strips, and listen for pg-shred-confirm, pg-shred-cancel, and pg-shred-undo events.",
+  "prompt_sections": {
+    "en": {
+      "goal": "Prevent accidental destructive deletions without jarring modal interruptions by turning two-step confirmation into a physical paper-shredding micro-interaction with clear Undo recovery.",
+      "layout": "280x176px centered stage holding a 44px ceramic pill button flanked by top/bottom precision shredder slots, an overflow-clipped upper feed chamber for the 66x46px warm-white document slip, an inline 36px cancel × / Undo pill, and a 280x74px high-DPR Canvas discharge zone below.",
+      "states": "idle shows matte ceramic Delete File with a 1.8px trash glyph; first click transitions to vermilion-red Confirm Shred while raising the document card and ticking a 3s hairline auto-cancel timer alongside ×; second click enters shredding (slip pulled in, chassis shudders, 6–10 paper strips fall and fade); finishes in calm muted Deleted + Hermès-orange Undo pill.",
+      "motion": "Document slip emerges with spring overshoot (320ms cubic-bezier(0.22, 1.24, 0.36, 1)) and feeds downward over 420ms; chassis applies a 440ms ±1.1px damped vibration while 60fps Canvas 2D simulates gravity, sinusoidal sway, and fade-out for each strip; honors prefers-reduced-motion cleanly."
+    },
+    "zh": {
+      "goal": "用实体碎纸机二段确认交互替代打断心流的模态警告窗，既有效防止误删，又保留优雅的 Undo 撤销安全感。",
+      "layout": "280×176px 居中舞台：中央为 44px 高精密陶瓷胶囊按钮与上下细槽口，上方为裁切进纸仓（内含 66×46px 带折角与橙色页眉线的暖白微型文档卡），右侧按需浮现 36px 取消 × 或 Undo 胶囊，下方无缝衔接 280×74px 高 DPR Canvas 碎纸飘落区。",
+      "states": "idle 呈克制哑光陶瓷态 Delete File；首次点击切换为朱砂红 Confirm Shred 并从顶部滑出纸卡，底部细线 3 秒自动倒计时回退，右侧出现 × 取消键；二次点击进入 shredding 吸入纸卡、机身微震并从底槽吐出 6–10 条带微印迹的纸条；结束后收敛为柔和 Deleted 与爱马仕橙 Undo 恢复键。",
+      "motion": "纸卡以 320ms 弹性过冲（cubic-bezier(0.22, 1.24, 0.36, 1)）滑出、420ms 顺滑吸入；机身伴随 440ms ±1.1px 衰减微震，60fps 高 DPR Canvas 2D 实时计算每条纸屑的重力加速、正弦微摆与渐隐消散；完整适配 prefers-reduced-motion。"
+    }
+  },
+  "use_cases": {
+    "en": [
+      "Inline file, document, or workspace deletion inside SaaS dashboards without blocking confirmation modals",
+      "Account danger-zone actions, API key revocation, and draft cleanup toolbars",
+      "Mobile and web creative tools needing memorable yet restrained destructive feedback with Undo"
+    ],
+    "zh": [
+      "SaaS 仪表盘与云盘中的文件/文档行内安全删除，避免弹窗频繁打断操作流",
+      "设置页高危区操作、API 密钥吊销与草稿清理工具条",
+      "注重手感与细节品质的 Web/App 创作工具中带可撤销机制的删除按钮"
+    ]
+  }
+}

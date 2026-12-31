@@ -1,0 +1,86 @@
+{
+  "id": "pg-149",
+  "name": "Luminous Step-by-Step Pipeline",
+  "name_en": "Luminous Step-by-Step Pipeline",
+  "name_zh": "翡翠光轨多步任务流程条",
+  "slug": "luminous-step-pipeline",
+  "category": "Data",
+  "category_en": "Data",
+  "category_zh": "数据进度",
+  "categories": [
+    "data"
+  ],
+  "platforms": [
+    "web"
+  ],
+  "description": "Wide matte neutral obsidian instrument panel (296x164px, 22px radius) built around a single pure Emerald Laser Green (#10B981 / #34D399) optical rail with zero multi-color gradients. Top status row pairs Release Pipeline with live stage telemetry (defaulting to Step 3 of 4 · Testing). Center track aligns 4 evenly spaced nodes (Plan → Build → Test → Ship): completed stages glow solid emerald with crisp checkmarks, the active stage pulses with a breathing halo, and upcoming stages rest in recessed dark titanium—linked by a spring-animated 2px luminous rail carrying a continuous drifting light photon. Clicking any node jumps smoothly to that step; bottom dark-glass ← Prev and Next Stage → buttons step through the pipeline, turning into Complete on stage 4 to unleash a full-rail monochrome sweep pulse and ✓ All 4 Stages Shipped with ↺ Restart. Includes 4 pure monochrome dots beneath (Emerald, Cobalt, Amber, Pure White).",
+  "description_en": "Wide matte neutral obsidian instrument panel (296x164px, 22px radius) built around a single pure Emerald Laser Green (#10B981 / #34D399) optical rail with zero multi-color gradients. Top status row pairs Release Pipeline with live stage telemetry (defaulting to Step 3 of 4 · Testing). Center track aligns 4 evenly spaced nodes (Plan → Build → Test → Ship): completed stages glow solid emerald with crisp checkmarks, the active stage pulses with a breathing halo, and upcoming stages rest in recessed dark titanium—linked by a spring-animated 2px luminous rail carrying a continuous drifting light photon. Clicking any node jumps smoothly to that step; bottom dark-glass ← Prev and Next Stage → buttons step through the pipeline, turning into Complete on stage 4 to unleash a full-rail monochrome sweep pulse and ✓ All 4 Stages Shipped with ↺ Restart. Includes 4 pure monochrome dots beneath (Emerald, Cobalt, Amber, Pure White).",
+  "description_zh": "296×164px 深邃中性黑曜石宽幅仪表面板（22px 圆角），通体严守单一高饱和纯翡翠激光绿（#10B981 / #34D399）单色光学主轴。顶部左侧显示 Release Pipeline，右侧实时反馈阶段状态（默认 Step 3 of 4 · Testing）；中部横排 4 枚等距节点（Plan → Build → Test → Ship），默认停在第 3 步 Test（已完成节点为实心发光翡翠绿对勾，进行中节点带呼吸脉冲光环，待机节点为暗钛金属质感），之间以 2px 高亮流光轨道相连并有细腻光点持续缓慢右流；支持直接点击任意节点让光轨以弹簧缓动延伸或回缩，底部配 ← Prev 与 Next Stage → 深色玻璃按键，推进到第 4 步点击 Complete 后整条轨道爆发一道翡翠绿扫光脉冲，状态切为 ✓ All 4 Stages Shipped 并切换为 ↺ Restart；卡下配 4 颗纯单色切换点（Emerald / Cobalt / Amber / White）。",
+  "tags": [
+    "pipeline",
+    "stepper",
+    "progress",
+    "workflow",
+    "stages",
+    "emerald",
+    "流程",
+    "进度",
+    "任务",
+    "光轨",
+    "obsidian"
+  ],
+  "params": [
+    {
+      "name": "step",
+      "label": "Current step",
+      "label_en": "Current step",
+      "label_zh": "当前步骤",
+      "type": "number",
+      "min": 1,
+      "max": 4,
+      "step": 1,
+      "default": 3
+    },
+    {
+      "name": "hue",
+      "label": "Rail monochrome color",
+      "label_en": "Rail monochrome color",
+      "label_zh": "光轨纯色",
+      "type": "select",
+      "options": [
+        "emerald",
+        "cobalt",
+        "amber",
+        "white"
+      ],
+      "default": "emerald"
+    }
+  ],
+  "prompt": "Integrate the <pg-luminous-step-pipeline> Web Component from Peng Let for a 296x164px matte neutral obsidian release pipeline panel (22px radius) lit strictly in pure monochrome Emerald Laser Green (#10B981/#34D399, optional Cobalt, Amber, Pure White). Top bar pairs Release Pipeline with live stage text (default Step 3 of 4 · Testing). Center rail aligns 4 interactive nodes (Plan, Build, Test, Ship) with solid luminous checkmarks for completed steps, a breathing pulse halo for the active step, recessed dark-titanium rings for pending steps, and a spring-animated 2px glowing track with a subtle drifting light pulse. Bottom dark-glass ← Prev and Next Stage → buttons step forward and back, switching to Complete on step 4 to trigger a full-rail monochrome sweep pulse, ✓ All 4 Stages Shipped, and ↺ Restart. Configure step (1–4) and hue attributes, and listen for pg-pipeline-change and pg-pipeline-complete events.",
+  "prompt_sections": {
+    "en": {
+      "goal": "Transform multi-step deployment and workflow progress into a razor-sharp obsidian optical instrument with a spring-driven luminous rail, breathing active-node halo, and celebratory completion sweep.",
+      "layout": "312x212px stage floating a 296x164px 22px-radius matte obsidian panel (1px micro-metal top bevel, restrained bottom monochrome subsurface bleed): top Release Pipeline + live stage telemetry row, middle 4-node optical rail (Plan / Build / Test / Ship) with centered 2px luminous progress track, bottom ← Prev & Next Stage → dark-glass controls, and 4 pure monochrome dots beneath.",
+      "states": "Defaults to step 3 (Test) in pure Emerald Laser Green (#10B981/#34D399) with Plan and Build checked, Test pulsing, and Ship idle; clicking any node or ← Prev / Next Stage → extends or retracts the glowing track cleanly; clicking Complete on step 4 checks all 4 nodes, fires a full-panel monochrome sweep pulse, displays ✓ All 4 Stages Shipped, and flips the action button to ↺ Restart.",
+      "motion": "380ms cubic-bezier(0.32, 1.24, 0.36, 1) spring scaleX track transitions, 2.2s continuous photon stream drifting rightward along the lit rail, 1.8s breathing ring pulse on the active node, 680ms completion light-wave sweep, and full prefers-reduced-motion compliance."
+    },
+    "zh": {
+      "goal": "将多步骤发布与任务流程条打造成黑曜石单色激光仪表面板，以弹簧流光轨道、呼吸脉冲进行态与完成瞬间的全轨扫光脉冲呈现清晰利落的工程级进度反馈。",
+      "layout": "312×212px 舞台悬浮 296×164px、22px 圆角中性黑曜石宽幅面板（1px 顶边微金属高光与底部克制单色次表面微光）：顶部 Release Pipeline 与实时阶段文案、中部 4 节点等距光轨（Plan / Build / Test / Ship）及 2px 发光轨道、底部 ← Prev / Next Stage → 深色玻璃控制键，卡下配 4 颗纯单色切换点。",
+      "states": "默认纯翡翠激光绿（#10B981/#34D399）停在第 3 步 Test（前两步实心发光对勾，第 3 步呼吸脉冲光环，第 4 步暗钛待机）；点击任意节点或底部按键平滑延伸/回缩光轨；推进至第 4 步点击 Complete 触发全轨扫光脉冲，4 节点全部亮勾，状态切为 ✓ All 4 Stages Shipped，按钮切换为 ↺ Restart。",
+      "motion": "光轨延伸/回缩采用 380ms cubic-bezier(0.32, 1.24, 0.36, 1) 弹簧缓动，已点亮轨道内以 2.2s 周期缓慢向右流动微光粒子，当前节点带 1.8s 呼吸光环，完成瞬间爆发 680ms 扫光脉冲，完整遵循 prefers-reduced-motion。"
+    }
+  },
+  "use_cases": {
+    "en": [
+      "CI/CD release pipelines, build deployment trackers, and AI agent multi-stage execution monitors",
+      "Checkout, onboarding, and multi-step wizard progress headers in SaaS web dashboards",
+      "Monochrome high-contrast obsidian telemetry panels engineered for light and dark UIs"
+    ],
+    "zh": [
+      "CI/CD 发布流水线、云端构建部署追踪与 AI Agent 多阶段任务执行看板",
+      "SaaS 控制台多步骤引导、审批流与订单履约进度仪表条",
+      "严守纯单色光学美学、在浅色与暗色网页界面均能精准聚焦的精密进度组件"
+    ]
+  }
+}

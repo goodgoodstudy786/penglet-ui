@@ -1,0 +1,92 @@
+{
+  "id": "pg-135",
+  "name": "Iridescent Plasma AI Voice Orb",
+  "name_en": "Iridescent Plasma AI Voice Orb",
+  "name_zh": "极光等离子 AI 语音触发球",
+  "slug": "iridescent-plasma-voice-orb",
+  "category": "AI & Voice",
+  "category_en": "AI & Voice",
+  "category_zh": "AI 语音",
+  "categories": [
+    "ai"
+  ],
+  "platforms": [
+    "app"
+  ],
+  "description": "High-DPR Canvas 2D plasma AI voice orb (184x184px optical field) featuring a machined 84px obsidian mirror-glass trigger core with a 1px top specular highlight and glowing mic-sparkle SVG, wrapped by three interwoven rotating high-saturation plasma ribbons (default Nebula: neon rose #EC4899, electric violet #8B5CF6, glacial cyan #22D3EE) over a contrast-locked volumetric corona that stays luminous in both light and dark galleries. Clicking expands the rings into multi-frequency resonant fluid acoustics, morphs the core into live voiceprint bars, and expands the obsidian status capsule from Tap to Speak into a real-time timer with streaming speech captions. Includes Nebula, Cyber Cyan, and Solar Flare theme dots.",
+  "description_en": "High-DPR Canvas 2D plasma AI voice orb (184x184px optical field) featuring a machined 84px obsidian mirror-glass trigger core with a 1px top specular highlight and glowing mic-sparkle SVG, wrapped by three interwoven rotating high-saturation plasma ribbons (default Nebula: neon rose #EC4899, electric violet #8B5CF6, glacial cyan #22D3EE) over a contrast-locked volumetric corona that stays luminous in both light and dark galleries. Clicking expands the rings into multi-frequency resonant fluid acoustics, morphs the core into live voiceprint bars, and expands the obsidian status capsule from Tap to Speak into a real-time timer with streaming speech captions. Includes Nebula, Cyber Cyan, and Solar Flare theme dots.",
+  "description_zh": "舞台中央悬浮 184×184px 高 DPR Canvas 等离子光学场，核心为直径 84px 的暗曜石镜面玻璃实体按钮（带 1px 顶部镜面高光与居中发光麦克风星芒图标），外围包裹 3 层交织旋转的高饱和等离子流光环（默认 Nebula 星云：霓虹玫红 #EC4899 + 电光紫 #8B5CF6 + 冰川青 #22D3EE），在暗色核心外形成通透饱满、浅暗双主题绝不发灰的体积辉光。点击切入聆听态后，光环瞬间扩张为多频共振流体声波，中心切换跳动声纹，下方暗曜石胶囊从 Tap to Speak 丝滑展开为带呼吸点的实时计时与流式语音转写，底部配 3 套高饱和光环主题切换点。",
+  "tags": [
+    "voice",
+    "ai",
+    "ai-voice",
+    "plasma",
+    "aurora",
+    "orb",
+    "语音",
+    "光环",
+    "极光",
+    "obsidian"
+  ],
+  "params": [
+    {
+      "name": "theme",
+      "label": "Aura theme",
+      "label_en": "Aura theme",
+      "label_zh": "光环主题",
+      "type": "select",
+      "options": [
+        "nebula",
+        "cyan",
+        "solar"
+      ],
+      "default": "nebula"
+    },
+    {
+      "name": "listening",
+      "label": "Listening mode",
+      "label_en": "Listening mode",
+      "label_zh": "聆听状态",
+      "type": "boolean",
+      "default": false
+    },
+    {
+      "name": "energy",
+      "label": "Energy intensity (%)",
+      "label_en": "Energy intensity (%)",
+      "label_zh": "能量跃动强度",
+      "type": "number",
+      "min": 30,
+      "max": 100,
+      "step": 1,
+      "default": 78
+    }
+  ],
+  "prompt": "Integrate the <pg-iridescent-plasma-voice-orb> Web Component from Peng Let for a high-saturation obsidian & plasma AI voice trigger orb. Renders a 184x184px high-DPR Canvas 2D optical field (DPR >= 2) with three interwoven rotating multi-harmonic plasma rings (Nebula #EC4899/#8B5CF6/#22D3EE, Cyber Cyan #06B6D4/#3B82F6/#67E8F9, Solar Flare #F97316/#FACC15/#F43F5E) encircling an 84px obsidian mirror-glass trigger button with a 1px specular rim and glowing mic-sparkle SVG. Clicking toggles Listening mode: rings surge outward into fluid acoustic resonance, the center morphs into live animated voiceprint bars, and the obsidian pill morphs from Tap to Speak into a live ticking timer and streaming voice transcript. Configure theme (nebula/cyan/solar), listening (true/false), and energy (30–100), and listen for pg-voice-change events.",
+  "prompt_sections": {
+    "en": {
+      "goal": "Craft a flagship multimodal AI voice orb that combines an obsidian mirror-glass tactile trigger with volumetric, multi-layered plasma light ribbons that stay vivid and non-muddy on both light and dark backgrounds.",
+      "layout": "284x268px stage centering a 184x184px high-DPR Canvas optical arena around an 84px spherical obsidian core button (1px top specular highlight, mic + AI sparkle SVG / 5-bar equalizer), an expanding obsidian status pill underneath (132px idle → 252px listening), and 3 high-saturation aura theme dots at the base.",
+      "states": "Idle breathes and counter-rotates three interlaced plasma rings with Tap to Speak; clicking triggers Listening mode with an immediate expansion impulse, multi-harmonic acoustic waves, dancing 5-bar voiceprint, pulsing red/cyan live dot, ticking timer (00:02.4), and streaming captions (\"Build a glass dock...\"); clicking again contracts smoothly back to idle.",
+      "motion": "60fps Canvas 2D multi-harmonic spline rendering at Math.max(devicePixelRatio, 2) with exponential state transitions, damped expansion burst, 360ms cubic-bezier(0.34, 1.32, 0.64, 1) status pill width morph, and full prefers-reduced-motion fallback."
+    },
+    "zh": {
+      "goal": "打造极具视觉冲击力的 AI 多模态语音触发球，将暗曜石镜面实体核心与三层交织高饱和等离子流光环融为一体，在浅色与暗色展馆中均保持通透饱满的体积辉光。",
+      "layout": "284×268px 舞台居中呈现 184×184px 高 DPR Canvas 光学场与直径 84px 暗曜石镜面核心按钮（1px 顶部高光弧与发光麦克风星芒 / 5 柱跳动声纹），下方悬浮可弹性展开的暗曜石状态胶囊（132px → 252px）与底部 3 色高饱和光环主题切换点。",
+      "states": "静置态下 3 层等离子光环优雅呼吸交错旋转，胶囊显示 Tap to Speak；点击切入聆听态后瞬间触发扩张脉冲与多频流体声波共振，中心切换实时声纹，胶囊展开显示呼吸红青点、实时毫秒计时与流式语音转写（如 00:02.4 · \"Build a glass dock...\"），再次点击平滑收束回静置态。",
+      "motion": "Canvas 像素比强制锁定 Math.max(devicePixelRatio, 2)，60fps 多谐波平滑闭环样条插值 + 阻尼扩张脉冲 + 360ms cubic-bezier(0.34, 1.32, 0.64, 1) 胶囊形变动画，完整遵循 prefers-reduced-motion。"
+    }
+  },
+  "use_cases": {
+    "en": [
+      "Hero multimodal AI voice assistant triggers for web apps, copilots, and mobile voice sheets",
+      "Real-time speech-to-action command hubs with live waveform resonance and streaming transcription",
+      "High-contrast obsidian luminous showcase triggers that pop equally on light and dark interfaces"
+    ],
+    "zh": [
+      "AI 语音助手与多模态 Agent 的核心悬浮语音触发球与实时对话入口",
+      "语音指令工作台的实时声波共振反馈与流式语音转写状态胶囊",
+      "在浅色与暗色界面中都能一眼抓住视觉焦点的旗舰级黑曜石光效交互球"
+    ]
+  }
+}

@@ -1,0 +1,109 @@
+{
+  "id": "pg-102",
+  "name": "Elastic String Bead Nav",
+  "name_en": "Elastic String Bead Nav",
+  "name_zh": "物理弹线跃珠底栏",
+  "slug": "elastic-string-bead-nav",
+  "category": "Navigation",
+  "category_en": "Navigation",
+  "category_zh": "导航",
+  "categories": [
+    "navigation"
+  ],
+  "platforms": [
+    "app"
+  ],
+  "description": "High-DPR 60fps Canvas 2D ceramic bottom navigation bar (296px wide, #FFFFFF light / matte warm charcoal #18181B dark) topped by a tensioned 1.5px metallic elastic string and a 10px cinnabar-vermilion bead (#E5482B) with specular catchlight. Clicking or dragging across 5 minimalist destinations (Home / Explore / Messages / Saved / Profile) launches the bead along a crisp parabolic arc—plucking the string upward on takeoff, denting the landing point downward, and ringing out 2-3 damped harmonic oscillations paired with a soft Web Audio plucked-string note.",
+  "description_en": "High-DPR 60fps Canvas 2D ceramic bottom navigation bar (296px wide, #FFFFFF light / matte warm charcoal #18181B dark) topped by a tensioned 1.5px metallic elastic string and a 10px cinnabar-vermilion bead (#E5482B) with specular catchlight. Clicking or dragging across 5 minimalist destinations (Home / Explore / Messages / Saved / Profile) launches the bead along a crisp parabolic arc—plucking the string upward on takeoff, denting the landing point downward, and ringing out 2-3 damped harmonic oscillations paired with a soft Web Audio plucked-string note.",
+  "description_zh": "高 DPR 60fps 原生 Canvas 2D 驱动的 296px 白瓷物理弹线底部导航栏（深色模式哑光暖炭黑 #18181B），内排首页 / 发现 / 消息 / 收藏 / 我的 5 枚精细线性图标与选中微标。顶边水平绷着一条 1.5px 金属细弦，10px 饱满朱砂红圆珠（#E5482B，带镜面高光）停驻于激活项上方；点击切换时红珠沿抛物线跃起，起跳瞬间向上轻拉弹线，落点瞬间压出清晰凹痕并触发 2–3 次真实阻尼简谐余震，支持按住横拖实时预览、连续快点无缝打断衔接与落点 Web Audio 拨弦微音。",
+  "tags": [
+    "navigation",
+    "bottom-nav",
+    "elastic",
+    "string",
+    "bead",
+    "physics",
+    "harmonic",
+    "canvas",
+    "ceramic",
+    "audio"
+  ],
+  "params": [
+    {
+      "name": "active",
+      "label": "Active tab (0-4)",
+      "label_en": "Active tab (0-4)",
+      "label_zh": "激活入口 (0-4)",
+      "type": "select",
+      "options": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "default": "0"
+    },
+    {
+      "name": "accent",
+      "label": "Bead accent",
+      "label_en": "Bead accent",
+      "label_zh": "跃珠强调色",
+      "type": "select",
+      "options": [
+        "vermilion",
+        "amber",
+        "cobalt",
+        "ink"
+      ],
+      "default": "vermilion"
+    },
+    {
+      "name": "tension",
+      "label": "String tension",
+      "label_en": "String tension",
+      "label_zh": "弹线张力",
+      "type": "select",
+      "options": [
+        "bouncy",
+        "crisp"
+      ],
+      "default": "bouncy"
+    },
+    {
+      "name": "sound",
+      "label": "String pluck audio",
+      "label_en": "String pluck audio",
+      "label_zh": "拨弦微音效",
+      "type": "boolean",
+      "default": false
+    }
+  ],
+  "prompt": "Integrate the <pg-elastic-string-bead-nav> Web Component from Penglet for a high-DPR 60fps Canvas 2D ceramic bottom navigation bar (296px wide, #FFFFFF light / #18181B matte charcoal dark) strung with a 1.5px tensioned metallic wire and a 10px cinnabar-vermilion bead (#E5482B) hovering above 5 minimalist destinations (Home, Explore, Messages, Saved, Profile). Switching launches the bead from its live coordinates along a parabolic arc—pulling the string upward on launch, denting the landing point downward, and triggering 2-3 damped harmonic oscillations with a soft pentatonic Web Audio plucked-string note at impact. Supports horizontal press-and-drag live preview, re-tap mini-hop, keyboard navigation, and zero-jump rapid clicking. Configure active (0-4), accent (vermilion/amber/cobalt/ink), tension (bouncy/crisp), and sound, and listen to pg-string-nav-change and pg-string-nav-tap events.",
+  "prompt_sections": {
+    "en": {
+      "goal": "Turn mobile tab selection into a miniature physical acoustic instrument where a vermilion bead hops parabolically across a taut metallic string, denting the landing spot into natural decaying harmonic ripples.",
+      "layout": "Borderless stage centering a 316x106px high-DPR Canvas containing a 296x64px ceramic bar (20px radius, #FFFFFF -> #FAF9F6 light / #202024 -> #18181B dark, 1px hairline border, soft contact shadow) with 30px top arc headroom, a 1.5px tensioned metallic string pinned between end anchors along the top rim, a 10px specular cinnabar-vermilion bead (#E5482B), and 5 crisp linear icons (Home, Explore, Inbox, Saved, Profile) that deepen and reveal a 9.5px active micro-label.",
+      "states": "Defaults to active=0 (Home), accent=vermilion, tension=bouncy, and sound muted; tapping any slot launches the bead seamlessly from its current live position; re-tapping the active slot triggers an 8.5px in-place hop and gentle ripple; holding and dragging horizontally glides the bead across the string with live 4.2px weight sag and icon preview before snapping on release; supports ArrowLeft/ArrowRight/Home/End keyboard navigation.",
+      "motion": "60fps requestAnimationFrame drives parabolic flight (190-270ms distance-scaled arc, 12-21px peak with subtle velocity squash/stretch) coupled with multi-wave damped harmonic string oscillators (bouncy: k=310/c=10.6 for ~8.5px dent and 3 natural oscillations; crisp: k=560/c=20.5 for ~6px dent and 2 tight oscillations); takeoff injects an upward pluck (-150px/s) while impact triggers a low-pass filtered triangle+sine Web Audio string pluck (392-587Hz, 110-160ms decay); honors prefers-reduced-motion cleanly."
+    },
+    "zh": {
+      "goal": "将底部导航演绎为微型物理弦乐装置：白瓷底栏上方绷着真实弹性金属细线，朱红圆珠沿抛物线跃向目标入口时压出凹痕并激起清脆自然的阻尼余震。",
+      "layout": "无外框舞台居中呈现 316×106px 高 DPR Canvas，主体为 296×64px 温润白瓷圆角底座（20px radius，浅色 #FFFFFF→#FAF9F6、深色哑光暖炭黑 #202024→#18181B，1px 柔细边框与自然底影），顶边锚定 1.5px 金属弹性弦线并预留 30px 抛物线腾空空间，弦上停驻 10px 朱砂红高光圆珠（#E5482B），栏内排布 5 枚统一线宽图标及选中态 9.5px 极简微标。",
+      "states": "默认停驻 active=0（首页）、accent=vermilion、tension=bouncy、默认静音；点击任意入口从当前位置无缝起跳（高速连点绝不跳帧），再次点击当前项触发 8.5px 原地轻跳回弹；按住横拖可实时压弦滑览并高亮对应图标，松手精准落位；完整支持键盘方向键切换。",
+      "motion": "60fps requestAnimationFrame 驱动抛物线跃迁（190–270ms 随距调速、12–21px 弧高与微压扁形变）与多波阻尼简谐弦振求解（bouncy：k=310/c=10.6 下压约 8.5px 并产生 3 次自然衰减余震；crisp：k=560/c=20.5 干脆 2 次余震）；起跳瞬间向上轻拉弹线，落点瞬间触发低通滤波三角波+泛音 Web Audio 拨弦微音（392–587Hz，110–160ms 衰减）；prefers-reduced-motion 下瞬时切态。"
+    }
+  },
+  "use_cases": {
+    "en": [
+      "Tactile consumer mobile apps, creative reading apps, and audio/podcast players",
+      "Playful yet restrained C-end bottom navigation bars prioritizing mechanical physicality",
+      "High-craft micro-interaction showcases demonstrating Canvas 2D damped harmonic oscillation"
+    ],
+    "zh": [
+      "强调机械物理手感与克制高级感的移动端内容社区、阅读与播客 App 底部导航",
+      "兼具趣味阻尼余震与白瓷极简美学的 C 端跨平台主导航栏",
+      "展示高 DPR Canvas 2D 抛物线物理与真实阻尼简谐振动的高级交互参考件"
+    ]
+  }
+}

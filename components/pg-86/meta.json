@@ -1,0 +1,93 @@
+{
+  "id": "pg-86",
+  "name": "Luminous Optical Calendar",
+  "name_en": "Luminous Optical Calendar",
+  "name_zh": "浮光光学交互月历卡",
+  "slug": "luminous-optical-calendar",
+  "category": "Cards",
+  "category_en": "Cards",
+  "category_zh": "卡片",
+  "categories": [
+    "cards"
+  ],
+  "platforms": [
+    "web"
+  ],
+  "description": "Obsidian 268x258px translucent glass calendar card in deep Cobalt Blue refraction: features a DPR HTML5 Canvas pointer-tracking hover spotlight, 200ms horizontal month transitions, 260ms spring-animated glowing range ribbons with pure-white core endpoint orbs, single/range selection modes, live footer summary, and muted-by-default Web Audio glass clicks.",
+  "description_en": "Obsidian 268x258px translucent glass calendar card in deep Cobalt Blue refraction: features a DPR HTML5 Canvas pointer-tracking hover spotlight, 200ms horizontal month transitions, 260ms spring-animated glowing range ribbons with pure-white core endpoint orbs, single/range selection modes, live footer summary, and muted-by-default Web Audio glass clicks.",
+  "description_zh": "268×258px 深黑曜石通透玻璃月历卡，默认采用深海钴蓝（#3B82F6 / #60A5FA）光学折射色盘：顶部配月份切换圆键与静音微按钮，底层高 DPR Canvas 随鼠标划过日期实时渲染追光斑；默认高亮 14–18 日纯白核心钴蓝端点与半透明连带光带，支持真实切月（200ms 水平滑动）与单日/区间重选（260ms 弹簧展开）及底部精简摘要。",
+  "tags": [
+    "calendar",
+    "date-picker",
+    "range",
+    "forms",
+    "cobalt",
+    "optical",
+    "glass",
+    "canvas",
+    "audio"
+  ],
+  "params": [
+    {
+      "name": "mode",
+      "label": "Selection mode",
+      "label_en": "Selection mode",
+      "label_zh": "选择模式",
+      "type": "select",
+      "options": [
+        "range",
+        "single"
+      ],
+      "default": "range"
+    },
+    {
+      "name": "hue",
+      "label": "Optical hue",
+      "label_en": "Optical hue",
+      "label_zh": "光学色盘",
+      "type": "select",
+      "options": [
+        "cobalt",
+        "platinum",
+        "emerald",
+        "amber"
+      ],
+      "default": "cobalt"
+    },
+    {
+      "name": "sound",
+      "label": "Glass tap sound",
+      "label_en": "Glass tap sound",
+      "label_zh": "玻璃轻点音",
+      "type": "boolean",
+      "default": false
+    }
+  ],
+  "prompt": "Integrate the <pg-luminous-optical-calendar> Web Component from Penglet for a 268x258px obsidian optical glass calendar in Cobalt Blue with a DPR HTML5 Canvas pointer-tracking hover spotlight, 200ms sliding month switcher, single and date-range selection with 260ms spring-animated glowing endpoint orbs and translucent ribbon, compact summary bar, and muted-by-default Web Audio glass taps. Load component.js as an ES module with zero dependencies. Configure mode (range/single), hue (cobalt/platinum/emerald/amber), and sound, and listen to pg-optical-calendar-change events.",
+  "prompt_sections": {
+    "en": {
+      "goal": "Reimagine date and date-range selection as a tactile dark-glass optical calendar where Cobalt Blue endpoints and luminous range ribbons ripple cleanly across a spotlight-lit date grid.",
+      "layout": "268x258px deep obsidian rounded glass card (#06060A, 26px radius, 1px directional catch-light border, soft top Cobalt Blue ambient edge bleed) backed by a DPR Canvas: header displays Month Year (December 2026) with mute/unmute and circular prev/next month buttons; center hosts a crisp 7-column weekday grid (S-S) and tabular date numbers; footer displays a single-line range summary (Dec 14 – 18 · 5 days) and mode tag.",
+      "states": "Defaults to range mode in Cobalt Blue with Dec 14-18 pre-selected and sound muted; hovering any date tracks a soft refractive Canvas spotlight; clicking prev/next switches any real month/year; in range mode, 1st click sets start and 2nd click auto-orders and connects start-to-end; switching mode='single' selects individual dates cleanly.",
+      "motion": "60fps requestAnimationFrame smoothly lerps the pointer-tracking hover spotlight (46px radius) and top cobalt ambient pulse; switching months triggers a 200ms cubic-bezier(0.22,1,0.36,1) 14px horizontal slide; selecting dates pops endpoint orbs and range ribbons with a 260ms spring curve cubic-bezier(0.34,1.56,0.64,1) paired with a 40ms Web Audio glass tap when unmuted; honors prefers-reduced-motion cleanly."
+    },
+    "zh": {
+      "goal": "将日期与日期区间选择器重塑为深海钴蓝暗夜光学月历：鼠标划过即点亮追光斑，点选区间时发光胶囊以水波弹簧平滑延展。",
+      "layout": "268×258px 深黑曜石圆角玻璃卡片（#06060A、26px radius、1px 捕光渐变描边与顶部钴蓝溢光），全幅高 DPR Canvas 绘制氛围光斑与指针追光；顶栏左侧展示月份年份（December 2026）、右侧配静音微键与 ‹ › 切月圆钮；中部为 7 列周表头与紧凑等宽日期网格，底部单行呈现选中摘要（Dec 14 – 18 · 5 days）。",
+      "states": "默认 range 区间模式（深海钴蓝、预选 14–18 日、默认静音）；支持真实上下翻月、单日重选（mode='single'）与任意跨月起止区间重选（首击定起点、次击自动排序成段），悬停任意日期格实时照亮追光斑。",
+      "motion": "60fps requestAnimationFrame 平滑缓动 46px 指针追光斑与顶部钴蓝呼吸溢光；翻月采用 200ms 水平 14px 微滑过渡，选中端点纯白核钴蓝球与区间光带以 260ms 弹簧 cubic-bezier(0.34,1.56,0.64,1) 绽放，开启音效后伴随 40ms Web Audio 玻璃轻点声；prefers-reduced-motion 下静态切换。"
+    }
+  },
+  "use_cases": {
+    "en": [
+      "Travel booking, hotel check-in/out, and SaaS analytics date-range pickers",
+      "Event scheduling cards and dark-mode calendar sidebars",
+      "Showcase form controls demonstrating Canvas hover spotlight and luminous range selection"
+    ],
+    "zh": [
+      "差旅预订、酒店入住退房与 SaaS 数据报表日期区间选择器",
+      "日程预约卡片与暗黑风格工作台侧边月历",
+      "融合 Canvas 追光斑与发光区间连带的精工表单展示件"
+    ]
+  }
+}

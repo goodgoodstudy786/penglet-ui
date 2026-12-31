@@ -1,0 +1,97 @@
+{
+  "id": "pg-111",
+  "name": "Physics Lanyard Pass",
+  "name_en": "Physics Lanyard Pass",
+  "name_zh": "真实物理绳索 3D 挂牌",
+  "slug": "physics-lanyard-pass",
+  "category": "Cards",
+  "category_en": "Cards",
+  "category_zh": "卡片",
+  "categories": [
+    "cards"
+  ],
+  "platforms": [
+    "web",
+    "app"
+  ],
+  "description": "High-DPR 60fps Canvas 2D interactive 3D studio lanyard pass driven by a real 13-node Verlet rope simulation (gravity, 12-iteration distance constraints, bending smoothness, and air damping) with a woven charcoal-and-Hermès-orange twill strap and brushed metal swivel clasp. Connects to an industrial two-sided 3D pass card (PENG LET · PASS #111 · JPENG): matte charcoal #161618 × Hermès orange #FF4F17 front with Swiss typography, barcode, micro-grid, and tilt-reactive holographic metallic sheen; saturated matte orange back with letterpress debossed JPENG mark. Drag, pull, swirl, or fling in any direction for real rope tension and 3D rotateX/Y/Z tilt, double-click or tap Flip for a springy 180° card turn, with lively drop-in entrance and optional Web Audio metallic clasp clicks.",
+  "description_en": "High-DPR 60fps Canvas 2D interactive 3D studio lanyard pass driven by a real 13-node Verlet rope simulation (gravity, 12-iteration distance constraints, bending smoothness, and air damping) with a woven charcoal-and-Hermès-orange twill strap and brushed metal swivel clasp. Connects to an industrial two-sided 3D pass card (PENG LET · PASS #111 · JPENG): matte charcoal #161618 × Hermès orange #FF4F17 front with Swiss typography, barcode, micro-grid, and tilt-reactive holographic metallic sheen; saturated matte orange back with letterpress debossed JPENG mark. Drag, pull, swirl, or fling in any direction for real rope tension and 3D rotateX/Y/Z tilt, double-click or tap Flip for a springy 180° card turn, with lively drop-in entrance and optional Web Audio metallic clasp clicks.",
+  "description_zh": "高 DPR 60fps 原生 Canvas 2D 真实 Verlet 绳索物理 3D 挂牌（13 质点重力、12 次距离约束迭代、柔顺弯曲与空气阻尼），精细绘制炭黑/爱马仕橙斜纹编织挂绳与拉丝金属旋转扣具。末端悬挂双面工业风通行证（PENG LET · PASS #111 · JPENG）：正面哑光深炭黑 #161618 × 爱马仕橙 #FF4F17 撞色排版、精密条码与随 3D 摆动倾角实时流动的金属镭射扫光；背面高饱和爱马仕橙磨砂底与压印 JPENG 标志。支持任意方向拉扯、甩飞、画圈并自然荡秋千衰减回正，双击或点右下角翻面按钮触发 180° 弹性翻面，内置初始轻盈下坠入场与可选金属扣微音效。",
+  "tags": [
+    "cards",
+    "lanyard",
+    "pass",
+    "badge",
+    "verlet",
+    "rope-physics",
+    "3d",
+    "canvas",
+    "draggable",
+    "audio"
+  ],
+  "params": [
+    {
+      "name": "flipped",
+      "label": "Show orange back",
+      "label_en": "Show orange back",
+      "label_zh": "翻转橙色背面",
+      "type": "boolean",
+      "default": false
+    },
+    {
+      "name": "strap",
+      "label": "Lanyard weave",
+      "label_en": "Lanyard weave",
+      "label_zh": "编织挂绳配色",
+      "type": "select",
+      "options": [
+        "charcoal",
+        "orange"
+      ],
+      "default": "charcoal"
+    },
+    {
+      "name": "holo",
+      "label": "Metallic laser sheen",
+      "label_en": "Metallic laser sheen",
+      "label_zh": "金属镭射扫光",
+      "type": "boolean",
+      "default": true
+    },
+    {
+      "name": "sound",
+      "label": "Metal clasp audio",
+      "label_en": "Metal clasp audio",
+      "label_zh": "金属扣微音效",
+      "type": "boolean",
+      "default": false
+    }
+  ],
+  "prompt": "Integrate the <pg-physics-lanyard-pass> Web Component from Peng Let for a 60fps high-DPR Canvas 2D interactive 3D studio lanyard badge powered by a 13-node Verlet rope simulation. Features a woven charcoal/Hermès-orange twill strap, brushed metal swivel clasp, and a two-sided 3D pass card (PENG LET · PASS #111 · JPENG: matte charcoal #161618 × #FF4F17 orange front with barcode and tilt-driven metallic holographic sheen; matte #FF4F17 orange back with debossed JPENG mark). Supports full 2D dragging, flinging, and swirling with real rope tension and 3D rotateX/Y/Z tilt, double-click or corner Flip button 180° spring flip, lively drop-in entrance, and optional Web Audio clasp micro-clicks. Configure flipped, strap (charcoal/orange), holo, and sound, and listen to pg-lanyard-flip and pg-lanyard-fling events.",
+  "prompt_sections": {
+    "en": {
+      "goal": "Recreate the irresistible tactile joy of grabbing, flinging, and flipping a weighted studio ID lanyard in pure Canvas 2D with genuine Verlet rope constraints and real 3D metallic card shading.",
+      "layout": "Borderless 300x236px high-DPR Canvas stage anchoring a 13-node woven lanyard strap at top center above a 92x124px two-sided industrial pass card (matte charcoal #161618 front, Hermès orange #FF4F17 debossed back) with brushed metal clasp hardware, flanked at the bottom corners by quiet frosted Flip and Sound toggle pills.",
+      "states": "Defaults to flipped=false, strap=charcoal, holo=true, and sound muted; opens with a gentle downward drop-in swing; grabbing and pulling the pass bends and tensions the Verlet strap while tilting the card in 3D (rotateX/Y/Z) and sweeping holographic sheen across its surface; releasing sends it swinging naturally back to equilibrium; double-clicking or tapping Flip springs smoothly 180° to reveal the orange JPENG back.",
+      "motion": "60fps requestAnimationFrame solves 13-particle Verlet integration (12 constraint iterations per frame + bending stiffness) coupled to damped 3D card tilt springs (k=160/c=14) and a 180° flip spring (k=195/c=16); optional Web Audio synthesizes delicate 32ms dual-harmonic metallic clasp clinks (2900Hz + 4350Hz); honors prefers-reduced-motion cleanly."
+    },
+    "zh": {
+      "goal": "以真实 Verlet 多质点绳索物理与 3D 透视金属扫光复刻实体潮流工牌的解压拉扯、甩飞与翻面手感，彻底告别僵硬的单摆 CSS 旋转。",
+      "layout": "300×236px 无外框高 DPR Canvas 舞台：顶部锚点垂下 13 质点斜纹编织挂绳与拉丝金属旋转扣，连接 92×124px 双面工业风通行证（正面哑光深炭黑 #161618 × 爱马仕橙排版与精密条码，背面高饱和爱马仕橙 #FF4F17 压印 JPENG 标志），底部左右角落轻置静音与翻面微胶囊键。",
+      "states": "默认 flipped=false、strap=charcoal、holo=true、默认静音；加载即带轻盈下坠微摆动；按住卡片可向任意方向拉扯、甩飞、画圈，挂绳真实弯曲绷紧并实时联动卡片 3D 倾角（rotateX/Y/Z）与金属镭射扫光；松手自然荡秋千衰减回正；双击卡片或点右下角翻面按钮触发 180° 弹性翻面。",
+      "motion": "60fps requestAnimationFrame 求解 13 质点 Verlet 积分（每帧 12 次距离约束与平滑弯曲松弛），耦合卡片 3D 倾角弹簧（k=160/c=14）与 180° 翻面弹簧（k=195/c=16）；开启音效时合成 32ms 轻柔双谐波金属扣微响（2900Hz + 4350Hz）；完整适配 prefers-reduced-motion。"
+    }
+  },
+  "use_cases": {
+    "en": [
+      "Interactive developer conference badges, studio membership passes, and creator profile cards",
+      "Playful portfolio hero pieces and About page credentials showcasing real physics craftsmanship",
+      "Onboarding welcome passes and digital collectible cards with tactile 3D flip inspection"
+    ],
+    "zh": [
+      "设计师/开发者个人主页通行证、大会电子工牌与潮流品牌会员卡",
+      "作品集与官网关于页中极具传播力与可玩性的物理交互招牌模块",
+      "数字藏品、活动邀请函与产品入驻仪式感 3D 双面实体凭证卡"
+    ]
+  }
+}

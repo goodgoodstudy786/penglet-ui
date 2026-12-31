@@ -1,0 +1,108 @@
+{
+  "id": "pg-113",
+  "name": "Histogram Range Slider",
+  "name_en": "Histogram Range Slider",
+  "name_zh": "直方图双头区间滑块",
+  "slug": "histogram-range-slider",
+  "category": "Toggles",
+  "category_en": "Toggles",
+  "category_zh": "开关滑块",
+  "categories": [
+    "controls"
+  ],
+  "platforms": [
+    "web"
+  ],
+  "description": "Swiss-industrial dual-thumb price & metric range filter ($0–$1000, default $180–$720) with a 20-bar rounded distribution histogram directly above the rail. Bars inside the active range smoothly illuminate in Hermès orange #FF4F17 while outside bars recede to calm neutral grey. Precision ceramic circular thumbs enforce minimum separation gap and support mouse, touch, and keyboard scrubbing; tabular-nums value bubbles track each handle and automatically merge into a single unified $320 – $380 capsule when handles approach, paired with Budget / Mid / Pro animated preset pills.",
+  "description_en": "Swiss-industrial dual-thumb price & metric range filter ($0–$1000, default $180–$720) with a 20-bar rounded distribution histogram directly above the rail. Bars inside the active range smoothly illuminate in Hermès orange #FF4F17 while outside bars recede to calm neutral grey. Precision ceramic circular thumbs enforce minimum separation gap and support mouse, touch, and keyboard scrubbing; tabular-nums value bubbles track each handle and automatically merge into a single unified $320 – $380 capsule when handles approach, paired with Budget / Mid / Pro animated preset pills.",
+  "description_zh": "专为电商、酒店与 SaaS 筛选打造的瑞士工业风双头区间选择器（$0–$1000，默认 $180–$720）。滑轨正上方排列 20 根圆角分布直方图柱子，落入当前区间自动点亮饱满爱马仕橙 #FF4F17、区间外退为克制中性灰。两枚带微立体光泽的精密陶瓷圆形把手支持鼠标/触屏/键盘流畅拖拽并内置最小防重叠间距；顶部 tabular-nums 等宽数值气泡实时跟随，两枚把手靠近时智能融合为单枚 $320 – $380 胶囊避免文字打架，底部提供 Budget / Mid / Pro 一键平滑过渡预设。",
+  "tags": [
+    "controls",
+    "slider",
+    "range",
+    "histogram",
+    "filter",
+    "price",
+    "ecommerce",
+    "saas",
+    "data"
+  ],
+  "params": [
+    {
+      "name": "min-val",
+      "label": "Minimum",
+      "label_en": "Minimum",
+      "label_zh": "下限数值",
+      "type": "number",
+      "min": 0,
+      "max": 940,
+      "step": 10,
+      "default": 180
+    },
+    {
+      "name": "max-val",
+      "label": "Maximum",
+      "label_en": "Maximum",
+      "label_zh": "上限数值",
+      "type": "number",
+      "min": 60,
+      "max": 1000,
+      "step": 10,
+      "default": 720
+    },
+    {
+      "name": "currency",
+      "label": "Currency symbol",
+      "label_en": "Currency symbol",
+      "label_zh": "货币符号",
+      "type": "select",
+      "options": [
+        "$",
+        "€",
+        "¥"
+      ],
+      "default": "$"
+    },
+    {
+      "name": "preset",
+      "label": "Quick preset",
+      "label_en": "Quick preset",
+      "label_zh": "快捷预设区间",
+      "type": "select",
+      "options": [
+        "custom",
+        "budget",
+        "mid",
+        "pro"
+      ],
+      "default": "custom"
+    }
+  ],
+  "prompt": "Integrate the <pg-histogram-range-slider> Web Component from Peng Let for a tactile dual-thumb histogram range filter ($0–$1000, default $180–$720). Displays 20 rounded distribution bars above the track that illuminate in Hermès orange #FF4F17 when inside [min, max] and recede to neutral grey outside. Includes ceramic circular thumbs with minimum-gap collision protection, mouse/touch/keyboard dragging, smart anti-collision tabular-nums value bubbles that merge into a single $320 – $380 pill when close, and smooth Budget / Mid / Pro preset transitions. Configure min-val, max-val, currency, and preset, and listen to pg-range-change events.",
+  "prompt_sections": {
+    "en": {
+      "goal": "Give e-commerce, travel, and SaaS range filters immediate visual density cues so users see where inventory clusters while scrubbing cleanly without overlapping handles or colliding price labels.",
+      "layout": "320px Swiss ceramic card stacked into four crisp tiers: a 26px tracking value-bubble lane (tabular-nums), a 54px 20-column rounded histogram grid seated flush above a 4px rail with 20px ceramic circular thumbs, and a bottom hairline footer pairing scale endpoints ($0 – $1000) with Budget / Mid / Pro preset pills.",
+      "states": "Defaults to $180–$720; bars within [min, max] transition to #FF4F17 while outer bars stay muted neutral; dragging highlights the active bubble in #FF4F17 and scales the ceramic thumb with an orange focus ring; when thumb separation drops below 26%, the two bubbles smoothly merge into a unified charcoal-ink $320 – $380 capsule; clicking any bar or preset snaps smoothly.",
+      "motion": "Histogram bars crossfade over 190ms cubic-bezier(0.22, 1, 0.36, 1); preset switches and bar clicks interpolate both thumbs via a 340ms cubic ease-out requestAnimationFrame sweep so numbers and bars flow cohesively; honors prefers-reduced-motion cleanly."
+    },
+    "zh": {
+      "goal": "为电商、酒店与 SaaS 价格/指标筛选注入直觉化数据分布反馈，让用户边拖边看密集区间，同时用防重叠保护与智能融合气泡杜绝双头滑块常见交互痛点。",
+      "layout": "320px 瑞士精密陶瓷卡片由上至下分四层：26px 动态跟随数值气泡槽（tabular-nums 等宽不抖动）、54px 高 20 柱圆角直方图、4px 滑轨与 20px 立体光泽陶瓷双把手，底部以细分割线承接量程标识与 Budget / Mid / Pro 快捷预设胶囊。",
+      "states": "默认 $180–$720；区间内柱子过渡为爱马仕橙 #FF4F17，区间外退为柔和中性灰；拖拽时当前把手与气泡点亮橙色并放大微环；两把手间距小于 26% 时，双气泡无缝融合为单枚 $320 – $380 深墨胶囊避免文字打架；支持点击任意柱子或预设胶囊平滑跳转。",
+      "motion": "直方图柱色以 190ms cubic-bezier(0.22, 1, 0.36, 1) 柔和过渡；预设切换与点击柱子通过 340ms 三次缓出 requestAnimationFrame 同步插值双把手与数值滚动；完整适配 prefers-reduced-motion。"
+    }
+  },
+  "use_cases": {
+    "en": [
+      "E-commerce storefront price range filters and marketplace budget sidebars",
+      "Hotel, flight, and short-stay nightly rate selectors with inventory distribution",
+      "SaaS analytics, cloud instance sizing, and seat-tier range filter panels"
+    ],
+    "zh": [
+      "电商平台商品价格筛选栏与精选市集预算过滤侧边栏",
+      "酒店/民宿/机票预订页带房源密度分布的每晚价格双头滑块",
+      "SaaS 数据看板、算力配额或席位规模区间筛选器"
+    ]
+  }
+}

@@ -1,0 +1,104 @@
+{
+  "id": "pg-90",
+  "name": "Luminous 3D Holo Pass Card",
+  "name_en": "Luminous 3D Holo Pass Card",
+  "name_zh": "浮光 3D 视差全息会员卡",
+  "slug": "luminous-3d-holo-pass-card",
+  "category": "Cards",
+  "category_en": "Cards",
+  "category_zh": "卡片",
+  "categories": [
+    "cards"
+  ],
+  "platforms": [
+    "app"
+  ],
+  "description": "Obsidian 296x216px 3D optical stage suspending a 244x154px Solar Amber (#FF6B2B / #F59E0B) holographic obsidian membership pass (perspective 900px). Tracks pointer tilt in real time up to +/-14deg with damped 380ms spring return while a DPR surface Canvas sweeps diagonal holographic refraction beams and micro-dot reflective glints across the face; clicking performs a 480ms 180-degree 3D spring flip revealing a brushed magnetic stripe, monospace pass ID (PL-8824-9041), clickable Copy micro-button ('Copied ✓'), and crisp Web Audio flip whoosh.",
+  "description_en": "Obsidian 296x216px 3D optical stage suspending a 244x154px Solar Amber (#FF6B2B / #F59E0B) holographic obsidian membership pass (perspective 900px). Tracks pointer tilt in real time up to +/-14deg with damped 380ms spring return while a DPR surface Canvas sweeps diagonal holographic refraction beams and micro-dot reflective glints across the face; clicking performs a 480ms 180-degree 3D spring flip revealing a brushed magnetic stripe, monospace pass ID (PL-8824-9041), clickable Copy micro-button ('Copied ✓'), and crisp Web Audio flip whoosh.",
+  "description_zh": "296×216px 深黑曜石 3D 光学舞台中央悬浮 244×154px 暖阳琥珀（#FF6B2B / #F59E0B 配黑曜石面）全息通行卡（perspective: 900px、圆角 18px）：正面展示极简几何徽标 + PENG LET · PRO、发光金属芯片与底部 MEMBER 0042 / LIFETIME 微标，表层高清 Canvas 随 ±14deg 实时阻尼 3D 倾角滑动斜向全息光学折光束与微点阵反光颗粒；轻点卡片以 480ms 弹簧 180° 翻转展示背面磁条暗带、等宽编号 PL-8824-9041 与独立可点击 Copy 微按钮（切换 Copied ✓），并伴干脆 Web Audio 翻面风声微效。",
+  "tags": [
+    "card",
+    "3d",
+    "holographic",
+    "parallax",
+    "flip",
+    "pass",
+    "member",
+    "amber",
+    "optical",
+    "glass",
+    "canvas",
+    "audio"
+  ],
+  "params": [
+    {
+      "name": "flipped",
+      "label": "Card face",
+      "label_en": "Card face",
+      "label_zh": "翻转至背面",
+      "type": "boolean",
+      "default": false
+    },
+    {
+      "name": "hue",
+      "label": "Optical hue",
+      "label_en": "Optical hue",
+      "label_zh": "光学色盘",
+      "type": "select",
+      "options": [
+        "amber",
+        "platinum",
+        "emerald",
+        "cobalt"
+      ],
+      "default": "amber"
+    },
+    {
+      "name": "tilt-intensity",
+      "label": "Tilt intensity",
+      "label_en": "Tilt intensity",
+      "label_zh": "倾角强度",
+      "type": "select",
+      "options": [
+        "subtle",
+        "vivid"
+      ],
+      "default": "vivid"
+    },
+    {
+      "name": "sound",
+      "label": "Flip sound",
+      "label_en": "Flip sound",
+      "label_zh": "翻面风声微效",
+      "type": "boolean",
+      "default": false
+    }
+  ],
+  "prompt": "Integrate the <pg-luminous-3d-holo-pass-card> Web Component from Penglet for a 296x216px obsidian 3D stage suspending a 244x154px Solar Amber holographic membership pass card (perspective 900px, 18px radius). Features scale-compensated real-time damped 3D pointer tilt (+/-14deg vivid or +/-7.5deg subtle) with 380ms spring return, a DPR surface Canvas rendering angle-reactive diagonal holographic refraction beams and micro-dot glints, and a 480ms 180-degree 3D flip on click revealing a brushed magnetic stripe, monospace pass ID (PL-8824-9041), isolated Copy micro-button ('Copied ✓'), and muted-by-default Web Audio card-flip whoosh. Configure flipped, hue (amber/platinum/emerald/cobalt), tilt-intensity (subtle/vivid), and sound, and listen to pg-holo-card-flip and pg-holo-card-copy events.",
+  "prompt_sections": {
+    "en": {
+      "goal": "Elevate digital membership, pro tier, and access pass cards into a physical 3D obsidian artifact whose holographic refraction beam glides across micro-dot foil with pointer tilt and flips 180 degrees on tap to copy credentials.",
+      "layout": "296x216px deep obsidian stage (#06060A, 24px radius, 1px specular rim) with background ambient glow Canvas and top-right 24px mute toggle suspending a centered 244x154px 3D card (perspective 900px, 18px radius). Front pairs a minimalist geometric mark + 'PENG LET · PRO', luminous metallic chip, bottom 'MEMBER 0042' + 'LIFETIME' badge, and full-surface DPR holographic Canvas; back displays a brushed dark magnetic stripe, 'PL-8824-9041' monospace ID, and a tactile 'Copy' micro-button.",
+      "states": "Defaults to front face in Solar Amber (#FF6B2B / #F59E0B) with vivid tilt (+/-14deg) and sound muted; moving the pointer tilts the card in 3D and shifts the diagonal holographic beam and directional amber edge highlight; clicking the card flips 180deg to the back face; clicking 'Copy' isolates propagation, copies the code, and morphs into 'Copied ✓' for 1600ms.",
+      "motion": "60fps requestAnimationFrame drives damped pointer tilt (spring settle ~380ms on pointer leave, +/-14deg vivid / +/-7.5deg subtle) synchronized with Canvas diagonal holographic beam offset and 14x9 micro-dot glint modulation; click triggers a 480ms cubic-bezier(0.34, 1.26, 0.64, 1) 180-degree rotateY flip paired with a 140ms band-pass filtered Web Audio card-flip whoosh when unmuted; honors prefers-reduced-motion cleanly."
+    },
+    "zh": {
+      "goal": "将数字会员卡与通行凭证升级为可随指尖实时 3D 倾斜的黑曜石全息精工卡，全息折光束与微点阵随倾角丝滑移光，轻点即 180° 翻转展示背面编号并支持一键复制。",
+      "layout": "296×216px 深黑曜石光学舞台（#06060A、24px radius、1px 方向高光描边），底层 Canvas 提供舞台氛围光、右上角设 24px 静音微键，中央 900px 透视空间悬浮 244×154px（18px 圆角）3D 通行卡：正面包含极简几何徽标 + PENG LET · PRO、发光金属芯片、底部 MEMBER 0042 / LIFETIME 微标与表层全息 Canvas；背面包含拉丝磁条暗带、等宽会员号 PL-8824-9041 与独立 Copy 微按钮。",
+      "states": "默认展示正面暖阳琥珀色盘（#FF6B2B / #F59E0B、vivid 强倾角 ±14deg、默认静音）；鼠标滑过实时产生阻尼 3D 视差倾斜并沿光线方向点亮边缘琥珀高光；点击卡片（避开 Copy 键）180° 翻转至背面；点击 Copy 独立复制卡号并形变为 Copied ✓ 保持 1600ms。",
+      "motion": "60fps requestAnimationFrame 驱动平滑阻尼 3D 倾角（移出后约 380ms 弹簧回正，vivid ±14deg / subtle ±7.5deg）并同步驱动 Canvas 斜向全息折光束与 14×9 微点阵反光颗粒；点击触发 480ms cubic-bezier(0.34, 1.26, 0.64, 1) 立体 rotateY(180deg) 翻转，开启音效后伴随 140ms 带通滤波 Web Audio 卡片翻面风声；prefers-reduced-motion 下关闭 3D 视差倾斜。"
+    }
+  },
+  "use_cases": {
+    "en": [
+      "Pro membership passes, founder edition badges, and digital wallet loyalty cards in dark-mode apps",
+      "Developer API key or license credential cards with tap-to-flip back-side copy controls",
+      "Interactive pricing and VIP onboarding showcases demonstrating 3D parallax and Canvas holographic foil"
+    ],
+    "zh": [
+      "暗黑风格应用中的 Pro 会员卡、创始徽章与数字钱包通行卡",
+      "支持轻点翻面查看并一键复制编号的开发者许可证或凭据卡",
+      "定价页与 VIP 权益展示区的高质感 3D 视差与全息折光交互卡片"
+    ]
+  }
+}

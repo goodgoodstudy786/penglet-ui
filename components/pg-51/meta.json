@@ -1,0 +1,98 @@
+{
+  "id": "pg-51",
+  "name": "Radial Hardware Gauge",
+  "name_en": "Radial Hardware Gauge",
+  "name_zh": "精工扇形刻度仪表盘",
+  "slug": "radial-hardware-gauge",
+  "category": "Data",
+  "category_en": "Data",
+  "category_zh": "数据进度",
+  "categories": [
+    "data"
+  ],
+  "platforms": [
+    "web"
+  ],
+  "description": "Apple Watch and Vercel-inspired 240-degree hardware dial gauge with 41 precision outer micro-ticks, spring-swept semantic arc (emerald to amber to warm coral), rolling tabular readout, and 3-level presets.",
+  "description_en": "Apple Watch and Vercel-inspired 240-degree hardware dial gauge with 41 precision outer micro-ticks, spring-swept semantic arc (emerald to amber to warm coral), rolling tabular readout, and 3-level presets.",
+  "description_zh": "融合 Vercel 与工业精密表盘审美的 240° 扇形刻度仪表盘：外圈 41 枚精密微刻度随光弧实时点亮，中央高对比等宽大数字与单行副标同步平滑滚动；底部三态微条（Low 32% / Optimal 68% / Peak 92%）驱动光弧以弹簧物理扫过并渐变翡翠绿→琥珀橙→暖红。",
+  "tags": [
+    "gauge",
+    "dial",
+    "radial",
+    "metrics",
+    "quota",
+    "data",
+    "hardware",
+    "svg"
+  ],
+  "params": [
+    {
+      "name": "value",
+      "label": "Gauge value (%)",
+      "label_en": "Gauge value (%)",
+      "label_zh": "仪表数值 (%)",
+      "type": "number",
+      "min": 0,
+      "max": 100,
+      "step": 1,
+      "default": 78
+    },
+    {
+      "name": "show-ticks",
+      "label": "Show outer ticks",
+      "label_en": "Show outer ticks",
+      "label_zh": "显示外圈微刻度",
+      "type": "boolean",
+      "default": true
+    },
+    {
+      "name": "preset",
+      "label": "Metric preset",
+      "label_en": "Metric preset",
+      "label_zh": "指标预设",
+      "type": "select",
+      "options": [
+        "Compute",
+        "Accuracy",
+        "Quota"
+      ],
+      "default": "Compute"
+    },
+    {
+      "name": "glow",
+      "label": "Ambient breathing glow",
+      "label_en": "Ambient breathing glow",
+      "label_zh": "自动呼吸微光",
+      "type": "boolean",
+      "default": true
+    }
+  ],
+  "prompt": "Integrate the <pg-radial-hardware-gauge> Web Component from Penglet for a 240-degree precision SVG radial dial with outer micro-ticks, spring-animated progress arc, semantic emerald-to-amber-to-coral color interpolation, and rolling tabular readout. Load component.js as an ES module with zero dependencies. Configure value (0-100), show-ticks, preset (Compute/Accuracy/Quota), and glow attributes, and listen to pg-gauge-change events.",
+  "prompt_sections": {
+    "en": {
+      "goal": "Display real-time compute, accuracy, or usage quotas as a sculptural precision instrument dial with unmistakable color thresholds and physical spring responsiveness.",
+      "layout": "264px matte ceramic or warm anodized charcoal rounded-square housing (24px radius, 1px top specular bevel) centering a 240-degree pure SVG arc with 41 toggleable outer micro-ticks, a round-capped luminous progress arc with a bright tip indicator, a centered tabular-nums percentage readout over a single-line metric subtitle, and a compact Low 32% / Optimal 68% / Peak 92% preset pill bar underneath.",
+      "states": "Values interpolate smoothly across three semantic color zones: emerald (0-55%), warm amber (56-82%), and warm coral-red (83-100%), illuminating outer ticks behind the arc tip. Toggling show-ticks hides or reveals the 41 precision ticks; toggling glow enables or calms the subtle breathing arc halo; switching presets updates the unit subtitle across Compute, Accuracy, and Quota.",
+      "motion": "requestAnimationFrame damped harmonic spring (stiffness 175, damping 18.5) driving arc stroke-dashoffset, luminous tip coordinate, illuminated ticks, color interpolation, and rolling tabular digits in lockstep; 2800ms ease-in-out ambient glow breathing; 180ms preset pill highlight; 130ms scale(0.94) key press; and full prefers-reduced-motion compliance."
+    },
+    "zh": {
+      "goal": "以精密工业表盘的雕塑质感直观呈现算力、准确率或配额消耗，用流畅的弹簧扫描与自然色温过渡传递负载健康度。",
+      "layout": "264px 陶瓷白/暖炭黑圆角方盘（24px 圆角 + 顶部 1px 高光边）：中央为 240° 纯 SVG 弧形表盘、41 枚可开关外圈微刻度与圆润端帽光弧；表盘中心排布高对比等宽大数字与单行指标副标，底部嵌紧凑三态胶囊预设条（Low 32% / Optimal 68% / Peak 92%）。",
+      "states": "数值平滑横跨翡翠绿（0–55%）、琥珀橙（56–82%）与暖红（83–100%）三个语义色区，外圈刻度随光弧实时逐枚点亮；支持切换 Compute / Accuracy / Quota 三套指标单位、独立开关外圈刻度与自动呼吸微光。",
+      "motion": "基于 requestAnimationFrame 的阻尼谐振弹簧（刚度 175、阻尼 18.5）同步驱动光弧偏移、端帽光点、已达刻度点亮、语义插值变色与等宽数字滚动；柔和外晕按 2800ms 周期呼吸，预设键按压 130ms scale(0.94)，完整遵循 prefers-reduced-motion。"
+    }
+  },
+  "use_cases": {
+    "en": [
+      "SaaS dashboard cards monitoring GPU compute hours, API quota consumption, or model accuracy",
+      "AI agent telemetry panels tracking budget utilization with instant low/optimal/peak color feedback",
+      "Mobile and desktop observability widgets needing high-craft radial data visualization with zero chart library dependencies"
+    ],
+    "zh": [
+      "AI 算力时长、Token 配额或云服务负载监控的仪表盘数据卡片",
+      "模型评测准确率（F1）与实时性能指标的可视化精密表盘",
+      "无需引入重型图表库、兼顾 Web 与移动端的高质感弧形进度监控组件"
+    ]
+  }
+}

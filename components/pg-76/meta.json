@@ -1,0 +1,103 @@
+{
+  "id": "pg-76",
+  "name": "Luminous Glass Checklist",
+  "name_en": "Luminous Glass Checklist",
+  "name_zh": "浮光玻璃清单与发光进度条",
+  "slug": "luminous-glass-checklist",
+  "category": "Data",
+  "category_en": "Data",
+  "category_zh": "数据进度",
+  "categories": [
+    "data"
+  ],
+  "platforms": [
+    "app"
+  ],
+  "description": "Obsidian optical glass dual-capsule checklist featuring translucent frosted dark cards with directional 1px catch-light rims, luminous white-core checkboxes, a glowing photon-tip progress ribbon with bottom ambient bleed, 4 switchable optical hues, and Web Audio micro-acoustics.",
+  "description_en": "Obsidian optical glass dual-capsule checklist featuring translucent frosted dark cards with directional 1px catch-light rims, luminous white-core checkboxes, a glowing photon-tip progress ribbon with bottom ambient bleed, 4 switchable optical hues, and Web Audio micro-acoustics.",
+  "description_zh": "黑曜石暗夜浮光双胶囊清单组件：内置深邃光学底座与上下两块半透明暗黑玻璃卡片（1px 方向性高光描边 + 环境边缘溢光）；上卡点击勾选触发纯白核心光晕复选框与手绘对勾；下卡呈现发光渐变进度带与高亮度纯白光子末端并向下投射溢光，达 100% 触发 450ms 流光脉冲与 Web Audio 清脆微音效，内置 4 色光效一键切换。",
+  "tags": [
+    "glass",
+    "luminous",
+    "optical",
+    "checklist",
+    "progress",
+    "bloom",
+    "audio",
+    "tools"
+  ],
+  "params": [
+    {
+      "name": "hue",
+      "label": "Optical hue",
+      "label_en": "Optical hue",
+      "label_zh": "浮光色相",
+      "type": "select",
+      "options": [
+        "cyan",
+        "amber",
+        "rose",
+        "violet"
+      ],
+      "default": "cyan"
+    },
+    {
+      "name": "completed",
+      "label": "Completed count",
+      "label_en": "Completed count",
+      "label_zh": "已完成数量",
+      "type": "number",
+      "min": 0,
+      "max": 3,
+      "step": 1,
+      "default": 2
+    },
+    {
+      "name": "sound",
+      "label": "Tactile sound",
+      "label_en": "Tactile sound",
+      "label_zh": "触控微音效",
+      "type": "boolean",
+      "default": true
+    },
+    {
+      "name": "glow",
+      "label": "Bloom intensity",
+      "label_en": "Bloom intensity",
+      "label_zh": "光晕强度",
+      "type": "select",
+      "options": [
+        "subtle",
+        "vivid"
+      ],
+      "default": "vivid"
+    }
+  ],
+  "prompt": "Integrate the <pg-luminous-glass-checklist> Web Component from Penglet for a self-contained 292px obsidian optical glass checklist paired with a glowing photon-tip progress bar, directional 1px catch-light borders, ambient edge bleed, 4 inline optical hues (cyan/amber/rose/violet), and zero-dependency Web Audio tactile sounds. Load component.js as an ES module. Configure hue, completed (0-3), sound, and glow (subtle/vivid), and listen to pg-glass-checklist-change and pg-glass-hue-change events.",
+  "prompt_sections": {
+    "en": {
+      "goal": "Fuse everyday checklist utility with optical dark-glass craft, multi-layer photon bloom, ambient edge bleed, and whisper-quiet Web Audio tactile confirmation.",
+      "layout": "Self-contained 292px deep obsidian housing (#06060A, 24px radius) with drifting ambient light pools suspending two frosted glass capsules (rgba(18,18,26,0.58), blur 22px, directional 1px specular border): top card holds Checklist (2 / 3) and 3 items with white-core glowing checkboxes; bottom card holds Progress (67%), a recessed 5px luminous ribbon capped by a pure-white photon tip casting ambient downward bleed, and 4 inline hue switcher dots.",
+      "states": "Defaults to 2/3 checked (67%, cyan optical hue); toggling any row animates the ribbon, photon tip, and downward light bleed synchronously; hitting 100% triggers a luminous rim-pulse across the lower capsule and a soft harmonic chime; inline hue dots switch cyan/amber/rose/violet instantaneously.",
+      "motion": "Checkboxes ignite with 220ms cubic-bezier(0.22, 1, 0.36, 1) SVG stroke-dashoffset draw-in and multi-layer bloom; progress ribbon, photon tip, and projected ambient bleed glide in 360ms cubic-bezier(0.34, 1.28, 0.64, 1); reaching 100% radiates a 450ms glass rim pulse; Web Audio initializes lazily on first user gesture with zero autoplay errors and full prefers-reduced-motion fallback."
+    },
+    "zh": {
+      "goal": "将日常任务清单与浮光玻璃光学质感深度融合，通过多层光学散射、底部环境溢光与零依赖 Web Audio 物理微音塑造旗舰级交互体验。",
+      "layout": "自带 292px 深黑曜石光学底座（#06060A、24px radius），内部上下悬浮两块暗黑磨砂玻璃胶囊（rgba(18,18,26,0.58)、22px 模糊、1px 方向性渐变捕光描边）：上卡呈现 Checklist（2 / 3）与 3 条可勾选条目；下卡展示大号百分比（67%）、5px 凹槽发光渐变轨、纯白核心光子末端与底部 4 枚光学色相切换微点。",
+      "states": "默认 2/3 勾选（67%、冰川蓝）；点击任意条目实时更新进度轨、光子末端与下缘溢光位置；达成 100% 时触发整卡 450ms 流光脉冲与柔和三音阶和弦；点击右下色点即时在冰川蓝 / 暖阳橙 / 丝绸粉 / 极光紫间切换。",
+      "motion": "勾选触发 220ms SVG stroke-dashoffset 对勾绘入与纯白核心光晕点亮；发光进度带、光子点与环境光斑以 360ms cubic-bezier(0.34, 1.28, 0.64, 1) 同步弹簧滑移；100% 触发 450ms 边框脉冲；Web Audio 仅在首次交互惰性初始化，绝无自动播放报错，完整支持 prefers-reduced-motion 降级。"
+    }
+  },
+  "use_cases": {
+    "en": [
+      "Dark-mode creative studio apps, audio/video tools, and gaming dashboards",
+      "Flagship product launch hero showcases and interactive feature cards",
+      "High-craft onboarding progress widgets with subtle audio feedback"
+    ],
+    "zh": [
+      "暗夜美学创意工具、音视频工作站与硬件配套控制端清单模块",
+      "旗舰产品官网 Hero 交互展示卡片与高质感发布任务看板",
+      "带轻柔触控微音效与实时发光进度的精品引导组件"
+    ]
+  }
+}

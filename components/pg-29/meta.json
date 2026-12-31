@@ -1,0 +1,95 @@
+{
+  "id": "pg-29",
+  "name": "Infinite Kinetic Marquee",
+  "name_en": "Infinite Kinetic Marquee",
+  "name_zh": "平滑无限滚动卡片墙",
+  "slug": "infinite-kinetic-marquee",
+  "category": "Cards",
+  "category_en": "Cards",
+  "category_zh": "卡片",
+  "categories": [
+    "cards"
+  ],
+  "platforms": [
+    "web"
+  ],
+  "description": "Seamless dual-row opposite-direction kinetic marquee with alpha gradient edge fade masks, ceramic/anodized integration chips, pause-on-hover, and 1px coral hover lift.",
+  "description_en": "Seamless dual-row opposite-direction kinetic marquee with alpha gradient edge fade masks, ceramic/anodized integration chips, pause-on-hover, and 1px coral hover lift.",
+  "description_zh": "直接悬浮于微点阵展台的双行反向 60fps 无缝滚动卡片墙，左右采用透明渐隐遮罩自然融于深浅展台边缘，悬停任意卡片所在行平滑暂停并微抬点亮 1px 暖橙边框。",
+  "tags": [
+    "marquee",
+    "ticker",
+    "integrations",
+    "cards",
+    "tools",
+    "hardware"
+  ],
+  "params": [
+    {
+      "name": "speed",
+      "label": "Scroll speed",
+      "label_en": "Scroll speed",
+      "label_zh": "滚动速度",
+      "type": "number",
+      "min": 0.4,
+      "max": 2.4,
+      "step": 0.1,
+      "default": 1
+    },
+    {
+      "name": "pause-on-hover",
+      "label": "Pause on hover",
+      "label_en": "Pause on hover",
+      "label_zh": "悬停暂停",
+      "type": "boolean",
+      "default": true
+    },
+    {
+      "name": "rows",
+      "label": "Row layout",
+      "label_en": "Row layout",
+      "label_zh": "单行/双行切换",
+      "type": "select",
+      "options": [
+        "Single",
+        "Dual"
+      ],
+      "default": "Dual"
+    },
+    {
+      "name": "reverse",
+      "label": "Reverse direction",
+      "label_en": "Reverse direction",
+      "label_zh": "滚动方向反转",
+      "type": "boolean",
+      "default": false
+    }
+  ],
+  "prompt": "Integrate the <pg-infinite-kinetic-marquee> Web Component from Penglet for a 60fps seamless dual-row integration marquee with alpha edge fade masks and pause-on-hover. Load component.js as an ES module with zero dependencies. Configure speed (0.4-2.4), pause-on-hover, rows (Single/Dual), and reverse attributes.",
+  "prompt_sections": {
+    "en": {
+      "goal": "Showcase ecosystem integrations, telemetry badges, or partner cards in a calm, seamless infinite loop that dissolves cleanly into light or dark stages.",
+      "layout": "Two opposite-scrolling rows of 44px ceramic/anodized integration chips (icon socket + name + monospace metric) floating directly on a micro-dotted stage behind a 13% CSS mask-image gradient fade on both edges.",
+      "states": "Rows glide smoothly at 60fps via GPU translate3d(-50%, 0, 0) looping duplicated groups; hovering any chip pauses its row cleanly while lifting the card (-2.5px) with a 1px warm-coral border highlight; Single/Dual and reverse attributes reconfigure tracks live.",
+      "motion": "Hardware-accelerated linear infinite scroll (22s / 25s base cycles scaled by speed), 220ms cubic-bezier(0.34, 1.48, 0.64, 1) hover elevation, and automatic static fallback under prefers-reduced-motion."
+    },
+    "zh": {
+      "goal": "为 SaaS 官网的生态集成、客户标签与特性指标打造 60fps 无卡顿、无跳帧且自然融于深浅背景边缘的无限滚动卡片墙。",
+      "layout": "两行反向滚动的 44px 陶瓷/暖炭黑集成小卡（图标凹槽 + 工具名称 + 等宽指标标签）直接悬浮于微点阵展台，两侧以 13% 透明渐变 mask-image 自然淡出。",
+      "states": "纯 CSS GPU translate3d(-50%, 0, 0) 双组无缝衔接循环；开启悬停暂停后鼠标移入任意小卡即暂停所在行，同时卡片微抬（-2.5px）并点亮 1px 暖橙边框；支持 Single / Dual 行数与方向反转实时切换。",
+      "motion": "60fps GPU 匀速无限循环（22s / 25s 基准周期按速度缩放），悬停采用 220ms cubic-bezier(0.34, 1.48, 0.64, 1) 轻柔微抬，完整兼容 prefers-reduced-motion。"
+    }
+  },
+  "use_cases": {
+    "en": [
+      "SaaS landing page ecosystem integration walls (Linear, Vercel, Stripe, GitHub, Supabase)",
+      "Continuous customer proof, feature badge, or live metric ribbons with pause-on-hover",
+      "Zero-dependency marquee strips that blend cleanly into light or warm-charcoal dark themes"
+    ],
+    "zh": [
+      "SaaS 官网首页的生态集成工具墙（Linear、Vercel、Stripe、GitHub 等）",
+      "支持悬停细看与微光高亮的客户评价或核心指标循环展示带",
+      "零依赖且两侧透明渐隐、无缝融入浅色与暖炭黑深色页面的滚动组件"
+    ]
+  }
+}

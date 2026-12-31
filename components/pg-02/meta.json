@@ -1,0 +1,105 @@
+{
+  "id": "pg-02",
+  "name": "Magnetic Button",
+  "name_en": "Magnetic Button",
+  "name_zh": "磁吸按钮",
+  "slug": "magnetic-button",
+  "category": "Buttons",
+  "category_en": "Buttons",
+  "category_zh": "按钮",
+  "categories": [
+    "buttons"
+  ],
+  "platforms": [
+    "web"
+  ],
+  "description": "Tactile cursor-tracking CTA button in warm vermilion coral with a live pull tether and damped settle return.",
+  "description_en": "Tactile cursor-tracking CTA button in warm vermilion coral with a live pull tether and damped settle return.",
+  "description_zh": "具备鼠标磁吸位移、实时牵引轨迹与阻尼回弹手感的珊瑚橙胶囊交互按钮。",
+  "tags": [
+    "button",
+    "magnetic",
+    "cursor",
+    "cta"
+  ],
+  "params": [
+    {
+      "name": "label",
+      "label": "Button label",
+      "label_en": "Button label",
+      "label_zh": "按钮文案",
+      "type": "string",
+      "default": "Run agent"
+    },
+    {
+      "name": "strength",
+      "label": "Pull strength",
+      "label_en": "Pull strength",
+      "label_zh": "磁吸力度",
+      "type": "number",
+      "min": 0.1,
+      "max": 0.6,
+      "step": 0.05,
+      "default": 0.32
+    },
+    {
+      "name": "radius",
+      "label": "Capture radius (px)",
+      "label_en": "Capture radius (px)",
+      "label_zh": "吸附半径 (px)",
+      "type": "number",
+      "min": 40,
+      "max": 140,
+      "step": 10,
+      "default": 90
+    },
+    {
+      "name": "variant",
+      "label": "Color style",
+      "label_en": "Color style",
+      "label_zh": "配色风格",
+      "type": "select",
+      "options": [
+        "coral",
+        "ink",
+        "outline"
+      ],
+      "default": "coral"
+    },
+    {
+      "name": "show-icon",
+      "label": "Show arrow icon",
+      "label_en": "Show arrow icon",
+      "label_zh": "显示箭头图标",
+      "type": "boolean",
+      "default": true
+    }
+  ],
+  "prompt": "Integrate the <pg-magnetic-button> Web Component from Penglet for cursor-tracking magnetic interaction. Import component.js as an ES module with zero dependencies. Configure label, strength (0.1-0.6), radius, variant (coral/ink/outline), and show-icon attributes. Wraps a native <button> in Shadow DOM and dispatches pg-press on click.",
+  "prompt_sections": {
+    "en": {
+      "goal": "Add unmistakable physical weight to a primary agent trigger so pointer proximity creates a tactile sense of agency without gimmicky bounce.",
+      "layout": "Transparent capture field floating directly on a micro-dotted neutral stage, framing a subtle dashed magnetic ring, a live coral vector tether, a centered pill button, and a quiet displacement caption.",
+      "states": "Idle rests centered with a subtle prompt; tracking pulls the pill and inner label at staggered parallax ratios while plotting live dx/dy offset; click compresses to 0.96 and increments feedback count.",
+      "motion": "Fast 110ms tracking interpolation while inside the capture field, settling back to origin over 260ms cubic-bezier(0.22, 1, 0.36, 1) on leave; fully disabled under prefers-reduced-motion."
+    },
+    "zh": {
+      "goal": "为 AI 产品的核心触发按钮赋予真实物理阻尼感，让鼠标靠近时即可感知交互引力，而非廉价的弹簧抖动。",
+      "layout": "无外框透明感应区直接悬浮于微点阵展台之上，内含浅灰虚线引力环、动态珊瑚橙牵引线、居中胶囊主按钮，以及底部低干扰偏移读数。",
+      "states": "静置时提示鼠标移入；进入引力区后按钮主体与文字层以不同视差跟随指针并显示实时偏移值；点击时轻压至 0.96 并给予计数反馈。",
+      "motion": "跟随阶段采用 110ms 跟手插值，离开后以 260ms 阻尼缓出平滑复位，并在 prefers-reduced-motion 下自动关闭位移。"
+    }
+  },
+  "use_cases": {
+    "en": [
+      "Primary Run Agent or Launch Workflow CTA on an AI tool canvas",
+      "Interactive voice/chat composer submit trigger on desktop web apps",
+      "High-intent confirm or regenerate action inside creative AI studios"
+    ],
+    "zh": [
+      "AI 工作流画布中的核心「启动 Agent」主操作按钮",
+      "桌面端对话或创作工具里的高频发送与重新生成触发器",
+      "需要突出可点击质感的 AI 创意工作室交互入口"
+    ]
+  }
+}

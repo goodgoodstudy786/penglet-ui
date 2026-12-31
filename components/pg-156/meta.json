@@ -1,0 +1,86 @@
+{
+  "id": "pg-156",
+  "name": "3D Origami Pleat Receipt",
+  "name_en": "3D Origami Pleat Receipt",
+  "name_zh": "3D 物理折纸账单展开卡",
+  "slug": "origami-pleat-receipt",
+  "category": "Cards",
+  "category_en": "Cards",
+  "category_zh": "卡片",
+  "categories": [
+    "cards"
+  ],
+  "platforms": [
+    "web",
+    "app"
+  ],
+  "description": "Tactile printed warm-ivory 3D foldable paper receipt (240px wide) topped with a deep Klein Blue (#1D4ED8) header strip (RECEIPT · #2026) and finished with an authentic serrated zigzag torn-paper edge. Built on a true nested CSS 3D perspective + preserve-3d + rotateX origami hinge chain across 4 connected horizontal paper pleats (Pro Studio · $49.00, Cloud Sync · $12.00, Tax (0%) · $0.00, TOTAL · $61.00 + minimalist vector barcode). Rests at a sculptural 28% half-pleat so its 3D depth and valley/ridge light shading are unmistakable at first glance. Drag vertically for 1:1 real-time accordion folding—deepening realistic crease shadows as it compresses into a compact folded stack—or click to spring cleanly between fully folded (100%) and completely flat (0%). Supports Cobalt, Obsidian, and Emerald receipt ink themes.",
+  "description_en": "Tactile printed warm-ivory 3D foldable paper receipt (240px wide) topped with a deep Klein Blue (#1D4ED8) header strip (RECEIPT · #2026) and finished with an authentic serrated zigzag torn-paper edge. Built on a true nested CSS 3D perspective + preserve-3d + rotateX origami hinge chain across 4 connected horizontal paper pleats (Pro Studio · $49.00, Cloud Sync · $12.00, Tax (0%) · $0.00, TOTAL · $61.00 + minimalist vector barcode). Rests at a sculptural 28% half-pleat so its 3D depth and valley/ridge light shading are unmistakable at first glance. Drag vertically for 1:1 real-time accordion folding—deepening realistic crease shadows as it compresses into a compact folded stack—or click to spring cleanly between fully folded (100%) and completely flat (0%). Supports Cobalt, Obsidian, and Emerald receipt ink themes.",
+  "description_zh": "240px 宽暖象牙白实体印刷质感 3D 物理折纸账单票据，顶部配深克莱因蓝（#1D4ED8）精工抬头条（RECEIPT · #2026），底部带真实锯齿撕纸边。主体由 4 段真实嵌套的 3D preserve-3d 水平纸面折页相连（Pro Studio · $49.00、Cloud Sync · $12.00、Tax (0%) · $0.00、TOTAL · $61.00 与极简条形码），默认呈 28% 微微半折起的立体雕塑态，纸面折痕与山谷光影一目了然。支持上下 1:1 实时拖拽或直接点击弹簧折合/摊平——折叠时奇偶折页沿中轴反向做真实 3D rotateX 折起并实时加深折缝内侧阴影，完全合拢为紧凑厚实的折纸小票，再次点击弹性完全摊平且折痕阴影柔和消退；支持克莱因蓝、黑曜石、翡翠绿三种票据配色。",
+  "tags": [
+    "receipt",
+    "origami",
+    "3d",
+    "fold",
+    "paper",
+    "invoice",
+    "card",
+    "折纸",
+    "账单",
+    "票据",
+    "立体"
+  ],
+  "params": [
+    {
+      "name": "fold",
+      "label": "Fold progress (%)",
+      "label_en": "Fold progress (%)",
+      "label_zh": "折叠进度",
+      "type": "number",
+      "min": 0,
+      "max": 100,
+      "step": 1,
+      "default": 28
+    },
+    {
+      "name": "theme",
+      "label": "Receipt accent",
+      "label_en": "Receipt accent",
+      "label_zh": "票据配色",
+      "type": "select",
+      "options": [
+        "cobalt",
+        "obsidian",
+        "emerald"
+      ],
+      "default": "cobalt"
+    }
+  ],
+  "prompt": "Integrate the <pg-origami-pleat-receipt> Web Component from Peng Let for a 240px warm-ivory printed 3D origami receipt card featuring a deep Klein Blue (#1D4ED8, optional Obsidian or Emerald) RECEIPT · #2026 header strip, 4 connected horizontal 3D preserve-3d paper pleats (Pro Studio · $49.00, Cloud Sync · $12.00, Tax (0%) · $0.00, TOTAL · $61.00 + minimalist barcode), and a serrated zigzag torn bottom edge. Defaults to a sculptural 28% half-pleat with physically coupled valley/ridge crease shading. Supports both vertical 1:1 drag folding and click-to-spring full collapse (100%) or flat unfold (0%). Configure fold (0–100) and theme ('cobalt' | 'obsidian' | 'emerald') attributes and listen for pg-receipt-fold events.",
+  "prompt_sections": {
+    "en": {
+      "goal": "Transform a payment receipt into a physically hinged 3D origami paper object where real nested CSS perspective + rotateX folds, dynamic Lambertian crease shading, and a serrated paper edge deliver unmistakable tactile craft.",
+      "layout": "296x262px 3D stage (perspective 920px) centering a 240px warm-ivory printed receipt: 36px colored header strip (RECEIPT · #2026) anchoring a nested 4-pleat preserve-3d hinge chain (3 line-item pleats + total/barcode pleat) terminated by a continuous serrated zigzag torn-paper edge.",
+      "states": "Defaults at 28% sculptural half-fold in Klein Blue (#1D4ED8) so 3D depth and valley shadows pop immediately; dragging up/down scrubs fold angle continuously (0°–82°) with real-time dynamic crease darkening; tapping springs cleanly to 100% compact folded stack or 0% completely flat paper with zero residual crease shadow.",
+      "motion": "60fps damped spring physics (stiffness 260, damping 22) drives click fold/unfold transitions across all 4 nested rotateX hinges and dynamic sin(theta)-weighted crease light/shadow gradients, with instant 1:1 vertical drag tracking and full prefers-reduced-motion compliance."
+    },
+    "zh": {
+      "goal": "将电子账单升华为具备真实物理折痕的 3D 折纸票据雕塑，通过嵌套 CSS 3D perspective + rotateX 折页链、动态山谷折缝光影与锯齿撕纸边呈现极致印刷触感。",
+      "layout": "296×262px 3D 舞台（perspective 920px）居中呈现 240px 暖象牙白票据：顶部 36px 精工色带抬头（RECEIPT · #2026）串联 4 段嵌套 preserve-3d 水平纸面折页（3 条明细 + 合计与条形码），底缘无缝衔接锯齿撕纸边。",
+      "states": "默认克莱因蓝（#1D4ED8）28% 微折立体态，第一眼即展现真实纸面起伏与折痕明暗；上下拖拽 1:1 实时改变折叠角（0°–82°）并同步加深/消退折缝阴影；点击以轻快物理弹簧在 100% 紧凑合拢与 0% 完全摊平间优雅切换。",
+      "motion": "60fps 阻尼弹簧（stiffness 260, damping 22）统一驱动四段反向 rotateX 折页联动与按 sin(θ) 实时计算的纸面明暗渐变，完整遵循 prefers-reduced-motion。"
+    }
+  },
+  "use_cases": {
+    "en": [
+      "Checkout confirmations, digital order summaries, and subscription billing receipts",
+      "Fintech expense trackers, split-bill cards, and tactile e-commerce thank-you views",
+      "Standout 3D physical-paper editorial cards compatible with light and dark galleries"
+    ],
+    "zh": [
+      "支付成功凭证、订阅账单明细与数字化订单小票展示卡",
+      "金融记账软件、消费明细抽屉与高质感电商确认页",
+      "真实 3D 物理折纸材质、在浅色与暗色背景上均具强立体感的卡片组件"
+    ]
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "id": "pg-12",
+  "name": "Permission Dialog",
+  "name_en": "Permission Dialog",
+  "name_zh": "权限确认弹窗",
+  "slug": "permission-dialog",
+  "category": "Feedback",
+  "category_en": "Feedback",
+  "category_zh": "弹窗反馈",
+  "categories": [
+    "feedback"
+  ],
+  "platforms": [
+    "web",
+    "app"
+  ],
+  "description": "In-card scoped permission prompt with per-capability switches and Allow once, Always allow, and Deny actions.",
+  "description_en": "In-card scoped permission prompt with per-capability switches and Allow once, Always allow, and Deny actions.",
+  "description_zh": "在卡片内部弹出的权限确认框，支持逐项开关日历、文件等权限，并提供仅允许一次、始终允许、拒绝与重置。",
+  "tags": [
+    "permissions",
+    "consent",
+    "dialog",
+    "security"
+  ],
+  "params": [
+    {
+      "name": "permission-count",
+      "label": "Permission count (1-4)",
+      "label_en": "Permission count (1-4)",
+      "label_zh": "权限数量 (1-4)",
+      "type": "number",
+      "min": 1,
+      "max": 4,
+      "step": 1,
+      "default": 2
+    },
+    {
+      "name": "default-enabled",
+      "label": "Default switches on",
+      "label_en": "Default switches on",
+      "label_zh": "默认开启开关",
+      "type": "boolean",
+      "default": true
+    }
+  ],
+  "prompt": "Integrate the <pg-permission-dialog> Web Component from Penglet for granular AI agent permission consent (Calendar, Files, etc.) contained inside its host card. Load component.js as an ES module with zero dependencies. Configure permission-count (1-4) and default-enabled (boolean).",
+  "prompt_sections": {
+    "en": {
+      "goal": "Give users fine-grained control over which external resources an agent can read or modify before granting session or persistent access.",
+      "layout": "Crisp white in-card modal sheet (18px radius) with an indigo header badge, toggleable permission rows, and three clear actions: Allow once, Always allow, and Deny.",
+      "states": "Starts open inside the card; toggling individual switches updates granted scope counts; clicking any action transitions to a crisp decision state with a Reset trigger.",
+      "motion": "180ms smooth toggle thumb slide and 200ms subtle fade between prompt and outcome states; respects prefers-reduced-motion."
+    },
+    "zh": {
+      "goal": "在 Agent 访问外部日历、文件或邮件前，赋予用户逐项勾选权限并区分「仅此次」与「始终允许」的细粒度控制。",
+      "layout": "纯白内嵌弹窗卡片（18px 圆角）搭配靛蓝强调色、独立权限开关列表，以及「Allow once / Always allow / Deny」三操作栏。",
+      "states": "卡片内直接呈现可交互弹窗；用户可单独开关每项权限，点击任一决策按钮后切换为清晰结果回执并支持一键重置。",
+      "motion": "开关滑块 180ms 顺滑位移动效，确认与结果状态 200ms 轻柔过渡，完整兼容减弱动效。"
+    }
+  },
+  "use_cases": {
+    "en": [
+      "Calendar and local workspace file access consent for a personal AI assistant",
+      "Granular OAuth scope selection before connecting third-party SaaS tools",
+      "One-time vs persistent permission prompts in agent desktop apps"
+    ],
+    "zh": [
+      "个人 AI 助手申请读取日历日程与本地工作区文件时的授权弹窗",
+      "连接第三方 SaaS 工具前让用户逐项勾选 OAuth 权限范围",
+      "桌面端 Agent 区分单次授权与长期授权的轻量级确认面板"
+    ]
+  }
+}

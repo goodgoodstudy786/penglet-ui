@@ -1,0 +1,88 @@
+{
+  "id": "pg-151",
+  "name": "Luminous Optical Ring Loader",
+  "name_en": "Luminous Optical Ring Loader",
+  "name_zh": "浮光光纤流光加载环",
+  "slug": "luminous-optical-ring-loader",
+  "category": "Feedback",
+  "category_en": "Feedback",
+  "category_zh": "弹窗反馈",
+  "categories": [
+    "feedback"
+  ],
+  "platforms": [
+    "web",
+    "app"
+  ],
+  "description": "Frameless 164x164px high-DPR Canvas optical sculpture floating with generous whitespace: an 18px-thick smoked frosted-glass hollow ring framed by razor-thin 1px inner and outer specular refraction edges. Strictly lit in a single pure hue (default Glacier Cyan #06B6D4 / #22D3EE), a white-hot luminous comet refracts smoothly through the frosted fiber channel with a silky dissolving tail while casting a synchronized rotating ambient glow pool beneath the sculpture. The open center holds only a serene breathing light dot in orbit mode or a crisp light-weight monospace percentage (0%–100%) in progress mode. Click the ring to toggle between endless optical orbit and 0%–100% charge completion (blooming into a soft full-ring pulse and glowing ✓ checkmark before returning to orbit after 1.5s); press and hold to overclock beam speed 2.5x with an elongated luminous tail. Paired below with 4 pure monochrome dots (Cyan, Violet, Amber, Rose).",
+  "description_en": "Frameless 164x164px high-DPR Canvas optical sculpture floating with generous whitespace: an 18px-thick smoked frosted-glass hollow ring framed by razor-thin 1px inner and outer specular refraction edges. Strictly lit in a single pure hue (default Glacier Cyan #06B6D4 / #22D3EE), a white-hot luminous comet refracts smoothly through the frosted fiber channel with a silky dissolving tail while casting a synchronized rotating ambient glow pool beneath the sculpture. The open center holds only a serene breathing light dot in orbit mode or a crisp light-weight monospace percentage (0%–100%) in progress mode. Click the ring to toggle between endless optical orbit and 0%–100% charge completion (blooming into a soft full-ring pulse and glowing ✓ checkmark before returning to orbit after 1.5s); press and hold to overclock beam speed 2.5x with an elongated luminous tail. Paired below with 4 pure monochrome dots (Cyan, Violet, Amber, Rose).",
+  "description_zh": "无外框卡片的 164×164px 高 DPR Canvas 浮光光学雕塑：深邃熏黑磨砂玻璃中空圆环（环宽 18px，内外边缘带极细腻 1px 玻璃折光高光），内部仅注入单一高饱和纯冰川青（#06B6D4 / #22D3EE）炽亮流光彗星，头部炽白微曝、拖尾丝滑消融，仿佛真实光束在磨砂光纤环中折射游走，并在环体下方投射随光束同步旋转的柔和环境光晕。圆环正中极度通透，仅呈现呼吸微光点（巡航态）或细体等宽进度百分比（充能态）。点击圆环在「无限流光巡航」与「0%→100% 充能完成」间切换（满 100% 时整环绽放柔光脉冲并居中浮现发光对勾 ✓，1.5 秒后自动回归流光）；长按圆环瞬间超频加速 2.5 倍并拉长增亮光尾，松手平滑减速；下方仅置 4 颗纯单色切换点（Cyan / Violet / Amber / Rose）。",
+  "tags": [
+    "loader",
+    "spinner",
+    "ring",
+    "progress",
+    "optical",
+    "glass",
+    "cyan",
+    "加载",
+    "光环",
+    "进度",
+    "光纤"
+  ],
+  "params": [
+    {
+      "name": "mode",
+      "label": "Run mode",
+      "label_en": "Run mode",
+      "label_zh": "运行模式",
+      "type": "select",
+      "options": [
+        "orbit",
+        "progress"
+      ],
+      "default": "orbit"
+    },
+    {
+      "name": "hue",
+      "label": "Light color",
+      "label_en": "Light color",
+      "label_zh": "光源纯色",
+      "type": "select",
+      "options": [
+        "cyan",
+        "violet",
+        "amber",
+        "rose"
+      ],
+      "default": "cyan"
+    }
+  ],
+  "prompt": "Integrate the <pg-luminous-optical-ring-loader> Web Component from Peng Let for a frameless 164x164px high-DPR Canvas (DPR >= 2) smoked frosted-glass optical ring sculpture (18px thickness, 1px inner/outer glass refraction rims) lit strictly in pure monochrome Glacier Cyan (#06B6D4/#22D3EE, optional Violet, Amber, Rose). A white-hot leading comet refracts inside the frosted ring with a velvety dissolving tail and rotating under-ring ambient glow pool. Click the ring to switch between continuous optical orbit (minimal breathing center light dot) and 0%–100% charge completion (lightweight tabular percentage blooming into a full-ring optical pulse and glowing ✓ checkmark, then auto-returning to orbit after 1.5s); press and hold to smoothly overclock beam velocity 2.5x with an elongated luminous tail. Configure mode and hue attributes and listen for pg-loader-mode and pg-loader-complete events.",
+  "prompt_sections": {
+    "en": {
+      "goal": "Reimagine a loading indicator as a frameless smoked-glass optical fiber ring sculpture where pure single-hue refracted light, subtle rotating floor glow, and tactile click/hold physics eliminate all dashboard clutter.",
+      "layout": "260x228px open stage with zero outer card: a centered 204x204px high-DPR Canvas rendering a 164x164px (18px-thick) smoked frosted-glass hollow ring with a minimal center readout overlay (breathing light dot in orbit, thin tabular % / glowing ✓ in progress), paired below with only 4 pure monochrome dots.",
+      "states": "Defaults to continuous orbit in pure Glacier Cyan (#06B6D4/#22D3EE); clicking toggles to 0%–100% charge completion, erupting into a soft full-ring bloom pulse + luminous ✓ checkmark at 100% before auto-returning to orbit after 1.5s; pressing and holding accelerates the beam 2.5x and lengthens its glowing tail until release.",
+      "motion": "60fps high-DPR Canvas (Math.max(devicePixelRatio, 2)) with exponential velocity/tail interpolation on overclock (1 - exp(-8*dt)), 64-segment annular-clipped light refraction comet, 650ms full-ring completion bloom wave, and full prefers-reduced-motion compliance."
+    },
+    "zh": {
+      "goal": "将加载指示器升华为无外框的熏黑磨砂光纤圆环雕塑，以单一纯色折射流光、随动底部环境光晕与点击/长按双态交互实现极致通透的极简美学。",
+      "layout": "260×228px 留白舞台零外框悬浮 204×204px 高 DPR Canvas（内部精准绘制 164×164px、18px 环宽熏黑磨砂玻璃环与无裁切外溢环境光晕），圆环正中仅叠放极简微光圆点或细体百分比 / 发光对勾，下方仅排布 4 颗纯单色切换点。",
+      "states": "默认纯冰川青（#06B6D4/#22D3EE）无限流光巡航态；点击切换为 0%→100% 充能完成态，满 100% 时整环爆发一次柔和纯青光脉冲并浮现发光 ✓，1.5 秒后自动恢复流光巡航；长按瞬间平滑超频加速 2.5 倍并拉长增亮拖尾，松手自然减速。",
+      "motion": "高 DPR Canvas（Math.max(devicePixelRatio, 2)）60fps 绘制 64 段环形裁切折射流光，超频速度与拖尾长度采用指数缓动（1 - exp(-8*dt)）丝滑过渡，完成瞬间触发 650ms 环体柔光脉冲，完整适配 prefers-reduced-motion。"
+    }
+  },
+  "use_cases": {
+    "en": [
+      "AI reasoning, model syncing, and spatial audio/video processing centerpiece loaders",
+      "Minimalist onboarding handoffs, biometric auth verification rings, and splash transitions",
+      "Frameless optical sculpture feedback indicators engineered for light and dark UIs"
+    ],
+    "zh": [
+      "AI 推理思考、云端同步与音视频渲染场景的焦点级极简加载雕塑",
+      "应用启动过渡、安全认证充能完成反馈与高频等待态核心视觉元件",
+      "无外框熏黑磨砂光学质感、在浅色与暗色画布均极具高级感的反馈组件"
+    ]
+  }
+}

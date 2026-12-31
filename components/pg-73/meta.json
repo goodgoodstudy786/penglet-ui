@@ -1,0 +1,104 @@
+{
+  "id": "pg-73",
+  "name": "Tactile Theme Switcher",
+  "name_en": "Tactile Theme Switcher",
+  "name_zh": "精工明暗主题切换器",
+  "slug": "tactile-theme-switcher",
+  "category": "Toggles",
+  "category_en": "Toggles",
+  "category_zh": "开关滑块",
+  "categories": [
+    "controls"
+  ],
+  "platforms": [
+    "web",
+    "app"
+  ],
+  "description": "Self-contained 244px local light/dark preview plinth featuring an SVG sun-to-crescent-moon morph with contracting rays and star glints, plus segmented Light/Dark/System or standalone toggle layouts.",
+  "description_en": "Self-contained 244px local light/dark preview plinth featuring an SVG sun-to-crescent-moon morph with contracting rays and star glints, plus segmented Light/Dark/System or standalone toggle layouts.",
+  "description_zh": "244px 局部明暗预览底座与精工主题切换器：支持 Light / Dark / System 三段式与独立大按钮两种形态；核心太阳/月亮 SVG 在 0–120ms 弹性收束光芒、280ms 弹簧刻出月牙并点亮星光，局部底座同步以 260ms 平滑过渡陶瓷浅色与暖炭黑质感（不篡改外层整页主题）。",
+  "tags": [
+    "theme",
+    "dark-mode",
+    "switcher",
+    "sun",
+    "moon",
+    "morph",
+    "segmented",
+    "micro"
+  ],
+  "params": [
+    {
+      "name": "mode",
+      "label": "Theme mode",
+      "label_en": "Theme mode",
+      "label_zh": "主题模式",
+      "type": "select",
+      "options": [
+        "light",
+        "dark",
+        "system"
+      ],
+      "default": "light"
+    },
+    {
+      "name": "layout",
+      "label": "Control layout",
+      "label_en": "Control layout",
+      "label_zh": "布局形态",
+      "type": "select",
+      "options": [
+        "segmented",
+        "toggle"
+      ],
+      "default": "segmented"
+    },
+    {
+      "name": "show-label",
+      "label": "Status label",
+      "label_en": "Status label",
+      "label_zh": "显示状态文案",
+      "type": "boolean",
+      "default": true
+    },
+    {
+      "name": "size",
+      "label": "Control size",
+      "label_en": "Control size",
+      "label_zh": "尺寸规格",
+      "type": "select",
+      "options": [
+        "compact",
+        "regular"
+      ],
+      "default": "regular"
+    }
+  ],
+  "prompt": "Integrate the <pg-tactile-theme-switcher> Web Component from Penglet for a self-contained 244px light/dark theme switcher with an SVG sun-to-moon mask morph, contracting rays, star glints, local Ceramic/Obsidian preview plinth, and segmented (Light/Dark/System) or toggle layouts. Load component.js as an ES module with zero dependencies. Configure mode (light/dark/system), layout (segmented/toggle), show-label, and size (compact/regular), and listen to pg-theme-change events.",
+  "prompt_sections": {
+    "en": {
+      "goal": "Elevate light/dark/system theme controls with an unmistakable sun-to-moon SVG morph and an isolated local preview surface that communicates the switch instantly without hijacking the host page.",
+      "layout": "Borderless stage centering a 244px local preview plinth (22px radius; 222px in compact size) with a subtle overhead warm aura, a 50px circular celestial trigger button, a monospace readout (Light · Ceramic <-> Dark · Obsidian), and a 32px 3-segment Light / Dark / System sliding capsule (hidden in standalone toggle layout).",
+      "states": "Defaults to light ceramic mode; clicking the celestial icon or any segment transitions the plinth's own surface, border, and status text smoothly between Ceramic Light and Warm Obsidian Dark while resolving system mode dynamically via prefers-color-scheme.",
+      "motion": "Switching to dark contracts the 8 sun rays in 0-120ms (scale 1->0.36, rotate 45deg) while an SVG mask carves the crescent moon in 280ms cubic-bezier(0.22, 1, 0.36, 1) and two fine star glints pop in at 110ms delay over 240ms cubic-bezier(0.34, 1.56, 0.64, 1); plinth surface and border cross-fade over 260ms and the segmented thumb slides in 240ms cubic-bezier(0.34, 1.38, 0.64, 1); rapid toggles reverse seamlessly with full prefers-reduced-motion degradation."
+    },
+    "zh": {
+      "goal": "以精妙的太阳/月亮矢量变形与自带局部明暗过渡底座重塑主题切换器，在不篡改外部页面主题的前提下直观展现明暗材质切换手感。",
+      "layout": "展台居中呈现 244px 局部预览底座（22px radius，compact 态 222px），顶部含柔和暖光晕与 50px 圆形日月触发键，中部配等宽状态文案（Light · Ceramic ↔ Dark · Obsidian），底部为 32px Light / Dark / System 三段滑动胶囊（toggle 形态隐藏底条仅保留大按钮）。",
+      "states": "默认处于浅色陶瓷态；点击日月图标或任一分段即可实时切换局部底座的陶瓷浅色与暖炭黑深色材质及文案，System 模式自动响应系统 prefers-color-scheme。",
+      "motion": "切向深色时 8 道太阳光芒在 0–120ms 内收旋转（scale 1→0.36、45deg），SVG 遮罩以 280ms cubic-bezier(0.22, 1, 0.36, 1) 平滑刻出月牙并在 110ms 延迟后以 240ms 弹簧点亮两颗极细星光；底座背景与边框 260ms 平滑交错过渡，三段滑块 240ms 弹簧滑移；高频点击可随时逆向打断并完整适配 prefers-reduced-motion。"
+    }
+  },
+  "use_cases": {
+    "en": [
+      "SaaS appearance settings panels, navbars, and user profile popovers",
+      "Design system documentation headers showcasing live Light/Dark/System switching",
+      "Mobile app preference sheets requiring tactile sun/moon feedback"
+    ],
+    "zh": [
+      "SaaS 外观设置面板、顶栏导航与个人账号菜单的主题切换控件",
+      "设计系统文档站与组件演示页的 Light / Dark / System 偏好选择器",
+      "移动端设置页具备高辨识度日月变形手感的深色模式开关"
+    ]
+  }
+}

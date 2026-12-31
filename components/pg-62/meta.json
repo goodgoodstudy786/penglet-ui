@@ -1,0 +1,99 @@
+{
+  "id": "pg-62",
+  "name": "Multi-Select Tag Input",
+  "name_en": "Multi-Select Tag Input",
+  "name_zh": "多选标签输入框",
+  "slug": "multi-select-tag-input",
+  "category": "Forms",
+  "category_en": "Forms",
+  "category_zh": "表单输入",
+  "categories": [
+    "forms"
+  ],
+  "platforms": [
+    "web"
+  ],
+  "description": "Compact 284px ceramic multi-tag input with color-dotted removable pills, live keyboard entry (Enter to add, Backspace to pop), capacity cap feedback, and a spring-synced quick suggestion strip underneath.",
+  "description_en": "Compact 284px ceramic multi-tag input with color-dotted removable pills, live keyboard entry (Enter to add, Backspace to pop), capacity cap feedback, and a spring-synced quick suggestion strip underneath.",
+  "description_zh": "284px 精工陶瓷多选标签输入框：内置带微色点的已选标签胶囊与真实可输入光标区，支持打字按 Enter 新建、点击 × 或空输入按 Backspace 弹性移除并回退至下方候选胶囊条（+ Motion / + React / + Swift / + Figma），满额自动轻抖提示。",
+  "tags": [
+    "tags",
+    "input",
+    "multi-select",
+    "chips",
+    "pills",
+    "form",
+    "suggestions",
+    "tools"
+  ],
+  "params": [
+    {
+      "name": "max-tags",
+      "label": "Max tags",
+      "label_en": "Max tags",
+      "label_zh": "最大标签数",
+      "type": "select",
+      "options": [
+        "3",
+        "5",
+        "8"
+      ],
+      "default": "5"
+    },
+    {
+      "name": "variant",
+      "label": "Field surface",
+      "label_en": "Field surface",
+      "label_zh": "输入框质感",
+      "type": "select",
+      "options": [
+        "ceramic",
+        "outlined"
+      ],
+      "default": "ceramic"
+    },
+    {
+      "name": "show-suggestions",
+      "label": "Suggestions row",
+      "label_en": "Suggestions row",
+      "label_zh": "显示候选标签",
+      "type": "boolean",
+      "default": true
+    },
+    {
+      "name": "disabled",
+      "label": "Disabled state",
+      "label_en": "Disabled state",
+      "label_zh": "禁用状态",
+      "type": "boolean",
+      "default": false
+    }
+  ],
+  "prompt": "Integrate the <pg-multi-select-tag-input> Web Component from Penglet for a 284px ceramic or outlined multi-select tag field with dotted removable tag pills, live Enter/Backspace keyboard editing, capacity counter with limit shake, and a synced quick-add suggestion row. Load component.js as an ES module with zero dependencies. Configure max-tags (3/5/8), variant (ceramic/outlined), show-suggestions, and disabled, and listen to pg-tags-change events.",
+  "prompt_sections": {
+    "en": {
+      "goal": "Deliver an everyday multi-tag input with tactile ceramic precision, zero-friction keyboard creation, and bidirectional spring sync between selected pills and candidate suggestions.",
+      "layout": "Borderless stage centering a 284px column: top 16px-radius input field (ceramic gradient or 1.5px outlined hairline, warm-orange focus halo, right-aligned monospace capacity counter 2/5) wrapping 26px dotted tag pills (Design, iOS) alongside a live Add tag... input cursor, paired directly above a compact row of 24px dashed candidate pills (+ Motion, + React, + Swift, + Figma).",
+      "states": "Defaults to 2 active tags (Design, iOS) with 4 suggestions ready below; clicking a candidate inserts it and hides it from the row; clicking × or pressing Backspace on empty input removes the last tag and returns preset items to the candidate row; typing and pressing Enter or comma creates custom tags; duplicate entries pulse the existing pill and exceeding max-tags shakes the field; disabled locks all interactions cleanly.",
+      "motion": "Inserted tags pop in with 220ms cubic-bezier(0.34, 1.56, 0.64, 1) from scale(0.74) translateY(3px) to scale(1); removed tags collapse in 140ms to scale(0.76) opacity 0 while returned candidates spring back in 200ms cubic-bezier(0.34, 1.5, 0.64, 1); hitting max-tags triggers a 240ms horizontal micro-shake (±4px) and highlights the counter in #FD6D20; rapid edits interrupt cleanly with full prefers-reduced-motion degradation."
+    },
+    "zh": {
+      "goal": "打造高频通用的多选标签输入框，以精工陶瓷手感、顺滑键盘操作与候选区双向弹簧联动提升表单录入效率。",
+      "layout": "展台居中排布 284px 复合控件：上方为 16px 圆角输入框（支持 ceramic 陶瓷质感与 outlined 1.5px 描边，聚焦泛起细腻暖橙光环，右上配等宽 2/5 限额计数），内含 26px 微色点已选标签（Design / iOS）与真实文本输入区（Add tag...）；紧贴下方为一行 24px 虚线推荐候选胶囊（+ Motion / + React / + Swift / + Figma）。",
+      "states": "默认预置 2 枚已选标签与 4 枚候选标签；点击候选胶囊立即弹入输入框并从下方隐去；点击 × 或在空输入时按 Backspace 移除末尾标签并将预置项回退至候选区；直接输入文字按 Enter 或逗号即可新建自定义标签；重复项轻脉冲提示、超出 max-tags 轻抖警示，disabled 态优雅锁定全部交互。",
+      "motion": "标签弹入采用 220ms cubic-bezier(0.34, 1.56, 0.64, 1) 从 scale(0.74) translateY(3px) 弹至原位；移除在 140ms 内收至 scale(0.76) 淡出，回退候选胶囊以 200ms 弹簧重现；触及上限触发 240ms ±4px 横向微抖并点亮 #FD6D20 计数器，连续快敲可即时打断并完整降级至 prefers-reduced-motion。"
+    }
+  },
+  "use_cases": {
+    "en": [
+      "SaaS issue trackers, CRM filters, and project metadata tag editors",
+      "Design asset libraries, blog CMS taxonomy pickers, and skill profile forms",
+      "E-commerce product attribute builders and recipient email/chip inputs"
+    ],
+    "zh": [
+      "项目管理、工单系统与 CRM 客户标签的多选编辑输入框",
+      "内容 CMS 分类标签、设计师作品集技能栈与素材库打标表单",
+      "电商商品属性配置与收件人 / 协作者胶囊输入框"
+    ]
+  }
+}

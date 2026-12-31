@@ -1,0 +1,92 @@
+{
+  "id": "pg-70",
+  "name": "Tactile Confirm Dialog",
+  "name_en": "Tactile Confirm Dialog",
+  "name_zh": "精工确认弹窗",
+  "slug": "tactile-confirm-dialog",
+  "category": "Feedback",
+  "category_en": "Feedback",
+  "category_zh": "弹窗反馈",
+  "categories": [
+    "feedback"
+  ],
+  "platforms": [
+    "web",
+    "app"
+  ],
+  "description": "Sculpted 276px ceramic confirmation dialog with tinted 34px alert badge, optional confirmation checkbox guard, 200ms inline spinner commit, and 280ms spring morph into a reversible Deleted · Undo recovery capsule.",
+  "description_en": "Sculpted 276px ceramic confirmation dialog with tinted 34px alert badge, optional confirmation checkbox guard, 200ms inline spinner commit, and 280ms spring morph into a reversible Deleted · Undo recovery capsule.",
+  "description_zh": "276px 雕塑感精工确认弹窗卡片：顶部 34px 柔和暖红/暖橙警示图标配清晰标题与单行说明，支持可选确认勾选闸门；点击 Delete 先呈现 200ms 紧凑加载微环，随后整张卡片以 280ms 弹簧形变为 Deleted · Undo 撤销胶囊，点击 Undo 弹性还原。",
+  "tags": [
+    "dialog",
+    "confirm",
+    "modal",
+    "delete",
+    "undo",
+    "destructive",
+    "alert",
+    "tools"
+  ],
+  "params": [
+    {
+      "name": "tone",
+      "label": "Semantic tone",
+      "label_en": "Semantic tone",
+      "label_zh": "语义色调",
+      "type": "select",
+      "options": [
+        "danger",
+        "amber",
+        "neutral"
+      ],
+      "default": "danger"
+    },
+    {
+      "name": "state",
+      "label": "Dialog state",
+      "label_en": "Dialog state",
+      "label_zh": "弹窗状态",
+      "type": "select",
+      "options": [
+        "idle",
+        "confirmed"
+      ],
+      "default": "idle"
+    },
+    {
+      "name": "require-check",
+      "label": "Require checkbox",
+      "label_en": "Require checkbox",
+      "label_zh": "需勾选确认",
+      "type": "boolean",
+      "default": false
+    }
+  ],
+  "prompt": "Integrate the <pg-tactile-confirm-dialog> Web Component from Penglet for a 276px ceramic destructive/action confirmation dialog featuring danger/amber/neutral tones, optional checkbox safety guard, 200ms loading ring, and 280ms spring morph into a compact Undo capsule. Load component.js as an ES module with zero dependencies. Configure tone (danger/amber/neutral), state (idle/confirmed), and require-check, and listen to pg-dialog-confirm, pg-dialog-undo, and pg-dialog-cancel events.",
+  "prompt_sections": {
+    "en": {
+      "goal": "Turn destructive confirmations into a calm, high-trust ceramic micro-dialog with tactile commit feedback and an instant reversible Undo capsule.",
+      "layout": "Borderless stage centering a 276px ceramic/charcoal card (20px radius, 16px padding) topped by a 34px soft-tinted alert icon badge beside a concise title (Delete project?) and single-line description, an optional compact confirmation checkbox row, and a balanced two-button footer (Cancel ceramic secondary + high-contrast Delete primary).",
+      "states": "Defaults to idle danger tone; when require-check is enabled, Delete stays disabled until the guard checkbox is checked; clicking Delete runs a 200ms spinner before morphing the card into a compact Deleted · Undo pill; clicking Undo restores the dialog cleanly; clicking Cancel gives a restrained scale nudge.",
+      "motion": "Commit transitions into a 200ms inline spinner (560ms linear rotation) followed by a 280ms cubic-bezier(0.34, 1.48, 0.64, 1) scale(0.84 -> 1) morph into the Undo pill; Undo restores the card over 260ms cubic-bezier(0.34, 1.38, 0.64, 1) from scale(0.94 -> 1); Cancel nudges scale(0.972 -> 1) in 220ms; rapid interactions reset timers cleanly with full prefers-reduced-motion fallback."
+    },
+    "zh": {
+      "goal": "将高频删除与风险确认弹窗重塑为克制可信的陶瓷微弹窗，融合瞬态加载确认与可随时反悔的撤销胶囊体验。",
+      "layout": "展台居中呈现 276px 陶瓷 / 暖炭黑浮层卡片（20px radius、16px 内边距）：顶部为 34px 暖红/暖橙微底圆形图标配主标题（Delete project?）与单行说明，中部可选 1 行简洁确认勾选框，底部对称排布 12px 圆角 Cancel 与 Delete 按钮。",
+      "states": "默认处于 idle 危险态；开启 require-check 时须勾选复选框才解锁主按钮；点击 Delete 先呈现 200ms 紧凑加载环，随后整张卡片形变为 Deleted · Undo 撤销胶囊；点击 Undo 即时弹性还原，点击 Cancel 触发轻柔收合回弹反馈。",
+      "motion": "确认后先播放 200ms 内联旋转微环，随后以 280ms cubic-bezier(0.34, 1.48, 0.64, 1) 从 scale(0.84 → 1) 弹性形变为撤销胶囊；点击 Undo 在 260ms 内从 scale(0.94 → 1) 还原弹窗；点击 Cancel 触发 220ms scale(0.972 → 1) 微缩反馈，高频点击自动清理定时器并完整支持 prefers-reduced-motion。"
+    }
+  },
+  "use_cases": {
+    "en": [
+      "Project deletion, workspace archiving, and billing cancellation guardrails",
+      "Inline table-row or settings-panel confirmations with reversible Undo",
+      "Mobile action sheets replacing jarring native browser confirm() dialogs"
+    ],
+    "zh": [
+      "SaaS 项目删除、工作区归档与敏感配置重置的二次确认浮层",
+      "带瞬时 Undo 撤销保护的列表条目删除与内容清理弹窗",
+      "替代原生浏览器 confirm() 的移动端与 Web 精工确认对话框"
+    ]
+  }
+}

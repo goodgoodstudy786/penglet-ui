@@ -1,0 +1,86 @@
+{
+  "id": "pg-154",
+  "name": "Luminous Magnetic Star Rating",
+  "name_en": "Luminous Magnetic Star Rating",
+  "name_zh": "浮光磁吸星级评分胶囊",
+  "slug": "luminous-magnetic-star-rating",
+  "category": "Toggles",
+  "category_en": "Toggles",
+  "category_zh": "开关滑块",
+  "categories": [
+    "controls"
+  ],
+  "platforms": [
+    "app"
+  ],
+  "description": "Frameless smoked frosted-glass pill sculpture (264x74px, 999px radius) housing 5 sculptural vector stars (defaulting to 4 lit) with zero surrounding box chrome or text clutter. Lit stars glow like translucent pure monochrome crystal (default Neon Rose #F43F5E / #FB7185) with luminous internal cores, tinting the matching interior glass cavity in velvety rose subsurface mist and casting a soft matching ambient floor light pool beneath, while unlit stars remain serene smoked glass. Glide a cursor or drag a finger horizontally across stars 1–5 for magnetic elastic pop (scale 1.2), subtle directional tilt, and real-time expansion/contraction of the internal light mist. Clicking or releasing emanates a delicate concentric monochrome halo ripple from the selected star—and hitting 5 stars sweeps an airy specular gleam across the entire capsule. Paired below with 4 pure monochrome dots (Rose, Amber, Violet, Cyan).",
+  "description_en": "Frameless smoked frosted-glass pill sculpture (264x74px, 999px radius) housing 5 sculptural vector stars (defaulting to 4 lit) with zero surrounding box chrome or text clutter. Lit stars glow like translucent pure monochrome crystal (default Neon Rose #F43F5E / #FB7185) with luminous internal cores, tinting the matching interior glass cavity in velvety rose subsurface mist and casting a soft matching ambient floor light pool beneath, while unlit stars remain serene smoked glass. Glide a cursor or drag a finger horizontally across stars 1–5 for magnetic elastic pop (scale 1.2), subtle directional tilt, and real-time expansion/contraction of the internal light mist. Clicking or releasing emanates a delicate concentric monochrome halo ripple from the selected star—and hitting 5 stars sweeps an airy specular gleam across the entire capsule. Paired below with 4 pure monochrome dots (Rose, Amber, Violet, Cyan).",
+  "description_zh": "无外框底板的熏黑磨砂玻璃圆润长胶囊（264×74px，全圆角），内嵌 5 颗饱满精致的矢量五角星（默认点亮前 4 颗，静置态即光感拉满）。点亮的星标宛若通透发光的纯霓虹玫红（#F43F5E / #FB7185）水晶，自带柔亮光核并将对应区域玻璃内壁染出一层丝绒单色透光雾、投射底部柔光池；未点亮星标呈克制的半透暗灰玻璃。支持鼠标滑过或手指按住连续左右划选 1～5 星，划过每颗星触发轻盈弹性放大（scale 1.2）与方向微倾角，底层单色光雾面积随星数实时伸缩；点击确认时从选中星标向外扩散一圈细腻同色光环涟漪，选满 5 星更触发整条胶囊轻盈高光扫光；下方仅置 4 颗纯单色切换点（Rose / Amber / Violet / Cyan）。",
+  "tags": [
+    "rating",
+    "stars",
+    "review",
+    "feedback",
+    "magnetic",
+    "glass",
+    "rose",
+    "评分",
+    "星级",
+    "表单",
+    "磨砂玻璃"
+  ],
+  "params": [
+    {
+      "name": "rating",
+      "label": "Rating",
+      "label_en": "Rating",
+      "label_zh": "当前星级",
+      "type": "number",
+      "min": 1,
+      "max": 5,
+      "step": 1,
+      "default": 4
+    },
+    {
+      "name": "hue",
+      "label": "Light color",
+      "label_en": "Light color",
+      "label_zh": "光源纯色",
+      "type": "select",
+      "options": [
+        "rose",
+        "amber",
+        "violet",
+        "cyan"
+      ],
+      "default": "rose"
+    }
+  ],
+  "prompt": "Integrate the <pg-luminous-magnetic-star-rating> Web Component from Peng Let for a frameless 264x74px smoked frosted-glass pill rating sculpture (999px radius) containing 5 luminous crystal stars (defaulting to 4 lit) illuminated strictly in pure monochrome Neon Rose (#F43F5E/#FB7185, optional Amber, Violet, Cyan). Lit stars cast a velvety internal subsurface mist whose span dynamically expands and contracts with the active star count alongside a matching ambient floor light pool. Supports continuous pointer hover and touch drag scrubbing across 1–5 stars with elastic scale(1.2) pop and directional tilt; committing a rating emits a crisp concentric halo ripple from the selected star, and selecting 5 stars triggers a full-capsule specular light sweep. Configure rating (1–5) and hue attributes and listen for pg-rating-change events.",
+  "prompt_sections": {
+    "en": {
+      "goal": "Elevate a universal 5-star rating bar into a frameless smoked frosted-glass crystal sculpture where continuous magnetic scrubbing, living single-hue subsurface mist, and crisp ripple confirmation make rating feel effortless and celebratory.",
+      "layout": "296x182px open stage with zero outer card: a centered 264x74px pill-radius smoked frosted acrylic capsule (1px specular top edge, expanding monochrome internal mist, matching ambient floor pool) holding 5 evenly spaced 30px crystal stars, paired below with only 4 pure monochrome dots.",
+      "states": "Defaults to 4 of 5 stars lit in pure Neon Rose (#F43F5E/#FB7185); hovering or dragging horizontally smoothly previews 1–5 stars with scale(1.2) magnetic lift, subtle tilt, and real-time internal glow expansion; clicking/releasing commits with a concentric monochrome ripple ring, and selecting 5 stars adds an airy full-capsule highlight sweep.",
+      "motion": "240ms cubic-bezier(0.32, 1.44, 0.36, 1) elastic star pop and magnetic tilt, 340ms cubic-bezier(0.26, 1.18, 0.36, 1) internal subsurface mist width tracking, 520ms concentric halo ripple on confirm, 580ms full-pill 5-star sweep, and full prefers-reduced-motion compliance."
+    },
+    "zh": {
+      "goal": "将高频五星评分控件打造成无底板熏黑磨砂水晶光学雕塑，通过连续磁吸划选、实时伸缩的单色次表面光雾与星标光环涟漪带来极致愉悦的评分反馈。",
+      "layout": "296×182px 留白舞台零外框悬浮 264×74px 全圆角熏黑磨砂玻璃胶囊（1px 顶边折光高光 + 随星数动态伸缩的内部纯色丝绒光雾 + 底部同色环境光池），内嵌 5 颗等距发光水晶五角星，下方仅排布 4 颗纯单色切换点。",
+      "states": "默认点亮前 4 颗纯霓虹玫红（#F43F5E/#FB7185）水晶星；鼠标滑过或手指按住连续左右划选 1～5 星时，划过星标弹性放大（scale 1.2）并轻柔微倾，底层光雾同步实时伸缩；确认点击释放同色光环涟漪，点满 5 星更触发整条胶囊轻盈高光扫光。",
+      "motion": "星标磁吸弹出采用 240ms cubic-bezier(0.32, 1.44, 0.36, 1) 弹性过冲，内部光雾以 340ms 平滑伸缩，确认瞬间触发 520ms 同心光环涟漪与 580ms 五星全囊扫光，完整遵循 prefers-reduced-motion。"
+    }
+  },
+  "use_cases": {
+    "en": [
+      "Mobile delivery, ride-share, and post-purchase delight rating sheets",
+      "AI response quality rating bars and minimalist feedback popovers",
+      "Frameless smoked-glass optical form sculptures built for light or dark apps"
+    ],
+    "zh": [
+      "移动端服务评价、订单体验打分与课程满意度快速评分条",
+      "AI 生成结果质量打分与极简产品反馈悬浮胶囊",
+      "无底板熏黑磨砂光学风格、在浅色与暗色舞台均具极高颜值的表单组件"
+    ]
+  }
+}

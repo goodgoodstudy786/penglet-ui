@@ -1,0 +1,94 @@
+{
+  "id": "pg-15",
+  "name": "Thought Process Accordion",
+  "name_en": "Thought Process Accordion",
+  "name_zh": "思考过程折叠条",
+  "slug": "thought-process-accordion",
+  "category": "Feedback",
+  "category_en": "Feedback",
+  "category_zh": "弹窗反馈",
+  "categories": [
+    "feedback"
+  ],
+  "platforms": [
+    "web",
+    "app"
+  ],
+  "description": "Compact reasoning disclosure bar with live Replay timer, breathing indicator, auto-collapse to a single line, and timestamped reasoning steps.",
+  "description_en": "Compact reasoning disclosure bar with live Replay timer, breathing indicator, auto-collapse to a single line, and timestamped reasoning steps.",
+  "description_zh": "紧凑的推理过程折叠条，支持点击 Replay 模拟实时计时与呼吸点，完成后自动收起为单行，点击可展开带等宽时间戳的思考步骤。",
+  "tags": [
+    "reasoning",
+    "thinking",
+    "accordion",
+    "progress",
+    "timer"
+  ],
+  "params": [
+    {
+      "name": "expanded",
+      "label": "Expanded by default",
+      "label_en": "Expanded by default",
+      "label_zh": "默认展开",
+      "type": "boolean",
+      "default": true
+    },
+    {
+      "name": "duration",
+      "label": "Thinking duration (s)",
+      "label_en": "Thinking duration (s)",
+      "label_zh": "思考时长 (秒)",
+      "type": "number",
+      "min": 1,
+      "max": 6,
+      "step": 0.2,
+      "default": 2.4
+    },
+    {
+      "name": "steps",
+      "label": "Step count",
+      "label_en": "Step count",
+      "label_zh": "推理步骤数",
+      "type": "number",
+      "min": 2,
+      "max": 5,
+      "step": 1,
+      "default": 3
+    },
+    {
+      "name": "show-timer",
+      "label": "Show timer",
+      "label_en": "Show timer",
+      "label_zh": "显示计时器",
+      "type": "boolean",
+      "default": true
+    }
+  ],
+  "prompt": "Integrate the <pg-thought-process-accordion> Web Component from Penglet for collapsible AI reasoning traces. Load component.js as an ES module with zero dependencies. Configure expanded, duration (seconds), steps (2-5), and show-timer attributes, or call replay() / reset().",
+  "prompt_sections": {
+    "en": {
+      "goal": "Surface chain-of-thought progress while an agent reasons, then tuck it quietly into a single summary line so final answers stay scannable.",
+      "layout": "Compact rounded accordion card (16px radius) pairing a status dot, summary readout, monospace timer, chevron, and Replay pill in the header, above an expandable list of timestamped steps.",
+      "states": "Transitions from thinking (breathing coral dot + ticking timer + progressive step reveal) to collapsed single-line summary after completion, and toggles smoothly between collapsed and expanded on click.",
+      "motion": "Smooth 220ms cubic-bezier(0.22, 1, 0.36, 1) CSS grid-row accordion reveal, 200ms chevron rotation, and 950ms breathing pulse while running; honors prefers-reduced-motion."
+    },
+    "zh": {
+      "goal": "在模型推理阶段清晰展示思考轨迹，完成后自动收起为一行摘要，既保证透明度又不挤占最终回答的阅读空间。",
+      "layout": "紧凑圆角折叠卡片（16px 圆角），顶部一行排布状态点、思考摘要、等宽计时、折叠箭头与 Replay 按钮，下方为可展开的等宽时间戳步骤列表。",
+      "states": "支持 thinking（暖橙呼吸点 + 实时递增计时 + 步骤渐亮）、完成后自动收起为单行（collapsed）以及点击顺滑展开（expanded）三态切换。",
+      "motion": "采用 220ms CSS grid 行高平滑展开、200ms 箭头旋转与 950ms 呼吸律动，并完整尊重 prefers-reduced-motion。"
+    }
+  },
+  "use_cases": {
+    "en": [
+      "Reasoning-model chat responses displaying Thought for 2.4s above synthesized answers",
+      "Multi-step agent planning traces that users inspect on demand",
+      "Compact debug disclosures inside AI coding and research assistants"
+    ],
+    "zh": [
+      "推理模型回答顶部展示「Thought for 2.4s」的可折叠思考轨迹",
+      "按需展开查看的多步规划与检索验证摘要",
+      "AI 编程或研究助手中不干扰正文的轻量级过程披露条"
+    ]
+  }
+}

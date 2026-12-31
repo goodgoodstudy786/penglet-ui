@@ -1,0 +1,82 @@
+{
+  "id": "pg-145",
+  "name": "Precision Split-Action Button",
+  "name_en": "Precision Split-Action Button",
+  "name_zh": "琥珀金精密分段主次按钮",
+  "slug": "precision-split-action-button",
+  "category": "Buttons",
+  "category_en": "Buttons",
+  "category_zh": "按钮",
+  "categories": [
+    "buttons"
+  ],
+  "platforms": [
+    "web"
+  ],
+  "description": "Brushed titanium-obsidian split capsule CTA button (252x56px, 16px radius) strictly adhering to single-hue monochrome optics—defaulting to Pure Amber Gold (#F59E0B / #FBBF24) 1px rim illumination and a soft bottom reflection pool. Divided by a razor-sharp 1px vertical metallic hairline into a 198px primary trigger and 54px chevron trigger. Clicking the primary zone depresses crisply, sweeps a pure monochromatic light beam left-to-right across the interior, transitions to Deploying... with a luminous spinner for 1s, blooms into ✓ Live · 0.8s, and auto-resets after 2s. Clicking the chevron springs open a compact obsidian glass release menu (Deploy Prod in Amber, Ship Preview in Klein Blue, Run Dry Check in Emerald) that re-colors the entire button seamlessly upon selection.",
+  "description_en": "Brushed titanium-obsidian split capsule CTA button (252x56px, 16px radius) strictly adhering to single-hue monochrome optics—defaulting to Pure Amber Gold (#F59E0B / #FBBF24) 1px rim illumination and a soft bottom reflection pool. Divided by a razor-sharp 1px vertical metallic hairline into a 198px primary trigger and 54px chevron trigger. Clicking the primary zone depresses crisply, sweeps a pure monochromatic light beam left-to-right across the interior, transitions to Deploying... with a luminous spinner for 1s, blooms into ✓ Live · 0.8s, and auto-resets after 2s. Clicking the chevron springs open a compact obsidian glass release menu (Deploy Prod in Amber, Ship Preview in Klein Blue, Run Dry Check in Emerald) that re-colors the entire button seamlessly upon selection.",
+  "description_zh": "252×56px 拉丝钛黑曜石精密分段主次按钮（16px 圆角），严守单色纯光美学——外圈配 1px 纯琥珀熔金（#F59E0B / #FBBF24）折射高光与柔和底部反光池，由一道锐利 1px 金属细线分为左侧 198px 主执行区与右侧 54px 下拉箭头区。点击主按钮触发扎实下压回弹与从左至右纯金扫光，文案切为带微光旋转环的 Deploying...，1 秒后变为 ✓ Live · 0.8s 并在 2 秒后自动复原；点击右侧箭头以弹簧展开紧凑黑曜石悬浮菜单（Deploy Prod 琥珀金 / Ship Preview 克莱因蓝 / Run Dry Check 翡翠绿），选中后主按钮文案与整颗按钮单色光学同步丝滑切换。",
+  "tags": [
+    "button",
+    "split",
+    "dropdown",
+    "deploy",
+    "amber",
+    "hardware",
+    "按钮",
+    "分段",
+    "部署",
+    "硬件",
+    "obsidian"
+  ],
+  "params": [
+    {
+      "name": "mode",
+      "label": "Release mode",
+      "label_en": "Release mode",
+      "label_zh": "当前模式",
+      "type": "select",
+      "options": [
+        "prod",
+        "preview",
+        "check"
+      ],
+      "default": "prod"
+    },
+    {
+      "name": "menuOpen",
+      "label": "Menu open",
+      "label_en": "Menu open",
+      "label_zh": "菜单展开开关",
+      "type": "boolean",
+      "default": false
+    }
+  ],
+  "prompt": "Integrate the <pg-precision-split-action-button> Web Component from Peng Let for a 252x56px brushed titanium-obsidian split CTA button (16px radius) with strictly monochromatic 1px rim lighting and bottom reflection pool. Split by a 1px vertical machined hairline into a 198px primary trigger and 54px dropdown chevron: clicking primary triggers a left-to-right light sweep, Deploying... with a glowing spinner (1s), ✓ Live · 0.8s confirmation, and 2s auto-reset. Clicking the chevron springs open a compact obsidian glass menu with 3 single-LED release modes—Deploy Prod (Amber #F59E0B), Ship Preview (Klein Blue #3B82F6), and Run Dry Check (Emerald #10B981)—seamlessly switching label and monochrome light color. Configure mode and menuOpen, and listen for pg-split-action events.",
+  "prompt_sections": {
+    "en": {
+      "goal": "Craft a high-intent SaaS and developer-console split deployment button combining machined dark titanium, a 1px vertical metallic seam, and single-hue optical mode feedback.",
+      "layout": "288x220px stage centering a 252x56px 16px-radius brushed titanium-obsidian split pill (198px primary button + 1px metallic seam + 54px chevron trigger, 1px monochrome rim highlight, soft bottom floor glow) with an anchored 252px obsidian glass floating menu springing directly beneath.",
+      "states": "Defaults to Deploy Prod in pure Amber Gold (#F59E0B/#FBBF24) with menu closed; clicking primary sweeps a pure light beam across the pill -> Deploying... (1.0s) -> ✓ Live · 0.8s -> 2.0s auto-reset; clicking chevron rotates it 180° and reveals Deploy Prod (Amber), Ship Preview (Klein Blue), and Run Dry Check (Emerald), updating the button's label and monochrome light seamlessly.",
+      "motion": "220ms cubic-bezier(0.32, 1.24, 0.36, 1) spring dropdown unfold from top origin, 460ms horizontal interior light sweep on commit, 150ms tactile press rebound, 220ms chevron rotation, and full prefers-reduced-motion compliance."
+    },
+    "zh": {
+      "goal": "打造面向开发者控制台与 AI 部署工作台的高信任度精密分段主次按钮，以拉丝暗钛机身、1px 金属分割缝与单一纯色光源呈现工业级操作质感。",
+      "layout": "288×220px 舞台居中呈现 252×56px、16px 圆角拉丝钛黑曜石分段胶囊（左侧 198px 主执行区 + 1px 金属细线 + 右侧 54px 下拉区，外圈 1px 单色高光边与底部柔和反光池），正下方衔接 252px 黑曜石玻璃悬浮模式菜单。",
+      "states": "默认纯琥珀熔金（#F59E0B/#FBBF24）Deploy Prod 且菜单收起；点击左侧执行纯金横扫光流 → Deploying...（1.0s）→ ✓ Live · 0.8s → 2.0s 自动复原；点击右侧旋转箭头 180° 并弹簧展开 3 模式菜单（Deploy Prod / Ship Preview / Run Dry Check），选中后同步切换文案与全钮纯色光效。",
+      "motion": "菜单 220ms cubic-bezier(0.32, 1.24, 0.36, 1) 顶部锚点弹簧展开，主执行 460ms 内部纯色扫光，按压 150ms 弹性回弹，箭头 220ms 顺滑翻转，完整适配 prefers-reduced-motion。"
+    }
+  },
+  "use_cases": {
+    "en": [
+      "Cloud deployment, CI/CD release, and AI workflow primary-plus-options split CTA controls",
+      "Developer dashboards and design tools offering one-click default execution with alternate run modes",
+      "Monochrome hardware-inspired button assemblies built to stand out on light or dark web interfaces"
+    ],
+    "zh": [
+      "云端部署、CI/CD 发布与 AI 工作流的一键主执行 + 多模式切换分段按钮",
+      "开发者平台与 SaaS 工具栏中高频使用的主次复合提交控件",
+      "严守单色纯光与钛金属质感、在浅/暗双主题均能聚焦视线的旗舰按钮"
+    ]
+  }
+}

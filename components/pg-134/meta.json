@@ -1,0 +1,84 @@
+{
+  "id": "pg-134",
+  "name": "Luminous Prism Credit Card",
+  "name_en": "Luminous Prism Credit Card",
+  "name_zh": "极光棱镜 AI 算力配额卡",
+  "slug": "luminous-prism-credit-card",
+  "category": "Data",
+  "category_en": "Data",
+  "category_zh": "数据进度",
+  "categories": [
+    "data"
+  ],
+  "platforms": [
+    "web"
+  ],
+  "description": "Obsidian glass AI compute quota card (290x184px, 24px radius, #0B0A10–#12101B) featuring intense subsurface corner illumination, cursor-tracking internal refraction & 1px specular border tilt, and a molten luminous progress trench with an incandescent white-hot leading tip core. Displays GPU Credits with a breathing Live badge, smoothly rolling tabular-nums counter (7,400 / 10,000), a glowing +1K Boost button that launches an energy surge wave along the bar (pulsing at ≥90% Peak load and resetting to 35% after 100%), an Auto micro-switch, and four high-saturation light-source dots (default Amber #F59E0B).",
+  "description_en": "Obsidian glass AI compute quota card (290x184px, 24px radius, #0B0A10–#12101B) featuring intense subsurface corner illumination, cursor-tracking internal refraction & 1px specular border tilt, and a molten luminous progress trench with an incandescent white-hot leading tip core. Displays GPU Credits with a breathing Live badge, smoothly rolling tabular-nums counter (7,400 / 10,000), a glowing +1K Boost button that launches an energy surge wave along the bar (pulsing at ≥90% Peak load and resetting to 35% after 100%), an Auto micro-switch, and four high-saturation light-source dots (default Amber #F59E0B).",
+  "description_zh": "290×184px 暗曜石浮光玻璃 AI 算力配额卡（24px 圆角，微噪点玻璃质感与强烈边角次表面透光，鼠标移动实时追光偏转内部浮光焦点与 1px 高光边框）。顶部排布 GPU Credits、呼吸发光 Live 徽标与平滑滚动的 7,400 / 10,000 等宽读数；中部为高饱和熔岩流光进度槽，光柱顶端带炽白光核与斜向流动扫光；底部集成 +1K Boost 发光按钮（点击疾驰高能光波并递增 +1000，≥90% 触发 Peak 高能脉冲，满 100% 一键重置回 35%）、Auto 发光微开关与 4 色光源圆点（默认琥珀熔金 Amber）。",
+  "tags": [
+    "data",
+    "progress",
+    "quota",
+    "ai",
+    "glow",
+    "配额",
+    "进度",
+    "浮光",
+    "obsidian"
+  ],
+  "params": [
+    {
+      "name": "percent",
+      "label": "Usage ratio (%)",
+      "label_en": "Usage ratio (%)",
+      "label_zh": "当前使用占比",
+      "type": "number",
+      "min": 10,
+      "max": 100,
+      "step": 1,
+      "default": 74
+    },
+    {
+      "name": "hue",
+      "label": "Light source hue",
+      "label_en": "Light source hue",
+      "label_zh": "光源色相",
+      "type": "select",
+      "options": [
+        "amber",
+        "violet",
+        "cyan",
+        "rose"
+      ],
+      "default": "amber"
+    }
+  ],
+  "prompt": "Integrate the <pg-luminous-prism-credit-card> Web Component from Peng Let for a 290x184px dark obsidian subsurface-glow AI compute credit card. Features pointer-tracking internal refraction and 1px specular border light, a GPU Credits header with breathing Live/Peak badge and rolling 7,400 / 10,000 readout, a deep recessed molten-light progress bar with incandescent white-hot tip core and flowing diagonal sheen, a +1K Boost button firing a 420ms energy surge wave (resetting to 35% after 100%), an Auto toggle switch, and 4-hue light dots (amber #F59E0B, violet #9333EA, cyan #06B6D4, rose #EC4899). Configure percent (10–100) and hue, and listen for pg-credit-change events.",
+  "prompt_sections": {
+    "en": {
+      "goal": "Transform cloud GPU and AI token quota meters into a tactile molten-light obsidian crystal instrument with live surge physics and pointer-tracking glass refraction.",
+      "layout": "306x212px stage floating a 290x184px 24px-radius obsidian glass card (1.25px pointer-reactive specular bezel, corner subsurface glow, neon ambient floor shadow): top GPU Credits + Live badge + 7,400 / 10,000 readout, middle 18px recessed molten progress groove, bottom +1K Boost pill, Auto switch, and 4-color hue dots.",
+      "states": "Defaults to 74% (7,400 / 10,000) in Molten Amber (#F59E0B/#FB923C); clicking +1K Boost increments +10% with a rushing light surge; reaching ≥90% shifts Live to pulsing Peak flare; at 100% button flips to Reset 35%; enabling Auto steps boosts every 1750ms; moving the pointer bends the glass edge highlight and internal bloom.",
+      "motion": "60fps exponential interpolation (1 - exp(-9.5*dt)) smoothly rolls both bar width and credit digits; Boost fires a 420ms cubic-bezier(0.22, 1, 0.36, 1) luminous packet across the beam; continuous 2.4s diagonal shimmer flows across the plasma fill; honors prefers-reduced-motion."
+    },
+    "zh": {
+      "goal": "将枯燥的 AI 算力与 Token 配额条升华为带有炽白光核、高能光波与追光折射的暗曜石棱镜数据仪表卡。",
+      "layout": "306×212px 舞台悬浮 290×184px、24px 圆角暗曜石玻璃卡（1.25px 鼠标追光折射边框、边角次表面透光与底部环境投影）：顶部 GPU Credits / Live 徽标 / 7,400 / 10,000 读数，中部 18px 深凹熔岩流光进度槽，底部 +1K Boost、Auto 开关与 4 色光源圆点。",
+      "states": "默认琥珀熔金（#F59E0B/#FB923C）74%（7,400 / 10,000）；点击 +1K Boost 沿进度槽疾驰光波并递增 +1000，≥90% 切入 Peak 高能脉冲，100% 后按钮切换为 Reset 35%；开启 Auto 每 1750ms 自动步进演示；光标移动实时偏转内部浮光与高光边框。",
+      "motion": "60fps 指数缓动（1 - exp(-9.5*dt)）同步平滑滚动进度光柱与等宽算力数值；Boost 触发 420ms cubic-bezier(0.22, 1, 0.36, 1) 炽白光波脉冲；光柱表面常驻 2.4s 斜向流光扫描；完整适配 prefers-reduced-motion。"
+    }
+  },
+  "use_cases": {
+    "en": [
+      "AI platform GPU credit monitors, API token quota cards, and inference usage dashboards",
+      "Cloud compute billing widgets with one-click top-up boost and auto-scaling switches",
+      "High-contrast obsidian glass data cards designed to stand out on light or dark surfaces"
+    ],
+    "zh": [
+      "AI 平台 GPU 算力配额卡、API Token 消耗仪表盘与推理额度监控",
+      "云计算账单额度组件，带一键扩容充值与自动弹性伸缩开关",
+      "在浅/暗双主题中均能成为视觉焦点的暗曜石玻璃数据卡片"
+    ]
+  }
+}

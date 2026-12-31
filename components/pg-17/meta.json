@@ -1,0 +1,105 @@
+{
+  "id": "pg-17",
+  "name": "Ambient Voice Orb",
+  "name_en": "Ambient Voice Orb",
+  "name_zh": "拟物流体语音球",
+  "slug": "ambient-voice-orb",
+  "category": "AI & Voice",
+  "category_en": "AI & Voice",
+  "category_zh": "AI 语音",
+  "categories": [
+    "ai"
+  ],
+  "platforms": [
+    "app"
+  ],
+  "description": "Optical 112px frosted-glass fluid orb with rotating internal mesh glow, live interpolated acoustic ribbons, specular rim refraction, and a tactile hardware control console.",
+  "description_en": "Optical 112px frosted-glass fluid orb with rotating internal mesh glow, live interpolated acoustic ribbons, specular rim refraction, and a tactile hardware control console.",
+  "description_zh": "112px 温润琉璃质感多层流体语音球，内嵌旋转光斑、实时流体声波光带与高光折射，配实体硬件按压手感的微交互控制底座与毫秒计时器。",
+  "tags": [
+    "voice",
+    "orb",
+    "fluid",
+    "glass",
+    "hardware",
+    "multimodal"
+  ],
+  "params": [
+    {
+      "name": "palette",
+      "label": "Orb palette",
+      "label_en": "Orb palette",
+      "label_zh": "球体色系",
+      "type": "select",
+      "options": [
+        "Amber",
+        "Jade",
+        "Monochrome"
+      ],
+      "default": "Amber"
+    },
+    {
+      "name": "state",
+      "label": "Voice state",
+      "label_en": "Voice state",
+      "label_zh": "当前状态",
+      "type": "select",
+      "options": [
+        "idle",
+        "listening",
+        "thinking",
+        "speaking"
+      ],
+      "default": "speaking"
+    },
+    {
+      "name": "pace",
+      "label": "Breathing pace",
+      "label_en": "Breathing pace",
+      "label_zh": "呼吸节奏速度",
+      "type": "number",
+      "min": 0.5,
+      "max": 2,
+      "step": 0.1,
+      "default": 1
+    },
+    {
+      "name": "ripple",
+      "label": "Ripple intensity",
+      "label_en": "Ripple intensity",
+      "label_zh": "涟漪强度",
+      "type": "number",
+      "min": 0,
+      "max": 1.5,
+      "step": 0.1,
+      "default": 1
+    }
+  ],
+  "prompt": "Integrate the <pg-ambient-voice-orb> Web Component from Penglet for flagship multimodal voice presence. Load component.js as an ES module with zero dependencies. Configure palette (Amber/Jade/Monochrome), state (idle/listening/thinking/speaking), pace (0.5-2.0), and ripple (0-1.5) attributes, and listen to pg-orb-state events.",
+  "prompt_sections": {
+    "en": {
+      "goal": "Replace generic voice bars with a tactile optical-glass orb whose physical light, refraction, and hardware console communicate voice agent states unmistakably.",
+      "layout": "112px multi-layer translucent sphere floating directly on a micro-dotted neutral stage with a soft grounded ambient shadow, paired below with a matte tactile control deck housing a damped mic key, 4-state switcher, and millisecond monospace chrono.",
+      "states": "Four distinct physical signatures: idle rests in quiet low-saturation warmth; listening scales subtly with organic deformation and fine concentric ripples; thinking draws internal mesh lobes into a fast focused vortex inside a rotating orbital track; speaking illuminates high-saturation amber/jade glow with dual fluid acoustic ribbons.",
+      "motion": "Smooth 420ms cubic-bezier(0.22, 1, 0.36, 1) state easing, continuous exponential wave lerping via requestAnimationFrame, and physical mic key press damping at scale(0.94); respects prefers-reduced-motion."
+    },
+    "zh": {
+      "goal": "用具备琉璃光学质感与实体录音机触感的流体语音球替代平庸声波条，让语音 Agent 的待机、聆听、思考与播报一目了然。",
+      "layout": "112px 多层复合流体光球直接悬浮于微点阵展台，底部配柔和环境投影与精工硬件底座：内置阻尼麦克风按键、四态切换键帽与等宽毫秒计时器。",
+      "states": "四态物理反馈鲜明：idle 低饱和缓慢微呼吸；listening 轻微放大伴随有机形变与极细同心声波涟漪；thinking 内部光斑向心收束加速旋转并浮现细轨；speaking 暖琥珀流光绽放并叠加双层流体声波光带。",
+      "motion": "采用 420ms 物理缓出过渡与 requestAnimationFrame 连续波形插值，麦克风主按键点击呈现真实下沉阻尼 scale(0.94)，完整兼容 prefers-reduced-motion。"
+    }
+  },
+  "use_cases": {
+    "en": [
+      "Hero centerpiece for real-time voice-first AI assistants on desktop and mobile",
+      "Multimodal companion panels alternating cleanly between listening, thinking, and speaking",
+      "Hardware-inspired AI audio interfaces built with Amber, Jade, or Monochrome optical themes"
+    ],
+    "zh": [
+      "桌面与移动端实时语音 AI 助手的核心主视觉交互球",
+      "在聆听、思考与播报之间无缝过渡的多模态对话面板",
+      "支持 Amber / Jade / Monochrome 三套光学配色的硬件风格语音界面"
+    ]
+  }
+}

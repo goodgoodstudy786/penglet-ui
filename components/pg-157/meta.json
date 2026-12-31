@@ -1,0 +1,87 @@
+{
+  "id": "pg-157",
+  "name": "Tactile Split-Flap Timer",
+  "name_en": "Tactile Split-Flap Timer",
+  "name_zh": "机场机械翻页倒计时器",
+  "slug": "tactile-split-flap-timer",
+  "category": "Data",
+  "category_en": "Data",
+  "category_zh": "数据进度",
+  "categories": [
+    "data"
+  ],
+  "platforms": [
+    "web",
+    "app"
+  ],
+  "description": "Braun and airport departure-board inspired 3D mechanical split-flap countdown timer displaying sculpted MM : SS digit drums (default 25 : 00). Each matte charcoal tile (with optional ceramic ivory finish) features high-contrast bold monospace numerals, a physical 2px horizontal split seam, and machined metallic side hinge pins flanking two breathing Coral Red (#F43F5E) colon pips. Every digit change executes true 3D CSS perspective + rotateX(0deg -> -90deg -> 0deg) gravity split-flap mechanics with dynamic folding shadows rather than flat fades. Paired below with a compact hardware control bar featuring a Coral Red Start/Pause key, +10s instant flip key, and Reset key; tapping any digit drum directly triggers a crisp manual mechanical flip.",
+  "description_en": "Braun and airport departure-board inspired 3D mechanical split-flap countdown timer displaying sculpted MM : SS digit drums (default 25 : 00). Each matte charcoal tile (with optional ceramic ivory finish) features high-contrast bold monospace numerals, a physical 2px horizontal split seam, and machined metallic side hinge pins flanking two breathing Coral Red (#F43F5E) colon pips. Every digit change executes true 3D CSS perspective + rotateX(0deg -> -90deg -> 0deg) gravity split-flap mechanics with dynamic folding shadows rather than flat fades. Paired below with a compact hardware control bar featuring a Coral Red Start/Pause key, +10s instant flip key, and Reset key; tapping any digit drum directly triggers a crisp manual mechanical flip.",
+  "description_zh": "致敬博朗工业设计与机场翻页牌的立体 3D 机械翻页倒计时器，中央排布两组大号分 : 秒字牌（默认 25 : 00），炭黑磨砂材质配高对比象牙白粗等宽数字（可选象牙白瓷外观），正中贯穿 2px 物理折缝与左右微型金属铰链，中央两颗珊瑚红（#F43F5E）冒号圆点随计时柔和呼吸。每次数字变化严格通过 3D CSS perspective + rotateX 实现上半页重力翻落、下半页承接弹落与动态折页阴影的真实机械翻页动效。下方配紧凑实体按键条（珊瑚红 Start / Pause 主键、立刻触发清脆翻页的 +10s 键与 Reset 复位键），直接点击数字字牌本身亦可手动触发一次清脆机械翻页。",
+  "tags": [
+    "timer",
+    "countdown",
+    "flip",
+    "split-flap",
+    "pomodoro",
+    "clock",
+    "braun",
+    "倒计时",
+    "翻页",
+    "机械",
+    "硬件"
+  ],
+  "params": [
+    {
+      "name": "preset",
+      "label": "Preset duration",
+      "label_en": "Preset duration",
+      "label_zh": "预设时长",
+      "type": "select",
+      "options": [
+        "5m",
+        "15m",
+        "25m"
+      ],
+      "default": "25m"
+    },
+    {
+      "name": "finish",
+      "label": "Hardware finish",
+      "label_en": "Hardware finish",
+      "label_zh": "外观材质",
+      "type": "select",
+      "options": [
+        "charcoal",
+        "ivory"
+      ],
+      "default": "charcoal"
+    }
+  ],
+  "prompt": "Integrate the <pg-tactile-split-flap-timer> Web Component from Peng Let for a Braun-inspired 3D mechanical split-flap countdown timer (MM : SS, defaulting to 25 : 00) in Matte Charcoal or Ceramic Ivory hardware finishes. Each sculpted digit card includes a 2px horizontal split seam, machined side hinge pins, and genuine 3D CSS perspective + rotateX upper/lower flap gravity drop animations with dynamic fold shadows, separated by breathing Coral Red (#F43F5E) colon dots. Includes a compact tactile control strip (Coral Red Start/Pause, +10s immediate flip, Reset) plus direct click-to-flip on the digit tiles themselves. Configure preset ('5m' | '15m' | '25m') and finish ('charcoal' | 'ivory') attributes and listen for pg-timer-tick and pg-timer-complete events.",
+  "prompt_sections": {
+    "en": {
+      "goal": "Recreate the tactile satisfaction of a Solari airport split-flap departure board and Braun desk timer with true 3D gravity flap physics, authentic machined split seams, and zero visual bloat.",
+      "layout": "296x180px stage centering four 54x74px sculpted 3D mechanical split-flap digit cards (MM : SS) separated by two Coral Red (#F43F5E) colon dots, grounded above a compact hardware control bar (Coral Red Start/Pause key, +10s key, Reset key).",
+      "states": "Defaults to 25 : 00 in Matte Charcoal (switchable to Ceramic Ivory and 5m / 15m / 25m presets); pressing Start runs a live 1-second mechanical countdown with breathing Coral Red colons; clicking +10s or tapping the minute/second tiles triggers immediate visible 3D split-flap flips; Reset flips cleanly back to the selected preset.",
+      "motion": "True 2-phase 3D CSS perspective (420px) gravity split-flap animation—155ms accelerating upper flap drop (0deg -> -90deg) with darkening fold shade followed by 170ms lower flap snap-in (90deg -> 0deg) with subtle mechanical settle—and full prefers-reduced-motion compliance."
+    },
+    "zh": {
+      "goal": "复刻机场机械翻页牌与博朗桌面计时器的工业触感，以真实 3D 重力翻页物理、物理中轴折缝与珊瑚红实体按键带来极致纯粹的机械互动体验。",
+      "layout": "296×180px 舞台居中排布四枚 54×74px 立体机械翻页字牌（分 : 秒）与两颗珊瑚红（#F43F5E）冒号指示点，下方衔接紧凑实体控制条（珊瑚红 Start / Pause、+10s 与 Reset）。",
+      "states": "默认炭黑经典外观 25 : 00（可切换象牙白瓷外观及 5m / 15m / 25m 预设）；点击 Start 启动实时倒计时并伴随珊瑚红冒号呼吸；点击 +10s 或直接点击分/秒字牌立刻触发清晰可见的 3D 机械翻页；Reset 平滑翻回当前预设时长。",
+      "motion": "采用真实两段式 3D CSS perspective（420px）重力翻页——上半页 155ms 加速翻落（0deg → -90deg）叠加动态暗部折影，下半页 170ms 弹落承接（90deg → 0deg）模拟机械落位质感，完整适配 prefers-reduced-motion。"
+    }
+  },
+  "use_cases": {
+    "en": [
+      "Pomodoro focus timers, deep-work desk companions, and studio session countdowns",
+      "Product launch countdowns, auction clocks, and live webinar start timers",
+      "Industrial Braun-style hardware data widgets suited for both light and dark workspaces"
+    ],
+    "zh": [
+      "番茄钟专注计时器、桌面工作流倒计时与会议节奏控制",
+      "产品发布倒计时、限时活动看板与直播开场机械时钟",
+      "博朗工业风硬件质感、在浅色与暗色工作台均具鲜明辨识度的数据组件"
+    ]
+  }
+}

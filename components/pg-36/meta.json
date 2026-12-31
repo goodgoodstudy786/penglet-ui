@@ -1,0 +1,105 @@
+{
+  "id": "pg-36",
+  "name": "Tactile Notification Feed",
+  "name_en": "Tactile Notification Feed",
+  "name_zh": "微动效通知中心浮层",
+  "slug": "tactile-notification-feed",
+  "category": "Feedback",
+  "category_en": "Feedback",
+  "category_zh": "弹窗反馈",
+  "categories": [
+    "feedback"
+  ],
+  "platforms": [
+    "web",
+    "app"
+  ],
+  "description": "SaaS header notification popover anchored by a damped swinging bell trigger with warm-coral unread dot, All/Unread segmented filter, 60ms staggered Mark-all-read dot clear, and animated Simulate New arrival.",
+  "description_en": "SaaS header notification popover anchored by a damped swinging bell trigger with warm-coral unread dot, All/Unread segmented filter, 60ms staggered Mark-all-read dot clear, and animated Simulate New arrival.",
+  "description_zh": "SaaS 后台与社区顶栏高频通知中心浮层：顶部带未读暖橙点的物理摇铃微键，下方展开陶瓷白/暖炭黑通知面板，支持 All | Unread 切换、60ms 阶梯依次清空未读点与新通知平滑弹入演示。",
+  "tags": [
+    "notifications",
+    "bell",
+    "inbox",
+    "feed",
+    "popover",
+    "tools",
+    "hardware"
+  ],
+  "params": [
+    {
+      "name": "unread-count",
+      "label": "Unread preset",
+      "label_en": "Unread preset",
+      "label_zh": "未读数量预设",
+      "type": "select",
+      "options": [
+        "0",
+        "2",
+        "3"
+      ],
+      "default": "3"
+    },
+    {
+      "name": "default-tab",
+      "label": "Default tab",
+      "label_en": "Default tab",
+      "label_zh": "默认标签",
+      "type": "select",
+      "options": [
+        "All",
+        "Unread"
+      ],
+      "default": "All"
+    },
+    {
+      "name": "density",
+      "label": "Row density",
+      "label_en": "Row density",
+      "label_zh": "行高密度",
+      "type": "select",
+      "options": [
+        "Compact",
+        "Cozy"
+      ],
+      "default": "Cozy"
+    },
+    {
+      "name": "simulate-demo",
+      "label": "New alert demo",
+      "label_en": "New alert demo",
+      "label_zh": "新通知演示",
+      "button_en": "Simulate new",
+      "button_zh": "触发新通知动画",
+      "type": "action",
+      "action": "simulateNew"
+    }
+  ],
+  "prompt": "Integrate the <pg-tactile-notification-feed> Web Component from Penglet for a tactile SaaS notification center popover with a swinging bell trigger, staggered unread clearing, and spring arrival animations. Load component.js as an ES module with zero dependencies. Configure unread-count (0/2/3), default-tab (All/Unread), and density (Compact/Cozy) attributes, call simulateNew() programmatically, and listen to pg-notif-read, pg-notif-clear, and pg-notif-new events.",
+  "prompt_sections": {
+    "en": {
+      "goal": "Give top-bar notification popovers calm kinetic feedback where swinging bell cues, staggered unread clearing, and crisp new-item arrivals keep inbox triage effortless.",
+      "layout": "Floating top strip pairing a Simulate new trigger and a 34px circular bell button (warm-coral unread indicator) above a 16px radius ceramic/anodized popover with an All/Unread segmented pill, Mark all read button, and 3 concise icon-title-timestamp notification rows.",
+      "states": "Clicking the bell rings it physically; clicking Mark all read clears each row's warm-coral dot sequentially and collapses the bell dot to zero; clicking any unread row clears it individually; Simulate new swings the bell, restores the coral dot, and slides a fresh alert into the top slot.",
+      "motion": "520ms damped bell pendulum swing (16deg / -13deg / 8deg / -4deg / 0deg), 60ms per-row staggered 220ms cubic-bezier(0.34, 1.4, 0.64, 1) dot shrink, 300ms spring slide-in for new alerts, 220ms tab thumb glide, and full prefers-reduced-motion support."
+    },
+    "zh": {
+      "goal": "让顶栏通知下拉中心兼具物理摇铃提醒、阶梯式清空未读点与平滑弹入动效，使消息处理过程既清晰又克制。",
+      "layout": "顶部栏右侧为 34px 圆形铃铛微键（配暖橙未读点）与左侧 Simulate new 演示钮，下方 16px 圆角陶瓷白/暖炭黑面板内置 All | Unread 分段滑块、Mark all read 操作与 3 条精炼通知项（微图标 + 标题 + 等宽时间）。",
+      "states": "点击铃铛触发阻尼摇摆；点击 Mark all read 后未读暖橙点按序依次缩隐并同步收束铃铛红点；单击单条通知可单独标为已读；点击 Simulate new 摇响铃铛并从顶部平滑弹入一条新通知。",
+      "motion": "520ms 阻尼钟摆摇铃（16° → -13° → 8° → -4° → 0°）、每条 60ms 阶梯错峰的 220ms cubic-bezier(0.34, 1.4, 0.64, 1) 红点收束、300ms 弹性新通知滑入与 220ms 标签滑块切换，完整遵循 prefers-reduced-motion。"
+    }
+  },
+  "use_cases": {
+    "en": [
+      "SaaS dashboard top-bar notification popovers for deploys, PR reviews, and quota alerts",
+      "Community and collaboration apps with All/Unread inbox filters and quick Mark-all-read triage",
+      "AI agent workspaces surfacing live workflow completion alerts with subtle bell cues"
+    ],
+    "zh": [
+      "SaaS 控制台顶栏通知中心（部署状态、代码评审、配额提醒）",
+      "社区与团队协作应用内支持全部/未读筛选与一键清空的消息浮层",
+      "AI Agent 工作台实时推送任务完成提醒的轻量通知面板"
+    ]
+  }
+}

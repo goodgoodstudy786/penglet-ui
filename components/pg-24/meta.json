@@ -1,0 +1,103 @@
+{
+  "id": "pg-24",
+  "name": "Tactile Switch Deck",
+  "name_en": "Tactile Switch Deck",
+  "name_zh": "物理阻尼开关面板",
+  "slug": "tactile-switch-deck",
+  "category": "Toggles",
+  "category_en": "Toggles",
+  "category_zh": "开关滑块",
+  "categories": [
+    "controls"
+  ],
+  "platforms": [
+    "web",
+    "app"
+  ],
+  "description": "Hardware-inspired 3-row toggle deck with recessed tracks, active-press elastic knob squish, damped spring glide, warm LED row indicators, and Amber/Emerald/Ink finishes.",
+  "description_en": "Hardware-inspired 3-row toggle deck with recessed tracks, active-press elastic knob squish, damped spring glide, warm LED row indicators, and Amber/Emerald/Ink finishes.",
+  "description_zh": "面向设置页与移动端的硬件级三行开关面板，深槽轨道配顶部 1px 高光圆钮，按压具真实弹性拉伸形变与阻尼滑动，开启态同步点亮行首柔晕微 LED 指示灯。",
+  "tags": [
+    "switch",
+    "toggle",
+    "settings",
+    "micro",
+    "led",
+    "hardware"
+  ],
+  "params": [
+    {
+      "name": "accent",
+      "label": "Accent color",
+      "label_en": "Accent color",
+      "label_zh": "强调色",
+      "type": "select",
+      "options": [
+        "Amber",
+        "Emerald",
+        "Ink"
+      ],
+      "default": "Amber"
+    },
+    {
+      "name": "size",
+      "label": "Switch size",
+      "label_en": "Switch size",
+      "label_zh": "拨钮尺寸",
+      "type": "select",
+      "options": [
+        "Compact",
+        "Standard"
+      ],
+      "default": "Standard"
+    },
+    {
+      "name": "all-state",
+      "label": "Preset toggle state",
+      "label_en": "Preset toggle state",
+      "label_zh": "一键全开/全关",
+      "type": "select",
+      "options": [
+        "Default",
+        "All On",
+        "All Off"
+      ],
+      "default": "Default"
+    },
+    {
+      "name": "show-led",
+      "label": "Show micro LEDs",
+      "label_en": "Show micro LEDs",
+      "label_zh": "显示微型 LED 灯",
+      "type": "boolean",
+      "default": true
+    }
+  ],
+  "prompt": "Integrate the <pg-tactile-switch-deck> Web Component from Penglet for tactile hardware settings toggles with elastic press squish and synchronized LED indicators. Load component.js as an ES module with zero dependencies. Configure accent (Amber/Emerald/Ink), size (Compact/Standard), all-state (Default/All On/All Off), and show-led attributes, and listen to pg-switch-change events.",
+  "prompt_sections": {
+    "en": {
+      "goal": "Upgrade flat settings switches into a tactile hardware control deck where recessed tracks, elastic press squish, and micro LEDs make every toggle physically satisfying.",
+      "layout": "Ceramic-white / anodized-charcoal 18px radius deck (1px top inset specular edge) with a live active counter header and three compact setting rows (Auto-save, Haptic feedback, Edge cache) pairing a 6px recessed LED with a native role=\"switch\" track.",
+      "states": "Pressing any row stretches the circular thumb horizontally in the direction of travel; toggling on illuminates the recessed groove in Amber, Emerald, or Ink while lighting the leading LED with a soft halo; Compact and Standard sizes adjust track geometry cleanly.",
+      "motion": "180ms elastic active press squish, 320ms cubic-bezier(0.34, 1.38, 0.64, 1) damped knob slide, 260ms LED halo bloom, and full prefers-reduced-motion support."
+    },
+    "zh": {
+      "goal": "将平淡的设置开关升级为具备凹槽轨道、按压拉伸形变与微 LED 状态灯的物理硬件开关面板，让每次拨动都有清晰阻尼反馈。",
+      "layout": "18px 圆角陶瓷白/暖炭黑精工面板（1px 顶部高光内描边），顶栏显示实时开启计数，下方 3 行紧凑设置项（Auto-save、Haptic feedback、Edge cache）均配 6px 凹槽微 LED 与原生 role=\"switch\" 开关轨道。",
+      "states": "按压瞬间圆形拨钮沿移动方向产生真实弹性拉伸形变，松手后阻尼滑入目标端；开启态轨道泛起 Amber、Emerald 或 Ink 微光并点亮行首微 LED 外晕；支持 Compact 与 Standard 两种拨钮尺寸及一键全开/全关预设。",
+      "motion": "180ms 按压弹性拉伸形变、320ms cubic-bezier(0.34, 1.38, 0.64, 1) 拨钮阻尼滑移与 260ms LED 柔晕点亮，完整适配 prefers-reduced-motion。"
+    }
+  },
+  "use_cases": {
+    "en": [
+      "Desktop and mobile app settings panels for auto-save, haptics, and cache flags",
+      "AI workspace feature-flag decks where operators monitor active states via subtle LEDs",
+      "Compact hardware-styled preference cards in onboarding and quick-settings popovers"
+    ],
+    "zh": [
+      "Web 设置页与移动端 App 的自动保存、触觉反馈与缓存开关面板",
+      "AI 工作台内通过微 LED 快速识别功能开关状态的控制面板",
+      "引导页与快捷设置浮层中的高质感偏好开关组"
+    ]
+  }
+}

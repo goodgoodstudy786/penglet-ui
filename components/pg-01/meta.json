@@ -1,0 +1,100 @@
+{
+  "id": "pg-01",
+  "name": "Approval Card",
+  "name_en": "Approval Card",
+  "name_zh": "人工审批卡片",
+  "slug": "approval-card",
+  "category": "Feedback",
+  "category_en": "Feedback",
+  "category_zh": "弹窗反馈",
+  "categories": [
+    "feedback"
+  ],
+  "platforms": [
+    "web",
+    "app"
+  ],
+  "description": "High-trust confirmation card where an AI agent pauses for explicit user approval before running a privileged tool call.",
+  "description_en": "High-trust confirmation card where an AI agent pauses for explicit user approval before running a privileged tool call.",
+  "description_zh": "在 AI Agent 执行高权限工具调用前暂停流程，由用户明确批准或拒绝的确认卡片。",
+  "tags": [
+    "approval",
+    "tool-call",
+    "human-in-the-loop",
+    "guardrail"
+  ],
+  "params": [
+    {
+      "name": "agent",
+      "label": "Agent name",
+      "label_en": "Agent name",
+      "label_zh": "Agent 名称",
+      "type": "string",
+      "default": "Release Bot"
+    },
+    {
+      "name": "action",
+      "label": "Requested action",
+      "label_en": "Requested action",
+      "label_zh": "请求执行的操作",
+      "type": "string",
+      "default": "Run production migration"
+    },
+    {
+      "name": "command",
+      "label": "Tool payload",
+      "label_en": "Tool payload",
+      "label_zh": "调用参数代码",
+      "type": "string",
+      "default": "db.migrate(\"202612_usage_idx\", { env: \"prod\" })"
+    },
+    {
+      "name": "risk",
+      "label": "Risk level",
+      "label_en": "Risk level",
+      "label_zh": "风险等级",
+      "type": "select",
+      "options": [
+        "low",
+        "medium",
+        "high"
+      ],
+      "default": "medium"
+    },
+    {
+      "name": "simulate-delay",
+      "label": "Simulate execution delay",
+      "label_en": "Simulate execution delay",
+      "label_zh": "模拟执行耗时",
+      "type": "boolean",
+      "default": true
+    }
+  ],
+  "prompt": "Integrate the <pg-approval-card> Web Component from Penglet for human-in-the-loop tool call confirmation. Include component.js as an ES module with zero external dependencies. Configure agent, action, command, risk (low/medium/high), and simulate-delay attributes, and handle pg-approve, pg-reject, and pg-reset CustomEvents.",
+  "prompt_sections": {
+    "en": {
+      "goal": "Pause autonomous tool execution at high-stakes boundaries so operators can inspect the exact payload, weigh risk, and explicitly approve or decline without leaving the chat stream.",
+      "layout": "Compact white editorial card (18px radius, subtle shadow) structured in four layers: agent identity with emerald shield & risk indicator, single-line action summary, scrollable stone command bar, and a pill action bar.",
+      "states": "Transitions deterministically across pending (Awaiting review), executing (disabled primary pill with inline spinner), approved (soft emerald outcome banner + Reset), and rejected (warm terracotta declined banner + Reset).",
+      "motion": "Restrained 180-220ms cubic-bezier(0.22, 1, 0.36, 1) surface tinting, subtle 0.98 press compression, and gentle 3px vertical reveal on outcome swap; respects prefers-reduced-motion."
+    },
+    "zh": {
+      "goal": "在 Agent 执行高风险工具调用前建立清晰的确认闸门，让用户直接审阅调用参数与风险等级，并在当前对话流内一键批准或拒绝。",
+      "layout": "采用柔和投影的纯白卡片（18px 圆角），纵向分为四层：带森林绿护盾与风险圆点的发起方信息、操作摘要、单行可横滚浅灰代码条，以及底部胶囊操作栏。",
+      "states": "完整覆盖四个确定性状态：待审阅（Awaiting review）、执行中（主按钮禁用并展示内联加载环）、已批准（浅绿成功回执 + 重置）与已拒绝（暖红拦截回执 + 重置）。",
+      "motion": "统一使用 180-220ms 物理缓出曲线完成边框与底色过渡，按压微缩至 0.98，结果条以 3px 轻柔浮现，并完整响应 prefers-reduced-motion。"
+    }
+  },
+  "use_cases": {
+    "en": [
+      "Database migrations or production deployments initiated by a DevOps copilot",
+      "Outbound emails, refunds, or CRM mutations proposed by a support agent",
+      "Pull request merges and destructive file edits inside an AI coding workspace"
+    ],
+    "zh": [
+      "运维 Agent 发起数据库迁移或线上发布前的最后确认",
+      "客服 Agent 触发退款、发信或修改 CRM 客户数据前的审核",
+      "编程 Agent 合并 PR 或执行批量删改文件前的安全闸门"
+    ]
+  }
+}

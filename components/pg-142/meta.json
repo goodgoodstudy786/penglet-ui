@@ -1,0 +1,88 @@
+{
+  "id": "pg-142",
+  "name": "Klein-Blue Optical Dropzone",
+  "name_en": "Klein-Blue Optical Dropzone",
+  "name_zh": "克莱因蓝激光扫描上传区",
+  "slug": "klein-blue-optical-dropzone",
+  "category": "Forms",
+  "category_en": "Forms",
+  "category_zh": "表单输入",
+  "categories": [
+    "forms"
+  ],
+  "platforms": [
+    "web"
+  ],
+  "description": "Deep neutral obsidian translucent glass dropzone (290x196px, 24px radius) sculpted strictly in pure monochromatic Klein Electric Blue (#2563EB / #3B82F6) with zero pink or purple blending. Rests with a crisp 1px micro-dashed optical inner frame, a floating minimalist glass document icon over a soft pure-blue glass pool, 'Drop assets or click to scan', and 'MAX 50MB · ENCRYPTED'. Hovering or dragging a real local file ignites the optical border and lifts the icon; clicking or dropping fires a 2-second high-DPR Canvas 2D reciprocating horizontal laser scan beam displaying the filename (e.g. weights_v4.bin) and live tabular-nums percentage before converging cleanly into '✓ Verified & Encrypted' with a Reset button. Includes 4 pure monochrome dots below (Klein Blue, Emerald, Amber, Pure White).",
+  "description_en": "Deep neutral obsidian translucent glass dropzone (290x196px, 24px radius) sculpted strictly in pure monochromatic Klein Electric Blue (#2563EB / #3B82F6) with zero pink or purple blending. Rests with a crisp 1px micro-dashed optical inner frame, a floating minimalist glass document icon over a soft pure-blue glass pool, 'Drop assets or click to scan', and 'MAX 50MB · ENCRYPTED'. Hovering or dragging a real local file ignites the optical border and lifts the icon; clicking or dropping fires a 2-second high-DPR Canvas 2D reciprocating horizontal laser scan beam displaying the filename (e.g. weights_v4.bin) and live tabular-nums percentage before converging cleanly into '✓ Verified & Encrypted' with a Reset button. Includes 4 pure monochrome dots below (Klein Blue, Emerald, Amber, Pure White).",
+  "description_zh": "290×196px 深邃中性黑曜石半透玻璃上传区（24px 圆角），通体严格遵循纯单色光学原则，默认纯粹克莱因电光蓝（#2563EB / #3B82F6），无任何紫/粉混色。静置态内嵌 1px 电光蓝微虚线光学框、居中悬浮玻璃文档图标与底部柔和纯蓝光池，配清晰文案 Drop assets or click to scan 与 MAX 50MB · ENCRYPTED；悬停或拖入真实本地文件时边框点亮、图标轻盈上浮；点击或松手即刻触发 2 秒高 DPR Canvas 往复水平纯蓝激光扫描与实时等宽百分比（如 weights_v4.bin），完成后收敛为干净的 ✓ Verified & Encrypted 与 ↺ Reset 键；底部配 4 颗纯单色光源圆点。",
+  "tags": [
+    "upload",
+    "dropzone",
+    "scan",
+    "laser",
+    "cobalt",
+    "blue",
+    "上传",
+    "扫描",
+    "激光",
+    "硬件",
+    "obsidian"
+  ],
+  "params": [
+    {
+      "name": "hue",
+      "label": "Monochrome light",
+      "label_en": "Monochrome light",
+      "label_zh": "光源色相",
+      "type": "select",
+      "options": [
+        "cobalt",
+        "emerald",
+        "amber",
+        "white"
+      ],
+      "default": "cobalt"
+    },
+    {
+      "name": "state",
+      "label": "Demo state",
+      "label_en": "Demo state",
+      "label_zh": "当前演示状态",
+      "type": "select",
+      "options": [
+        "idle",
+        "scanning",
+        "done"
+      ],
+      "default": "idle"
+    }
+  ],
+  "prompt": "Integrate the <pg-klein-blue-optical-dropzone> Web Component from Peng Let for a 290x196px neutral obsidian glass optical file dropzone lit strictly in pure monochrome Klein Electric Blue (#2563EB/#3B82F6, optional Emerald #10B981, Amber #F59E0B, Pure White #FFFFFF). Idle shows a 1px micro-dashed optical frame, floating glass document icon above a soft pure-blue reflection pool, 'Drop assets or click to scan', and 'MAX 50MB · ENCRYPTED'. Hover or real drag-and-drop brightens the optical frame and lifts the icon; clicking or dropping launches a 2s reciprocating horizontal laser scan beam on high-DPR Canvas 2D (DPR >= 2) with live filename and progress readout, converging into '✓ Verified & Encrypted' plus '↺ Reset'. Configure hue and state (idle/scanning/done), and listen for pg-scan-complete events.",
+  "prompt_sections": {
+    "en": {
+      "goal": "Transform encrypted file upload and asset verification into a crisp, monochromatic Klein-Blue optical scanner housed in neutral obsidian glass.",
+      "layout": "306x242px stage centering a 290x196px 24px-radius neutral obsidian card (1px top specular bevel, pure monochrome subsurface corner bleed, 1px micro-dashed optical inner frame, high-DPR Canvas laser beam overlay) with centered idle/scanning/done states and 4 pure monochrome hue dots underneath.",
+      "states": "Idle displays the floating glass document icon over a soft blue light pool; hover/dragover ignites the dashed frame and levitates the icon; clicking or dropping a local file runs a 2.0s reciprocating horizontal optical laser scan (weights_v4.bin · 0%→100%) before settling cleanly into ✓ Verified & Encrypted with an inline ↺ Reset key.",
+      "motion": "60fps high-DPR Canvas (Math.max(devicePixelRatio, 2)) drives the reciprocating pure-monochrome horizontal laser beam and directional optical trail; smooth 240ms icon levitation and cross-fade state transitions; honors prefers-reduced-motion."
+    },
+    "zh": {
+      "goal": "将加密文件上传与资产校验升华为黑曜石单色激光光学扫描仪，纯粹依赖克莱因电光蓝亮度层次与锐利光束传递精密科技感。",
+      "layout": "306×242px 舞台居中呈现 290×196px、24px 圆角中性黑曜石玻璃卡（1px 顶边高光、纯单色微弱次表面光晕、1px 微虚线光学内框与全幅高 DPR Canvas 激光层），内置静置 / 扫描 / 完成三态与底部 4 颗纯单色切换点。",
+      "states": "静置态呈现悬浮玻璃文档图标与底部柔和纯蓝光池；悬停或拖入本地文件时外框点亮、图标上浮；点击或放下文件启动 2 秒水平激光往复扫描（显示 weights_v4.bin 或真实文件名与 0%→100% 实时进度），完成后平滑收敛为 ✓ Verified & Encrypted 与 ↺ Reset 重置键。",
+      "motion": "高 DPR Canvas（Math.max(devicePixelRatio, 2)）以 60fps 渲染往复纯色水平激光束与方向性光学拖尾，状态切换与图标上浮采用 240ms 平滑缓动，完整遵循 prefers-reduced-motion。"
+    }
+  },
+  "use_cases": {
+    "en": [
+      "Encrypted AI model weight, dataset, and secure document upload dropzones for web workspaces",
+      "Security-verified asset verification widgets with unmistakable real-time optical scanning feedback",
+      "Monochrome dark-glass form controls tailored to stand out cleanly on light or dark SaaS dashboards"
+    ],
+    "zh": [
+      "AI 模型权重、加密资产与安全文档上传区的激光扫描校验组件",
+      "Web 工作台与开发者平台高可信度文件拖放与实时安全校验交互卡",
+      "严守纯单色光学美学、在浅色与暗色桌面界面均极具科技质感的表单组件"
+    ]
+  }
+}

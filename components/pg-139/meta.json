@@ -1,0 +1,85 @@
+{
+  "id": "pg-139",
+  "name": "Prismatic Glass Command Palette",
+  "name_en": "Prismatic Glass Command Palette",
+  "name_zh": "棱镜浮光 ⌘K 命令面板",
+  "slug": "prismatic-glass-command-palette",
+  "category": "Navigation",
+  "category_en": "Navigation",
+  "category_zh": "导航",
+  "categories": [
+    "navigation"
+  ],
+  "platforms": [
+    "web"
+  ],
+  "description": "Deep obsidian rounded glass command palette (296x214px, 22px radius) illuminated by intense diagonal electric-indigo and ice-cyan subsurface edge refraction (default Indigo #6366F1 + #22D3EE). Combines a real live-filtering search input and glowing ⌘K keycap badge with three high-frequency AI engineering commands (Generate UI Component, Deploy to Edge, Optimize Bundle). Hovering or stepping with ArrowUp/ArrowDown glides a single 1px-rimmed luminous highlight band smoothly between rows; clicking or pressing Enter fires a horizontal light-beam execution pulse and briefly displays a glowing ✓ Executed confirmation. Includes 4-color light-source dots below (Indigo, Emerald, Rose, Amber).",
+  "description_en": "Deep obsidian rounded glass command palette (296x214px, 22px radius) illuminated by intense diagonal electric-indigo and ice-cyan subsurface edge refraction (default Indigo #6366F1 + #22D3EE). Combines a real live-filtering search input and glowing ⌘K keycap badge with three high-frequency AI engineering commands (Generate UI Component, Deploy to Edge, Optimize Bundle). Hovering or stepping with ArrowUp/ArrowDown glides a single 1px-rimmed luminous highlight band smoothly between rows; clicking or pressing Enter fires a horizontal light-beam execution pulse and briefly displays a glowing ✓ Executed confirmation. Includes 4-color light-source dots below (Indigo, Emerald, Rose, Amber).",
+  "description_zh": "296×214px 深邃黑曜石圆角玻璃命令面板（22px 圆角），呈现强烈的电光靛蓝—冰青对角次表面边缘透光（默认 Indigo #6366F1 + 冰青 #22D3EE）。顶部集成支持真实输入过滤的搜索栏与发光 ⌘K 键帽徽章；下方排布 3 条高频 AI 工程指令（Generate UI Component、Deploy to Edge、Optimize Bundle），鼠标悬停或键盘 ↑/↓ 切换时，一条带 1px 高光边与内部微光的选中光带丝滑跟随；点击或按回车触发横向流光执行脉冲并短暂显示 ✓ Executed，底部配 4 色光源圆点（Indigo / Emerald / Rose / Amber）。",
+  "tags": [
+    "command",
+    "palette",
+    "search",
+    "keyboard",
+    "ai",
+    "glass",
+    "glow",
+    "命令面板",
+    "浮光",
+    "obsidian"
+  ],
+  "params": [
+    {
+      "name": "hue",
+      "label": "Light source hue",
+      "label_en": "Light source hue",
+      "label_zh": "光源色相",
+      "type": "select",
+      "options": [
+        "indigo",
+        "emerald",
+        "rose",
+        "amber"
+      ],
+      "default": "indigo"
+    },
+    {
+      "name": "intensity",
+      "label": "Glow intensity (%)",
+      "label_en": "Glow intensity (%)",
+      "label_zh": "发光强度",
+      "type": "number",
+      "min": 40,
+      "max": 100,
+      "step": 1,
+      "default": 85
+    }
+  ],
+  "prompt": "Integrate the <pg-prismatic-glass-command-palette> Web Component from Peng Let for a 296x214px obsidian glass ⌘K command launcher (22px radius) with diagonal prismatic subsurface rim glow. Includes a live-filtering search input, a glowing ⌘K keycap badge, and three AI workflow actions (Generate UI Component, Deploy to Edge, Optimize Bundle). Pointer hover and ArrowUp/ArrowDown keyboard navigation smoothly glide a single 1px specular highlight band across visible rows; clicking or pressing Enter sweeps a horizontal execution light beam across the row and reveals ✓ Executed briefly. Includes 4-color hue dots (indigo #6366F1, emerald #10B981, rose #EC4899, amber #F59E0B). Configure hue and intensity (40–100), and listen for pg-command-execute events.",
+  "prompt_sections": {
+    "en": {
+      "goal": "Craft a desktop-first ⌘K AI command launcher where obsidian glass optics, diagonal prismatic edge bleed, and a gliding selection band make keyboard-and-mouse execution feel instantaneous.",
+      "layout": "312x258px stage centering a 296x214px 22px-radius obsidian glass panel (diagonal indigo/cyan subsurface glow, 1px chromatic refraction bezel, ambient floor shadow): live search bar + glowing ⌘K badge on top, 3 command rows over a shared sliding highlight band in the body, and 4 hue dots beneath.",
+      "states": "Defaults to Electric Indigo (#6366F1 × #22D3EE) with row 1 highlighted; typing filters commands in real time (Esc clears); hover or ArrowUp/ArrowDown glides the 1px luminous selection band; clicking or pressing Enter launches a 400ms horizontal light-sweep pulse and swaps the shortcut badge to ✓ Executed for 1.2s.",
+      "motion": "210ms cubic-bezier(0.22, 1, 0.36, 1) sliding highlight band tracking, 400ms horizontal photon sweep pulse on execution, smooth 260ms hue/intensity optical transitions, and full prefers-reduced-motion compliance."
+    },
+    "zh": {
+      "goal": "打造面向桌面端工作台与 AI 开发工具的 ⌘K 棱镜浮光命令面板，以对角次表面透光、丝滑跟随的 1px 发光选中带与横向执行光脉提升指令触发质感。",
+      "layout": "312×258px 舞台居中呈现 296×214px、22px 圆角黑曜石玻璃面板（电光靛蓝—冰青对角边缘透光、1px 折射高光边与底部霓虹投影）：顶部为真实输入搜索栏与发光 ⌘K 徽章，中部为 3 条高频 AI 指令与共享滑动高光带，底部配 4 色光源圆点。",
+      "states": "默认电光靛蓝（#6366F1 × #22D3EE）高亮首行；输入关键词实时过滤指令（Esc 一键清空）；悬停或键盘 ↑/↓ 驱动选中光带丝滑跟随；点击或回车触发 400ms 横向流光脉冲并在右侧短暂显示 ✓ Executed（1.2s 后复原）。",
+      "motion": "选中光带 210ms cubic-bezier(0.22, 1, 0.36, 1) 阻尼滑移，执行态 400ms 横向流光束疾驰扫过，光源色相与强度 260ms 平滑过渡，完整适配 prefers-reduced-motion。"
+    }
+  },
+  "use_cases": {
+    "en": [
+      "Desktop SaaS, IDE, and AI studio ⌘K command launchers with real-time search and keyboard execution",
+      "Developer platform quick-action modals (generate components, deploy edge functions, optimize bundles)",
+      "High-contrast obsidian glass form palettes engineered to stand out in light or dark UI showcases"
+    ],
+    "zh": [
+      "桌面端 SaaS、IDE 与 AI 工作台的 ⌘K 快捷命令检索与一键执行面板",
+      "开发者平台高频工程动作触发器（生成组件、边缘部署、打包优化）",
+      "在浅色与暗色页面均具备极强辨识度的黑曜石棱镜玻璃交互面板"
+    ]
+  }
+}

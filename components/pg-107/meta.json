@@ -1,0 +1,104 @@
+{
+  "id": "pg-107",
+  "name": "Luminous AI Orb Face",
+  "name_en": "Luminous AI Orb Face",
+  "name_zh": "灵动眼神 AI 伴侣球",
+  "slug": "luminous-ai-orb-face",
+  "category": "AI & Voice",
+  "category_en": "AI & Voice",
+  "category_zh": "AI 语音",
+  "categories": [
+    "ai"
+  ],
+  "platforms": [
+    "web",
+    "app"
+  ],
+  "description": "High-DPR Canvas 2D subsurface-scattering ceramic-jelly 3D AI companion orb with pure-white specular arc, warm peach bottom caustic bounce, and zero muddy gray shadows. Pairs spring-damped cursor-tracking capsule eyes (natural 3–5s blinking, click jelly squash-and-stretch with ^ ^ crescent smile easter egg) and seamless Speaking morph into 4 rhythmic audio bars across 3 pure materials (Warm Peach / Glacier Blue / Obsidian Pearl) and 4 states (Idle / Listening / Thinking / Speaking).",
+  "description_en": "High-DPR Canvas 2D subsurface-scattering ceramic-jelly 3D AI companion orb with pure-white specular arc, warm peach bottom caustic bounce, and zero muddy gray shadows. Pairs spring-damped cursor-tracking capsule eyes (natural 3–5s blinking, click jelly squash-and-stretch with ^ ^ crescent smile easter egg) and seamless Speaking morph into 4 rhythmic audio bars across 3 pure materials (Warm Peach / Glacier Blue / Obsidian Pearl) and 4 states (Idle / Listening / Thinking / Speaking).",
+  "description_zh": "高 DPR Canvas 2D 次表面散射陶瓷果冻质感 3D AI 伴侣球，默认清透暖橘蜜桃光感（左上角纯白镜面弧光 + 底部温润暖桃透光反光 + 极柔和暖色透射影，干净通透无脏灰）。双纯白胶囊眼带物理阻尼视线追踪与 3–5 秒自然眨眼，点击触发 Q 弹果冻按压回弹与 ^ ^ 弯月眯眼笑彩蛋；支持 3 种纯净材质色（暖橘 / 冰川蓝 / 黑曜珍珠）与 4 种状态（Idle / Listening 柔和声波环 / Thinking 左右扫视微倾 / Speaking 双眸丝滑形变为 4 根节奏声波条）。",
+  "tags": [
+    "ai",
+    "orb",
+    "companion",
+    "voice",
+    "eyes",
+    "canvas",
+    "3d",
+    "subsurface-scattering",
+    "jelly",
+    "micro-interaction"
+  ],
+  "params": [
+    {
+      "name": "material",
+      "label": "Orb material",
+      "label_en": "Orb material",
+      "label_zh": "材质配色",
+      "type": "select",
+      "options": [
+        "peach",
+        "glacier",
+        "obsidian"
+      ],
+      "default": "peach"
+    },
+    {
+      "name": "state",
+      "label": "Companion state",
+      "label_en": "Companion state",
+      "label_zh": "伴侣状态",
+      "type": "select",
+      "options": [
+        "idle",
+        "listening",
+        "thinking",
+        "speaking"
+      ],
+      "default": "idle"
+    },
+    {
+      "name": "tracking",
+      "label": "Eye gaze tracking",
+      "label_en": "Eye gaze tracking",
+      "label_zh": "视线追踪",
+      "type": "boolean",
+      "default": true
+    },
+    {
+      "name": "blink",
+      "label": "Natural blink",
+      "label_en": "Natural blink",
+      "label_zh": "自然眨眼",
+      "type": "boolean",
+      "default": true
+    }
+  ],
+  "prompt": "Integrate the <pg-luminous-ai-orb-face> Web Component from Peng Let for a high-DPR Canvas 2D ceramic/subsurface-scattering jelly 3D AI companion orb. Features clean chromatic shading without muddy gray inner shadows (Warm Peach default, Glacier Blue, Obsidian Pearl), pure-white top-left specular arc, warm bottom caustic bounce, spring-damped mouse-tracking capsule eyes with natural 3–5s blinking, click jelly bounce + ^ ^ crescent smile easter egg, Listening ripple rings, Thinking scanning gaze with head tilt, and Speaking seamless morph into 4 animated voice bars. Configure material (peach/glacier/obsidian), state (idle/listening/thinking/speaking), tracking, and blink, and listen to pg-orb-state, pg-orb-material, and pg-orb-boop events.",
+  "prompt_sections": {
+    "en": {
+      "goal": "Create an irresistibly luminous, translucent ceramic-jelly 3D AI companion orb whose expressive eyes and stateful motion feel alive, tactile, and spotless on minimal light stages.",
+      "layout": "Borderless stage centering a 320x176px high-DPR Canvas orb (56px radius with generous headroom for concentric Listening wave rings and a soft chromatic caustic ground shadow) above a compact translucent frosted control bar pairing 3 material swatches (Warm Peach, Glacier Blue, Obsidian Pearl) and 4 state pills (Idle, Listening, Thinking, Speaking).",
+      "states": "Defaults to material=peach (clean apricot-peach subsurface gradient, pure-white upper-left curved specular highlight, warm peach bottom rim reflection) and state=idle; pointer movement drives spring-damped eye tracking with smooth return-to-center on leave; clicking the orb triggers a springy jelly squash-and-stretch bounce with ^ ^ crescent smile eyes; Listening ripples soft outer wave rings; Thinking sweeps gaze side-to-side with subtle tilt; Speaking smoothly morphs both eyes into 4 rhythmic voice capsule bars.",
+      "motion": "60fps requestAnimationFrame solves 2nd-order damped springs for eye gaze (k=140/c=18), jelly squash-and-stretch (k=260/c=13), state blend factors, and RGB material cross-fades; schedules natural 165ms blinks every 3–5s; every transition is immediately interruptible and honors prefers-reduced-motion gracefully."
+    },
+    "zh": {
+      "goal": "打造一颗极其通透温润的陶瓷/次表面散射果冻质感 3D AI 伴侣球，彻底告别发灰发脏的廉价阴影，以灵动眼神与多态形变赋予 AI 界面鲜活生命力。",
+      "layout": "无外框轻盈舞台居中呈现 320×176px 高 DPR Canvas 球体（半径 56px，四周预留柔和声波扩散与暖色透射底影空间），底部悬浮一条极简半透明切换胶囊条，左侧 3 枚材质圆点（暖橘 / 冰川蓝 / 黑曜珍珠）与右侧 4 枚状态切换键（Idle / Listening / Thinking / Speaking）一体排布。",
+      "states": "默认 material=peach（暖橘蜜桃光感：左上角纯白镜面弧光 + 内部蜜桃次表面透光 + 底部暖桃反光月牙 + 极柔和暖橘投影）与 state=idle；移动鼠标双纯白胶囊眼带阻尼惯性追踪视线，移出平滑回中；点击球体触发 Q 弹果冻按压回弹并弹出 ^ ^ 弯月眯眼笑彩蛋；Listening 外圈漾开清透声波环，Thinking 眼球灵动左右扫视微倾，Speaking 双眸丝滑分裂形变为 4 根节奏跳动的纯白声波条。",
+      "motion": "60fps requestAnimationFrame 求解视线追踪弹簧（k=140/c=18）、果冻弹性形变弹簧（k=260/c=13）、多态融合插值与材质平滑过渡；每 3–5 秒触发一次 165ms 自然眨眼；所有交互随时可打断，并完整响应 prefers-reduced-motion。"
+    }
+  },
+  "use_cases": {
+    "en": [
+      "Voice assistant & conversational AI companion presence indicators in web and mobile apps",
+      "Ambient AI copilot avatars reflecting Idle, Listening, Thinking, and Speaking states",
+      "Interactive onboarding or brand hero mascots requiring joyful micro-interactions"
+    ],
+    "zh": [
+      "语音助手与多模态 AI 伴侣产品的核心视觉形象与实时状态指示器",
+      "桌面端与移动端 AI Copilot 悬浮球（待机 / 聆听 / 思考 / 播报四态反馈）",
+      "需要温暖亲和力与高辨识度微交互的 AI 产品引导页与主视觉模块"
+    ]
+  }
+}

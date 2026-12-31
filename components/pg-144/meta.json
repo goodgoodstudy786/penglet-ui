@@ -1,0 +1,88 @@
+{
+  "id": "pg-144",
+  "name": "Optical 6-Digit OTP Input",
+  "name_en": "Optical 6-Digit OTP Input",
+  "name_zh": "冰青光感 6 位动态验证码框",
+  "slug": "optical-six-digit-otp",
+  "category": "Forms",
+  "category_en": "Forms",
+  "category_zh": "表单输入",
+  "categories": [
+    "forms"
+  ],
+  "platforms": [
+    "app"
+  ],
+  "description": "Matte neutral obsidian precision 6-digit OTP verification card (296x180px, 24px radius) with restrained bottom subsurface illumination in pure Glacier Cyan (#06B6D4 / #22D3EE) and zero multi-color gradients. Pairs a Verification Code shield header and live status pill (Awaiting / Verified / Invalid) with 3 + 3 recessed optical glass digit cells separated by a machined center dash—pre-filled with 4 8 2 and a glowing cyan focus cell + breathing laser caret on slot 4. Supports real numeric typing, Backspace, and 6-digit paste, plus dark-glass Auto-Fill (staggered digit pop -> left-to-right pure Emerald verification wave -> ✓ Verified) and Wrong Code (pure Leica Red flash + spring head-shake -> 1.2s auto-reset) controls.",
+  "description_en": "Matte neutral obsidian precision 6-digit OTP verification card (296x180px, 24px radius) with restrained bottom subsurface illumination in pure Glacier Cyan (#06B6D4 / #22D3EE) and zero multi-color gradients. Pairs a Verification Code shield header and live status pill (Awaiting / Verified / Invalid) with 3 + 3 recessed optical glass digit cells separated by a machined center dash—pre-filled with 4 8 2 and a glowing cyan focus cell + breathing laser caret on slot 4. Supports real numeric typing, Backspace, and 6-digit paste, plus dark-glass Auto-Fill (staggered digit pop -> left-to-right pure Emerald verification wave -> ✓ Verified) and Wrong Code (pure Leica Red flash + spring head-shake -> 1.2s auto-reset) controls.",
+  "description_zh": "296×180px 哑光中性黑曜石精密 6 位验证码面板（24px 圆角），底部透出克制纯粹的冰川青（#06B6D4 / #22D3EE）次表面微光。顶部排布安全盾图标、Verification Code 与实时状态胶囊（Awaiting / Verified / Invalid）；中部为 3 + 3 分组独立暗玻璃数字槽（默认预填 4 8 2，第 4 格呈高饱和冰青发光聚焦态与呼吸光标），支持点击真实键入数字、Backspace 回退与 6 位粘贴；底部内置 Auto-Fill（依次弹性填入剩余 3 位 → 从左至右纯翡翠绿校验光波 → ✓ Verified）与 Wrong Code（纯徕卡红闪烁 + 物理摇头抖动，1.2 秒后自动复原）双演示键。",
+  "tags": [
+    "otp",
+    "code",
+    "verify",
+    "security",
+    "input",
+    "cyan",
+    "验证码",
+    "安全",
+    "表单",
+    "硬件",
+    "obsidian"
+  ],
+  "params": [
+    {
+      "name": "hue",
+      "label": "Focus light color",
+      "label_en": "Focus light color",
+      "label_zh": "主焦点纯色",
+      "type": "select",
+      "options": [
+        "cyan",
+        "cobalt",
+        "amber",
+        "emerald"
+      ],
+      "default": "cyan"
+    },
+    {
+      "name": "state",
+      "label": "Verification state",
+      "label_en": "Verification state",
+      "label_zh": "演示状态触发",
+      "type": "select",
+      "options": [
+        "typing",
+        "verified",
+        "error"
+      ],
+      "default": "typing"
+    }
+  ],
+  "prompt": "Integrate the <pg-optical-six-digit-otp> Web Component from Peng Let for a 296x180px matte neutral obsidian 6-digit OTP verification card lit strictly in pure monochrome Glacier Cyan (#06B6D4/#22D3EE, optional Cobalt, Amber, Emerald). Features a shield + Verification Code header with live Awaiting/Verified/Invalid status badge, 3 + 3 recessed optical glass cells with a center dash (defaulting to 4 8 2 filled and slot 4 glowing with a breathing cursor), native numeric keyboard typing / Backspace / 6-digit paste support, and bottom Auto-Fill (staggered entry -> left-to-right pure Emerald wave -> ✓ Verified) and Wrong Code (pure Leica Red flash + spring shake -> 1.2s recovery) buttons. Configure hue and state attributes, and listen for pg-otp-complete and pg-otp-error events.",
+  "prompt_sections": {
+    "en": {
+      "goal": "Elevate 6-digit authentication into a precision obsidian optical hardware instrument using strictly single-hue light states for active focus, emerald verification, and crimson rejection.",
+      "layout": "312x206px stage centering a 296x180px 24px-radius neutral obsidian card (1px micro-metal top bevel, pure monochrome bottom subsurface glow): top shield + Verification Code + status capsule, middle 3 + 3 recessed 37x46px glass digit slots with a center dash, and bottom Auto-Fill & Wrong Code dark-glass micro-buttons.",
+      "states": "Defaults to typing with 4 8 2 pre-filled and slot 4 focused in pure Glacier Cyan (#06B6D4/#22D3EE) with a breathing caret; typing/pasting 6 digits or clicking Auto-Fill fires a staggered left-to-right pure Emerald verification wave into ✓ Verified; Wrong Code flashes pure Leica Red (#EF4444) with a spring shake before auto-recovering after 1.2s.",
+      "motion": "180ms elastic digit pop-in, 55ms per-cell staggered pure Emerald verification wave across all 6 glass slots, 360ms damped spring horizontal shake on error, breathing 1.1s caret pulse, and full prefers-reduced-motion compliance."
+    },
+    "zh": {
+      "goal": "将高频 6 位安全验证码输入框打造成精密黑曜石光学硬件面板，以纯粹单色光学精准区分冰青聚焦、翡翠绿校验通过与徕卡红错误拦截。",
+      "layout": "312×206px 舞台居中呈现 296×180px、24px 圆角中性黑曜石验证卡（1px 顶边微金属高光与底部纯单色次表面微光）：顶部安全盾 + Verification Code + 状态胶囊，中部 3 + 3 分组 37×46px 独立玻璃槽与短横分隔线，底部 Auto-Fill / Wrong Code 深色玻璃演示键。",
+      "states": "默认 typing 态预填前 3 位（4 8 2）并在第 4 位呈现冰川青（#06B6D4/#22D3EE）发光聚焦框与呼吸光标；真实输入/粘贴 6 位或点击 Auto-Fill 依次弹性填入并触发从左到右纯翡翠绿校验光波进入 ✓ Verified；点击 Wrong Code 闪烁纯徕卡红并物理摇头，1.2 秒后自动复原。",
+      "motion": "数字填入 180ms 弹性缩放，6 槽校验光波按 55ms 阶梯左至右扫过，错误态执行 360ms 物理阻尼左右摇头抖动，完整遵循 prefers-reduced-motion。"
+    }
+  },
+  "use_cases": {
+    "en": [
+      "Mobile app and PWA 2FA login, passkey fallback, and high-security payment OTP sheets",
+      "Hardware wallet, crypto vault, and enterprise SSO 6-digit verification modals",
+      "High-contrast monochrome obsidian form components built to stand out on light or dark stages"
+    ],
+    "zh": [
+      "移动端登录二步验证（2FA）、大额支付与设备授权的 6 位动态验证码面板",
+      "数字资产钱包、企业安全认证与高信任度操作校验弹窗",
+      "严守单色纯光工艺、在浅色与暗色展馆均具高辨识度的黑曜石表单组件"
+    ]
+  }
+}

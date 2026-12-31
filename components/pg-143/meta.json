@@ -1,0 +1,88 @@
+{
+  "id": "pg-143",
+  "name": "Leica Precision Optical Ruler",
+  "name_en": "Leica Precision Optical Ruler",
+  "name_zh": "徕卡红精密游标刻度尺",
+  "slug": "leica-precision-optical-ruler",
+  "category": "Toggles",
+  "category_en": "Toggles",
+  "category_zh": "开关滑块",
+  "categories": [
+    "controls"
+  ],
+  "platforms": [
+    "app"
+  ],
+  "description": "Matte gunmetal-obsidian precision camera HUD ruler card (296x160px, 24px radius) inspired by Leica M optics and cinema viewfinders: ultra-restrained monochrome dark metal and crisp graduated ticks paired with a single surgical glowing Leica Red (#EF4444 / #FF2E2E) 2px center laser pointer and localized red glow. Top bar switches Aperture (f/1.8), Zoom (2.4×), and Exposure (+0.3 EV) alongside an oversized tabular-nums readout. High-DPR Canvas 2D renders edge-feathered precision metallic vernier ticks supporting mouse/touch inertial horizontal drag, mouse-wheel micro-stepping, and magnetic detent snap—intensifying the center laser pointer aura dynamically during motion. Includes 4 pure monochrome pointer dots below (Leica Red, Amber, Ice Cyan, Pure White).",
+  "description_en": "Matte gunmetal-obsidian precision camera HUD ruler card (296x160px, 24px radius) inspired by Leica M optics and cinema viewfinders: ultra-restrained monochrome dark metal and crisp graduated ticks paired with a single surgical glowing Leica Red (#EF4444 / #FF2E2E) 2px center laser pointer and localized red glow. Top bar switches Aperture (f/1.8), Zoom (2.4×), and Exposure (+0.3 EV) alongside an oversized tabular-nums readout. High-DPR Canvas 2D renders edge-feathered precision metallic vernier ticks supporting mouse/touch inertial horizontal drag, mouse-wheel micro-stepping, and magnetic detent snap—intensifying the center laser pointer aura dynamically during motion. Includes 4 pure monochrome pointer dots below (Leica Red, Amber, Ice Cyan, Pure White).",
+  "description_zh": "296×160px 哑光枪灰黑曜石精密仪表卡（24px 圆角），致敬徕卡与专业摄影机 HUD 质感：整体保持极度克制的暗金属灰白刻度，仅于正中央点亮一束手术刀级高饱和徕卡正红（#EF4444 / #FF2E2E）2px 激光准星指针与克制红光晕。顶部支持 Aperture（f/1.8）/ Zoom（2.4×）/ Exposure（+0.3 EV）三模式切换与大号等宽实时读数；下方高 DPR Canvas 2D 绘制左右自然羽化的长短金属游标刻度，支持鼠标/触摸惯性拖拽滑行、滚轮微调与主刻度微吸附，滑动瞬间红色准星辉光实时增强；底部配 4 颗纯单色指针圆点。",
+  "tags": [
+    "ruler",
+    "slider",
+    "camera",
+    "leica",
+    "hud",
+    "precision",
+    "刻度尺",
+    "游标",
+    "相机",
+    "硬件",
+    "obsidian"
+  ],
+  "params": [
+    {
+      "name": "mode",
+      "label": "Optical parameter",
+      "label_en": "Optical parameter",
+      "label_zh": "参数模式",
+      "type": "select",
+      "options": [
+        "aperture",
+        "zoom",
+        "exposure"
+      ],
+      "default": "aperture"
+    },
+    {
+      "name": "hue",
+      "label": "Reticle color",
+      "label_en": "Reticle color",
+      "label_zh": "指针纯色",
+      "type": "select",
+      "options": [
+        "crimson",
+        "amber",
+        "cyan",
+        "white"
+      ],
+      "default": "crimson"
+    }
+  ],
+  "prompt": "Integrate the <pg-leica-precision-optical-ruler> Web Component from Peng Let for a 296x160px matte gunmetal-obsidian precision optical vernier ruler inspired by Leica camera HUDs. Uses strictly neutral dark metal and sharp metallic ticks contrasted against a single surgical glowing 2px center laser reticle (default Leica Red #EF4444/#FF2E2E, optional Amber, Ice Cyan, Pure White). Top bar switches Aperture (f/1.2–f/16, default f/1.8), Zoom (0.5×–10.0×, default 2.4×), and Exposure (-3.0 to +3.0 EV, default +0.3 EV) with a crisp tabular-nums readout. High-DPR Canvas 2D (DPR >= 2) renders edge-feathered graduated ticks with inertial coasting drag, mouse-wheel micro-stepping, magnetic detent snap, and motion-reactive reticle glow. Configure mode and hue attributes, and listen for pg-ruler-change events.",
+  "prompt_sections": {
+    "en": {
+      "goal": "Distill the precision of a Leica camera lens ring and cinema HUD into a monochrome dark-metal optical vernier ruler accented solely by a surgical glowing center laser needle.",
+      "layout": "312x206px stage floating a 296x160px 24px-radius matte gunmetal-obsidian instrument card (1px top metallic bevel, localized center reticle cast glow): top row holds Aperture/Zoom/Exposure pills and an oversized tabular-nums readout; lower recessed track embeds a 268x64px high-DPR Canvas graduated vernier ruler with edge feathering and a fixed 2px glowing center reticle; 4 pure monochrome dots sit below.",
+      "states": "Defaults to Aperture at f/1.8 with Leica Red (#EF4444/#FF2E2E) reticle; switching modes remembers each mode's independent position (Zoom 2.4×, Exposure +0.3 EV); dragging or wheel-scrolling scrubs continuously with live readout updates and intensified center pointer bloom; releasing coasts with friction before gently snapping onto the nearest precision tick.",
+      "motion": "60fps high-DPR Canvas (Math.max(devicePixelRatio, 2)) runs exponential coasting friction (exp(-6.8*dt)) followed by damped harmonic detent snap (k=240, c=22); reticle glow intensity interpolates smoothly with active drag/velocity; honors prefers-reduced-motion."
+    },
+    "zh": {
+      "goal": "将徕卡镜头光圈环与专业摄影机 HUD 的精密机械手感凝练为单色暗金属游标刻度尺，仅凭正中央一束手术刀级徕卡正红激光指针点亮视觉焦点。",
+      "layout": "312×206px 舞台悬浮 296×160px、24px 圆角哑光枪灰黑曜石仪表卡（1px 顶边微金属倒角与中央局部红光底影）：顶部左侧为 Aperture / Zoom / Exposure 三模式胶囊、右侧为大号等宽读数；下方 268×64px 高 DPR Canvas 精密刻度轨带左右羽化渐隐与居中 2px 发光激光指针；底部配 4 颗纯单色指针圆点。",
+      "states": "默认徕卡正红（#EF4444/#FF2E2E）Aperture 模式 f/1.8，切至 Zoom（2.4×）与 Exposure（+0.3 EV）独立记忆刻度位置；支持鼠标/触屏惯性横拖、滚轮微调与键盘微步，滑动瞬间红色准星辉光实时增强，松手后自然惯性减速并轻柔吸附至精密刻度。",
+      "motion": "高 DPR Canvas（Math.max(devicePixelRatio, 2)）以 60fps 解算指数摩擦惯性滑行（exp(-6.8*dt)）与主刻度阻尼吸附（k=240, c=22），指针辉光随交互速度平滑联动，完整遵循 prefers-reduced-motion。"
+    }
+  },
+  "use_cases": {
+    "en": [
+      "Pro mobile camera HUD sliders for aperture, optical zoom, shutter speed, and EV exposure compensation",
+      "Audio EQ, studio color grading, and precision scrubbing vernier controls for creative apps",
+      "Ultra-clean monochrome hardware-inspired controls that elevate both light and dark galleries"
+    ],
+    "zh": [
+      "专业相机 App 的光圈（Aperture）、变焦（Zoom）、曝光补偿（EV）精密游标调节尺",
+      "修图调色、视频剪辑与音频控制台的高精度惯性刻度滑尺",
+      "致敬徕卡/博朗单色硬件美学的浅/暗双主题高端精密仪表组件"
+    ]
+  }
+}

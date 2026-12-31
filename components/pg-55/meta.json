@@ -1,0 +1,104 @@
+{
+  "id": "pg-55",
+  "name": "Swipe-to-Action Row",
+  "name_en": "Swipe-to-Action Row",
+  "name_zh": "移动端阻尼左滑操作项",
+  "slug": "swipe-to-action-row",
+  "category": "Buttons",
+  "category_en": "Buttons",
+  "category_zh": "按钮",
+  "categories": [
+    "buttons"
+  ],
+  "platforms": [
+    "app"
+  ],
+  "description": "iOS Mail-inspired damped swipe-to-action list row with 1:1 mouse/touch leftward drag, elastic-scaling Archive & Delete pills, rubber-band spring return, and an inline Undo recovery capsule.",
+  "description_en": "iOS Mail-inspired damped swipe-to-action list row with 1:1 mouse/touch leftward drag, elastic-scaling Archive & Delete pills, rubber-band spring return, and an inline Undo recovery capsule.",
+  "description_zh": "对标 iOS 邮件与待办清单的阻尼左滑操作项：干净利落的陶瓷白 / 暖炭黑消息行支持鼠标与触屏向左跟手拖拽，右侧弹性缩放浮现 2 枚圆润动作键（Archive / Delete 或 Pin / Mute）；拖不到阈值松手自动橡皮筋弹回，触发后原地浮现 Archived · Undo 撤销胶囊，并配 Peek Actions 一键预览。",
+  "tags": [
+    "swipe",
+    "list",
+    "row",
+    "mobile",
+    "ios",
+    "archive",
+    "undo",
+    "gesture"
+  ],
+  "params": [
+    {
+      "name": "state",
+      "label": "Preview state",
+      "label_en": "Preview state",
+      "label_zh": "默认预览态",
+      "type": "select",
+      "options": [
+        "closed",
+        "peeked",
+        "archived"
+      ],
+      "default": "closed"
+    },
+    {
+      "name": "threshold",
+      "label": "Damping threshold (px)",
+      "label_en": "Damping threshold (px)",
+      "label_zh": "阻尼阈值 (px)",
+      "type": "number",
+      "min": 40,
+      "max": 100,
+      "step": 5,
+      "default": 60
+    },
+    {
+      "name": "preset",
+      "label": "Action buttons",
+      "label_en": "Action buttons",
+      "label_zh": "右侧操作按钮预设",
+      "type": "select",
+      "options": [
+        "Archive+Delete",
+        "Pin+Mute"
+      ],
+      "default": "Archive+Delete"
+    },
+    {
+      "name": "reset-row",
+      "label": "Restore row",
+      "label_en": "Restore row",
+      "label_zh": "一键重置条目",
+      "type": "action",
+      "action": "resetRow",
+      "button_en": "Reset row",
+      "button_zh": "重置条目"
+    }
+  ],
+  "prompt": "Integrate the <pg-swipe-to-action-row> Web Component from Penglet for an iOS-style damped swipe-to-action list item with mouse/touch drag, elastic action pill scaling, rubber-band spring return, inline Undo recovery, and a Peek Actions helper. Load component.js as an ES module with zero dependencies. Configure state (closed/peeked/archived), threshold (40-100), and preset (Archive+Delete/Pin+Mute) attributes, call resetRow() to restore, and listen to pg-swipe-state, pg-swipe-action, and pg-swipe-undo events.",
+  "prompt_sections": {
+    "en": {
+      "goal": "Bring native iOS swipe-to-action ergonomics to mobile and desktop web lists with real pointer damping, elastic icon reveal, and non-destructive inline Undo recovery.",
+      "layout": "Borderless stage hosting a 70px rounded ceramic or warm anodized charcoal list row (38px monogram avatar, bold title, single-line subtitle, monospace 2m timestamp) over a recessed right-side tray holding two 56px sculpted action pills (Archive + Delete or Pin + Mute), paired with a lightweight Peek Actions toggle underneath.",
+      "states": "Closed rests flush at 0px; dragging left past the damping threshold (40-100px) snaps into peeked (-132px) as the two action pills scale up smoothly from 0.68 to 1.0; releasing under threshold springs elastically back to closed; tapping an action or full-swiping past 186px collapses the row and reveals a centered Archived · Undo capsule that restores the item cleanly on click.",
+      "motion": "Zero-latency 1:1 Pointer Events drag tracking with automatic CSS-scale compensation and elastic overscroll resistance (0.55× past -132px), 360ms cubic-bezier(0.34, 1.38, 0.64, 1) rubber-band spring snap/return, proportional reveal scaling (0.68 to 1.0) on action pills, 260ms row collapse paired with 280ms cubic-bezier(0.34, 1.42, 0.64, 1) Undo pill pop-in, and full prefers-reduced-motion compliance."
+    },
+    "zh": {
+      "goal": "将 iOS 邮件与待办清单标志性的左滑阻尼交互引入 Web 与移动端列表，兼具 1:1 跟手拖拽、操作图标弹性浮现与无损原位撤销体验。",
+      "layout": "直接悬浮于微点阵展台的 70px 圆角陶瓷白/暖炭黑消息项（38px 字母圆标 + 粗体标题 + 单行副文 + 右侧等宽 2m 时间），底层右侧隐藏两枚 56px 圆角动作胶囊（Archive + Delete 或 Pin + Mute），下方配极轻 Peek Actions 一键预览键。",
+      "states": "closed 态齐平贴合；向左拖过阻尼阈值（40–100px）松手吸附至 peeked 态（-132px），两枚动作键随拉出比例由 0.68 弹性缩放至 1.0；未达阈值松手橡皮筋弹回；点击动作或左滑满程（≥186px）后条目平滑收起并原地浮现 Archived · Undo 撤销胶囊，点击 Undo 丝滑还原。",
+      "motion": "基于 Pointer Events 的 1:1 跟手左滑（自动换算缩放比，超出 -132px 施加 0.55× 弹性阻尼），松手执行 360ms cubic-bezier(0.34, 1.38, 0.64, 1) 橡皮筋吸附或回弹，操作键同步比例缩放，条目折叠 260ms 衔接 Undo 胶囊 280ms cubic-bezier(0.34, 1.42, 0.64, 1) 浮现，完整遵循 prefers-reduced-motion。"
+    }
+  },
+  "use_cases": {
+    "en": [
+      "Mobile web inbox, chat threads, and notification rows with quick swipe-to-archive or delete",
+      "Task managers and reminder lists offering rapid Pin, Mute, or Snooze swipe actions with Undo",
+      "Responsive PWA lists needing native-feeling gesture physics on both touchscreens and trackpads"
+    ],
+    "zh": [
+      "移动端与 PWA 收件箱、通知消息列表的快捷左滑归档与删除交互",
+      "待办清单与日程列表的置顶、静音操作及原位撤销体验",
+      "同时支持触屏手势与桌面鼠标拖拽的高质感列表行组件"
+    ]
+  }
+}

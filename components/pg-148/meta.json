@@ -1,0 +1,87 @@
+{
+  "id": "pg-148",
+  "name": "Tactile Rolling Number Stepper",
+  "name_en": "Tactile Rolling Number Stepper",
+  "name_zh": "琥珀金机械滚轮数字步进器",
+  "slug": "tactile-rolling-number-stepper",
+  "category": "Buttons",
+  "category_en": "Buttons",
+  "category_zh": "按钮",
+  "categories": [
+    "buttons"
+  ],
+  "platforms": [
+    "web",
+    "app"
+  ],
+  "description": "Machined matte obsidian and brushed titanium capsule stepper (220x68px, 999px radius) adhering strictly to pure monochrome optics. Flanks a recessed monospace odometer window (00–12, default 04) framed by a 1px Pure Amber Gold (#F59E0B / #FBBF24) optical bezel and bottom glow pool with concave tactile − / + round buttons. Stepping triggers independent per-digit vertical mechanical drum rolls with elastic overshoot alongside subtle directional capsule jelly-stretch. Supports accelerating press-and-hold stepping, direct horizontal pointer scrubbing on the center readout, and boundary collision feedback (instant pure Leica Red bezel flash + damped spring shake at 00 / 12). Paired below with 1× / 4× / 10× quick presets and 4 pure monochrome light dots (Amber, Emerald, Cobalt, Crimson).",
+  "description_en": "Machined matte obsidian and brushed titanium capsule stepper (220x68px, 999px radius) adhering strictly to pure monochrome optics. Flanks a recessed monospace odometer window (00–12, default 04) framed by a 1px Pure Amber Gold (#F59E0B / #FBBF24) optical bezel and bottom glow pool with concave tactile − / + round buttons. Stepping triggers independent per-digit vertical mechanical drum rolls with elastic overshoot alongside subtle directional capsule jelly-stretch. Supports accelerating press-and-hold stepping, direct horizontal pointer scrubbing on the center readout, and boundary collision feedback (instant pure Leica Red bezel flash + damped spring shake at 00 / 12). Paired below with 1× / 4× / 10× quick presets and 4 pure monochrome light dots (Amber, Emerald, Cobalt, Crimson).",
+  "description_zh": "220×68px 哑光黑曜石拉丝钛金属胶囊步进器（全圆角），严守纯单色光学工艺：两端为内凹质感 − / + 圆形触控键，正中镶嵌带 1px 纯琥珀熔金（#F59E0B / #FBBF24）光学内框与底部柔光池的等宽数字视窗（默认 04，范围 00–12）。操作时十位与个位独立执行机械里程表纵向弹性滚数，同时胶囊朝点击方向呈现丝滑果冻阻尼位移拉伸；支持长按平滑加速连增、按住中央数字视窗左右直接拖拽调数，触达 00 或 12 边界时视窗边缘瞬间闪现纯徕卡红并触发弹簧震动；下方配 1× / 4× / 10× 极简快捷数与 4 颗纯单色光源微点（Amber / Emerald / Cobalt / Crimson）。",
+  "tags": [
+    "stepper",
+    "counter",
+    "number",
+    "odometer",
+    "rolling",
+    "tactile",
+    "amber",
+    "步进器",
+    "计数器",
+    "按钮",
+    "obsidian"
+  ],
+  "params": [
+    {
+      "name": "value",
+      "label": "Current value",
+      "label_en": "Current value",
+      "label_zh": "当前数值",
+      "type": "number",
+      "min": 0,
+      "max": 12,
+      "step": 1,
+      "default": 4
+    },
+    {
+      "name": "hue",
+      "label": "Optical light color",
+      "label_en": "Optical light color",
+      "label_zh": "单色光源",
+      "type": "select",
+      "options": [
+        "amber",
+        "emerald",
+        "cobalt",
+        "crimson"
+      ],
+      "default": "amber"
+    }
+  ],
+  "prompt": "Integrate the <pg-tactile-rolling-number-stepper> Web Component from Peng Let for a 220x68px brushed titanium-obsidian capsule stepper (999px radius) lit strictly in pure monochrome Amber Gold (#F59E0B/#FBBF24, optional Emerald, Cobalt, Crimson). Concave − and + circular buttons flank a central 1px-bezel optical readout window (00–12, default 04) with independent per-digit vertical odometer roll animations, directional jelly-physics capsule nudge, accelerating press-and-hold stepping, direct horizontal drag-to-scrub on the readout window, and pure Leica Red border flash + spring shake when hitting 00 or 12 limits. Includes 1× / 4× / 10× quick preset buttons and 4 pure monochrome dots underneath. Configure value and hue attributes, and listen for pg-stepper-change and pg-stepper-limit events.",
+  "prompt_sections": {
+    "en": {
+      "goal": "Elevate a universal quantity stepper into a machined dark titanium hardware instrument with independent odometer drum rolls, press-and-hold acceleration, direct readout dragging, and unmistakable boundary collisions.",
+      "layout": "296x188px stage floating a 220x68px pill-radius brushed titanium-obsidian capsule (concave 48px − / + end caps flanking a 78x46px 1px-monochrome optical readout window with recessed drum vignette and bottom glow pool), paired below with a compact split dock housing 1× / 4× / 10× presets and 4 pure monochrome dots.",
+      "states": "Defaults to 04 in Pure Amber Gold (#F59E0B/#FBBF24) across 00–12; incrementing/decrementing rolls only changed digits vertically while stretching the capsule subtly toward the action; holding −/+ accelerates stepping smoothly; dragging the central readout left/right scrubs values with elastic follow; pushing past 00 or 12 flashes pure Leica Red (#EF4444) with a damped spring shake.",
+      "motion": "260ms cubic-bezier(0.24, 1.32, 0.36, 1) per-digit vertical drum roll, 300ms damped directional capsule jelly-nudge, progressive 160ms->75ms press-and-hold cadence, 340ms boundary collision shake with Leica Red optical flare, and full prefers-reduced-motion compliance."
+    },
+    "zh": {
+      "goal": "将高频数量步进器打造成拉丝暗钛精密机械旋钮胶囊，融合独立数位里程表滚数、果冻物理阻尼拉伸、长按加速、视窗直接拖拽与徕卡红边界碰撞反馈。",
+      "layout": "296×188px 舞台居中悬浮 220×68px 全圆角拉丝钛黑曜石胶囊（左右 48px 内凹 − / + 触控键，正中 78×46px 带 1px 单色光学内框与滚筒暗角景深的数字视窗），下方衔接紧凑双段控制栏（左侧 1× / 4× / 10× 快捷数，右侧 4 颗纯单色切换点）。",
+      "states": "默认纯琥珀熔金（#F59E0B/#FBBF24）显示 04（范围 00–12）；增减时仅变化数位执行纵向弹性滚数并带动机身微拉伸；长按按键平滑加速连增；按住中央数字视窗左右拖动可直接改数；触及 00 或 12 继续操作时视窗边缘闪现纯徕卡红（#EF4444）并轻微弹簧震动。",
+      "motion": "数位滚筒 260ms cubic-bezier(0.24, 1.32, 0.36, 1) 过冲弹入，机身 300ms 阻尼果冻位移回弹，长按由 160ms 渐进加速至 75ms，边界碰撞执行 340ms 弹簧震动与纯红闪光，完整适配 prefers-reduced-motion。"
+    }
+  },
+  "use_cases": {
+    "en": [
+      "E-commerce cart quantity selectors, seat counters, and reservation party-size steppers",
+      "AI generation batch count, audio gain, and precision numeric controls in creative tools",
+      "Tactile monochrome hardware-inspired steppers built to stand out on light or dark UIs"
+    ],
+    "zh": [
+      "电商加购数量、票务张数、房间与同行人数等高频数值步进场景",
+      "AI 生成批次数量、并发数或音频增益等精密数值微调控件",
+      "兼顾实体机械手感与纯单色光学美学、在浅/暗双主题均极具焦点的旗舰步进器"
+    ]
+  }
+}

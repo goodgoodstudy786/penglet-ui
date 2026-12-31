@@ -1,0 +1,101 @@
+{
+  "id": "pg-94",
+  "name": "Luminous Warm Reaction Bar",
+  "name_en": "Luminous Warm Reaction Bar",
+  "name_zh": "浮光火星点赞收藏条",
+  "slug": "luminous-warm-reaction-bar",
+  "category": "Buttons",
+  "category_en": "Buttons",
+  "category_zh": "按钮",
+  "categories": [
+    "buttons"
+  ],
+  "platforms": [
+    "web",
+    "app"
+  ],
+  "description": "Obsidian 296x168px optical base with full-bleed DPR Canvas ember particle field suspending a 56px dark glass reaction capsule in Terracotta Sunset (#FD6D20 / #FB923C): tapping Heart compresses 0ms scale(0.8) into a 90ms overshoot bounce, erupts 14 fine warm-gold embers drifting with gravity over 380ms, and rolls the tabular count (248) mechanically; Bookmark folds with a champagne-gold halo; Share springs over 240ms into 'Copied ✓' for 1.6s with crisp Web Audio glass chimes.",
+  "description_en": "Obsidian 296x168px optical base with full-bleed DPR Canvas ember particle field suspending a 56px dark glass reaction capsule in Terracotta Sunset (#FD6D20 / #FB923C): tapping Heart compresses 0ms scale(0.8) into a 90ms overshoot bounce, erupts 14 fine warm-gold embers drifting with gravity over 380ms, and rolls the tabular count (248) mechanically; Bookmark folds with a champagne-gold halo; Share springs over 240ms into 'Copied ✓' for 1.6s with crisp Web Audio glass chimes.",
+  "description_zh": "296×168px 深黑曜石光学底座全幅覆盖高清 Canvas 暖金火星粒子画布，中央悬浮 56px 陶土日落橙（#FD6D20 / #FB923C）通透暗黑玻璃互动胶囊：点赞键默认点亮展现暖橙光核与底部溢光，点击 0ms 微压 scale(0.8) 后 90ms 弹簧弹起、迸发 14 颗暖金火星伴重力飘散（380ms）并驱动数字（248）垂直机械滚轮跳动；收藏键弹性折落点亮香槟金光晕；分享键 240ms 弹簧形变为暖金 Copied ✓ 胶囊并于 1.6 秒后自动还原。",
+  "tags": [
+    "reaction",
+    "like",
+    "bookmark",
+    "share",
+    "particles",
+    "embers",
+    "sunset",
+    "amber",
+    "optical",
+    "glass",
+    "canvas",
+    "audio"
+  ],
+  "params": [
+    {
+      "name": "liked",
+      "label": "Liked state",
+      "label_en": "Liked state",
+      "label_zh": "点赞激活态",
+      "type": "boolean",
+      "default": true
+    },
+    {
+      "name": "bookmarked",
+      "label": "Bookmarked",
+      "label_en": "Bookmarked",
+      "label_zh": "收藏激活态",
+      "type": "boolean",
+      "default": false
+    },
+    {
+      "name": "hue",
+      "label": "Warm hue",
+      "label_en": "Warm hue",
+      "label_zh": "暖光学色盘",
+      "type": "select",
+      "options": [
+        "sunset",
+        "amber",
+        "champagne",
+        "copper"
+      ],
+      "default": "sunset"
+    },
+    {
+      "name": "sound",
+      "label": "Glass micro-audio",
+      "label_en": "Glass micro-audio",
+      "label_zh": "玻璃点击微音",
+      "type": "boolean",
+      "default": false
+    }
+  ],
+  "prompt": "Integrate the <pg-luminous-warm-reaction-bar> Web Component from Penglet for a 296x168px obsidian optical base backed by a DPR Canvas warm-gold ember particle field suspending a 56px translucent dark glass reaction capsule in Terracotta Sunset (#FD6D20 / #FB923C). Features a pre-lit Heart button with 0ms scale(0.8) compression, 90ms spring overshoot, 14 gravity-decelerated sunset embers bursting over 380ms, and directional vertical odometer rolling (248); a Bookmark button with elastic champagne-gold glow; and a Share button morphing over 240ms into 'Copied ✓' for 1.6s with muted-by-default Web Audio glass chimes. Configure liked (default true), bookmarked, hue (sunset/amber/champagne/copper), and sound, and listen to pg-reaction-change events.",
+  "prompt_sections": {
+    "en": {
+      "goal": "Elevate social like, bookmark, and share actions into a sculptural warm-optical glass bar where tapping Heart releases fine sunset embers and rolls mechanical odometer digits effortlessly.",
+      "layout": "296x168px deep obsidian optical base (#06060A, 24px radius, 1px directional specular rim) with dual DPR Canvases and top-right 24px mute toggle; center floats a 56px tall dark frosted glass capsule housing three generously spaced controls separated by hairline vertical dividers: Heart + tabular odometer count (248), Bookmark icon button, and Share morphing button.",
+      "states": "Defaults to liked=true (248 glowing in Terracotta Sunset #FD6D20 / #FB923C), bookmarked=false, and sound muted; toggling Heart animates the glowing core and rolls the counter up/down; toggling Bookmark lights a warm champagne-gold halo; clicking Share smoothly expands into a warm-gold 'Copied ✓' pill and restores after 1600ms; rapid clicks stack ember particles cleanly.",
+      "motion": "0ms scale(0.8) press compression -> 90ms cubic-bezier(0.34, 1.56, 0.64, 1) overshoot pop on Heart; 60fps requestAnimationFrame simulates 14 radial sunset/gold embers with air drag and gravity over 380ms; vertical digit wheel rolls over 200ms cubic-bezier(0.22, 1.2, 0.36, 1); Share morphs width over 240ms spring; optional Web Audio emits distinct 70-180ms glass clicks per action; honors prefers-reduced-motion cleanly."
+    },
+    "zh": {
+      "goal": "将点赞、收藏、分享互动升级为陶土日落橙浮光玻璃胶囊条：轻点心形绽放暖橙光核并迸发暖金火星伴重力飘散，数字做方向性机械滚轮翻动。",
+      "layout": "296×168px 深黑曜石光学底座（#06060A、24px radius、1px 方向捕光描边），双层高 DPR Canvas 夹层与右上角 24px 静音微键；中央悬浮 56px 高雕塑感通透暗黑玻璃长胶囊，内含三组清晰留白按键：心形点赞 + 等宽滚轮数字（248）、书签收藏键与分享形变键，以微细垂直分割线分隔。",
+      "states": "默认停驻已点赞态（liked=true、248、陶土日落橙 #FD6D20 / #FB923C、默认静音）；点击心形切换发光光核并触发火星微爆与数字加减滚跳；点击书签弹性折落点亮香槟金光晕；点击分享展开为暖金 Copied ✓ 胶囊并在 1600ms 后自动还原；支持高频连点粒子流畅叠加。",
+      "motion": "心形按下 0ms 微压 scale(0.8) 并在 90ms 以 cubic-bezier(0.34, 1.56, 0.64, 1) 过冲弹起；60fps requestAnimationFrame 驱动 14 颗暖金火星伴空气阻尼与重力 380ms 轻盈飘散；等宽数字沿 200ms 垂直机械滚轮翻动；分享键 240ms 弹簧形变；开启音效后触发差异化清脆 Web Audio 玻璃微音；prefers-reduced-motion 下关闭粒子与抖动。"
+    }
+  },
+  "use_cases": {
+    "en": [
+      "Article, portfolio shot, and design-showcase floating reaction bars with tactile feedback",
+      "Community feed and creator studio engagement capsules pairing likes, bookmarks, and quick share",
+      "Dark-mode product cards requiring warm ember micro-particles and rolling counters"
+    ],
+    "zh": [
+      "文章详情页、设计作品集与内容社区悬浮点赞收藏分享互动条",
+      "创作者工作台与媒体卡片的高质感高频交互反馈胶囊",
+      "兼具火星粒子微爆、机械滚轮数字与一键复制反馈的暗黑玻璃互动控件"
+    ]
+  }
+}

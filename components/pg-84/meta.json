@@ -1,0 +1,104 @@
+{
+  "id": "pg-84",
+  "name": "Luminous Liquid CTA Button",
+  "name_en": "Luminous Liquid CTA Button",
+  "name_zh": "浮光追光微爆主按钮",
+  "slug": "luminous-liquid-cta-button",
+  "category": "Buttons",
+  "category_en": "Buttons",
+  "category_zh": "按钮",
+  "categories": [
+    "buttons"
+  ],
+  "platforms": [
+    "web"
+  ],
+  "description": "Obsidian 292x168px optical base suspending a 54px sculptural dark glass CTA pill backed by dual DPR HTML5 Canvases: hover tracks a real-time specular spotlight and orbiting luminous rim comet, clicking runs 0ms scale(0.96) press compression into a 750ms photon-ring loading state, and completion bursts 16 glowing 4-point starburst particles over 380ms into Saved confirmation with optional Web Audio glass resonance.",
+  "description_en": "Obsidian 292x168px optical base suspending a 54px sculptural dark glass CTA pill backed by dual DPR HTML5 Canvases: hover tracks a real-time specular spotlight and orbiting luminous rim comet, clicking runs 0ms scale(0.96) press compression into a 750ms photon-ring loading state, and completion bursts 16 glowing 4-point starburst particles over 380ms into Saved confirmation with optional Web Audio glass resonance.",
+  "description_zh": "292×168px 深黑曜石光学底座与中央 54px 雕塑感暗黑玻璃主按钮胶囊（默认 Save Preset）：悬停时表面与描边实时追踪指针镜面追光斑（Specular Spotlight）并伴细腻流光沿胶囊外缘流转；按下 0ms 微压 scale(0.96) 后进入 750ms 光子环加载态（Saving...）；完成瞬间由高清 Canvas 360° 迸发 16 颗星芒粒子（380ms 轻盈淡出）与柔和发光 Saved ✓ 确认态，伴默认静音的 Web Audio 玻璃共鸣音并于 1.8 秒后优雅还原。",
+  "tags": [
+    "button",
+    "cta",
+    "spotlight",
+    "particles",
+    "starburst",
+    "loading",
+    "optical",
+    "glass",
+    "canvas",
+    "audio",
+    "micro"
+  ],
+  "params": [
+    {
+      "name": "state",
+      "label": "Button state",
+      "label_en": "Button state",
+      "label_zh": "当前状态",
+      "type": "select",
+      "options": [
+        "idle",
+        "loading",
+        "done"
+      ],
+      "default": "idle"
+    },
+    {
+      "name": "hue",
+      "label": "Optical hue",
+      "label_en": "Optical hue",
+      "label_zh": "浮光色相",
+      "type": "select",
+      "options": [
+        "amber",
+        "rose",
+        "cyan",
+        "violet"
+      ],
+      "default": "amber"
+    },
+    {
+      "name": "particles",
+      "label": "Starburst particles",
+      "label_en": "Starburst particles",
+      "label_zh": "粒子微爆开关",
+      "type": "boolean",
+      "default": true
+    },
+    {
+      "name": "sound",
+      "label": "Glass resonance",
+      "label_en": "Glass resonance",
+      "label_zh": "完成共鸣音效",
+      "type": "boolean",
+      "default": false
+    }
+  ],
+  "prompt": "Integrate the <pg-luminous-liquid-cta-button> Web Component from Penglet for a 292x168px obsidian optical base suspending a 54px sculptural dark glass CTA pill with real-time hover specular spotlight, DPR Canvas orbital luminous border stream, 0ms scale(0.96) press compression, 750ms photon-ring loading state, 16 glowing starburst particles bursting over 380ms on Saved completion, 1.8s graceful auto-reset, and muted-by-default Web Audio glass resonance. Load component.js as an ES module with zero dependencies. Configure state (idle/loading/done), hue (amber/rose/cyan/violet), particles, and sound, and listen to pg-cta-state-change events.",
+  "prompt_sections": {
+    "en": {
+      "goal": "Transform a primary submit CTA into a sculptural optical glass trigger that tracks pointer light on hover, converges energy into a glowing photon ring while loading, and rewards completion with a crisp starburst particle bloom.",
+      "layout": "292x168px deep obsidian optical base (#06060A, 24px radius, 1px directional catch-light rim) with a top-right mute/unmute micro-button and dual DPR HTML5 Canvases sandwiching a centered 186x54px frosted dark glass pill (Save Preset + minimalist sparkle glyph, pointer-tracked specular surface & border spotlight, and grounded bottom glow).",
+      "states": "Defaults to idle (Save Preset) in warm amber with sound muted; hovering illuminates a pointer-following specular spotlight and brighter orbital rim comet; clicking enters loading (Saving... + spinning photon ring) for 750ms, then transitions to done (Saved + animated checkmark + 16 starburst particles) before gracefully resetting to idle after 1.8s; rapid clicks cleanly reset and re-run without overlap.",
+      "motion": "0ms scale(0.96) physical press compression on pointerdown; 60fps requestAnimationFrame drives the lighter-composited orbital rim comet (0.14->0.34->0.92 rev/s across idle/hover/loading), 750ms loading arc, 380ms drag-decelerated 360-degree burst of 16 4-point starburst particles + expanding shockwave ring, and a 340ms dual-harmonic Web Audio glass resonance when unmuted; prefers-reduced-motion disables particle burst and orbit cleanly."
+    },
+    "zh": {
+      "goal": "将核心提交主按钮升级为具备镜面追光、流光描边与完成星芒微爆的暗黑光学玻璃按钮，实现按下蓄力、光环加载与微爆确认的完整物理节拍。",
+      "layout": "292×168px 深黑曜石光学底座（#06060A、24px radius、1px 方向高光描边），右上角设显性静音微按钮，双层高 DPR Canvas 夹层中央悬浮 186×54px 暗黑磨砂玻璃主按钮（Save Preset + 极简星芒图标、随指针移动的镜面追光斑与底部环境倒影）。",
+      "states": "默认停驻 idle 态（Save Preset，暖阳橙光色，默认静音）；悬停实时生成指针镜面追光斑并提亮外缘流光；点击进入 750ms loading 态（Saving... + 旋转光子环），完成即刻切入 done 态（Saved ✓ + 16 颗星芒粒子微爆）并于 1.8 秒后优雅复位；支持连续快速点击即时重置无穿帮。",
+      "motion": "按下瞬间 0ms 物理微压 scale(0.96)；60fps requestAnimationFrame 驱动胶囊外缘流光彗星（静息/悬停/加载转速 0.14→0.34→0.92 圈/秒）、750ms 光子加载环与完成瞬间的 380ms 16 颗四角星芒粒子阻尼扩散及光波纹，开启音效后同步触发 340ms 双谐波 Web Audio 玻璃共鸣音；prefers-reduced-motion 下保持静默态。"
+    }
+  },
+  "use_cases": {
+    "en": [
+      "Primary save, publish, deploy, and checkout CTA buttons in dark-mode SaaS and AI apps",
+      "Hero interactive showcase triggers demonstrating pointer specular tracking and Canvas micro-particles",
+      "Design-system confirmation buttons with built-in loading and success choreography"
+    ],
+    "zh": [
+      "暗黑风格 SaaS、AI 应用与创意工具中的保存、发布、部署核心主按钮",
+      "官网首屏高质感交互演示按钮，呈现追光镜面与星芒粒子微爆反馈",
+      "内置完整加载态与成功确认态动效编排的设计系统主操作按钮"
+    ]
+  }
+}

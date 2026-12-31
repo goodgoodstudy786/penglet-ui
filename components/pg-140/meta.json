@@ -1,0 +1,94 @@
+{
+  "id": "pg-140",
+  "name": "Neon Waveform Audio Pill",
+  "name_en": "Neon Waveform Audio Pill",
+  "name_zh": "霓虹波形空间音频胶囊",
+  "slug": "neon-waveform-audio-pill",
+  "category": "AI & Voice",
+  "category_en": "AI & Voice",
+  "category_zh": "AI 语音",
+  "categories": [
+    "ai"
+  ],
+  "platforms": [
+    "web",
+    "app"
+  ],
+  "description": "Obsidian luminous glass spatial audio capsule (296x142px, 26px radius) pairing a 76px holographic aurora cover square (with rotating optical sheen while playing and a centered tactile Play/Pause orb) with a right-hand Aurora Synth · AI title, real-time tabular timestamp (01:18 / 03:20), and a 28-bar high-DPR Canvas 2D glowing audio spectrum. Played bars radiate a vivid neon gradient bloom (default Neon Pulse violet-to-rose #8B5CF6 → #EC4899) while unplayed bars remain translucent dark glass; clicking or dragging horizontally across the bars scrubs playback progress in real time while playing bars dance fluidly to the beat. Includes Neon Pulse, Emerald Drift, and Solar Synth theme capsules below.",
+  "description_en": "Obsidian luminous glass spatial audio capsule (296x142px, 26px radius) pairing a 76px holographic aurora cover square (with rotating optical sheen while playing and a centered tactile Play/Pause orb) with a right-hand Aurora Synth · AI title, real-time tabular timestamp (01:18 / 03:20), and a 28-bar high-DPR Canvas 2D glowing audio spectrum. Played bars radiate a vivid neon gradient bloom (default Neon Pulse violet-to-rose #8B5CF6 → #EC4899) while unplayed bars remain translucent dark glass; clicking or dragging horizontally across the bars scrubs playback progress in real time while playing bars dance fluidly to the beat. Includes Neon Pulse, Emerald Drift, and Solar Synth theme capsules below.",
+  "description_zh": "296×142px 暗曜石浮光玻璃空间音频播放器（26px 圆角）：左侧为带高饱和全息极光渐变的圆角方形封面（播放时泛起细腻流光旋转）与悬浮播放/暂停键；右侧顶部排布 Aurora Synth · AI 标题与实时等宽时间（01:18 / 03:20），下方由高 DPR Canvas 2D 绘制 28 根发光音频频谱柱——已播放部分绽放高饱和霓虹渐变辉光（默认 Neon Pulse 紫玫渐变），未播放部分呈半透暗玻璃；支持直接点击或水平拖拽频谱柱实时调整进度，播放态频谱柱随节奏柔顺律动，底部配 3 套声光主题切换胶囊。",
+  "tags": [
+    "audio",
+    "voice",
+    "ai",
+    "ai-voice",
+    "waveform",
+    "neon",
+    "player",
+    "音频",
+    "波形",
+    "浮光",
+    "obsidian"
+  ],
+  "params": [
+    {
+      "name": "playing",
+      "label": "Playing",
+      "label_en": "Playing",
+      "label_zh": "播放状态",
+      "type": "boolean",
+      "default": true
+    },
+    {
+      "name": "theme",
+      "label": "Audio light theme",
+      "label_en": "Audio light theme",
+      "label_zh": "声光主题",
+      "type": "select",
+      "options": [
+        "neon",
+        "emerald",
+        "solar"
+      ],
+      "default": "neon"
+    },
+    {
+      "name": "progress",
+      "label": "Playback progress (%)",
+      "label_en": "Playback progress (%)",
+      "label_zh": "播放进度",
+      "type": "number",
+      "min": 0,
+      "max": 100,
+      "step": 1,
+      "default": 39
+    }
+  ],
+  "prompt": "Integrate the <pg-neon-waveform-audio-pill> Web Component from Peng Let for a 296x142px dark obsidian glass spatial audio player with a 28-bar high-DPR Canvas 2D glowing waveform. Left features a 76x76px holographic aurora cover that smoothly rotates an optical sheen during playback beneath a floating Play/Pause button; right displays Aurora Synth · AI, live tabular-nums time (01:18 / 03:20), and 28 scrubbable bars (vivid neon gradient bloom for played bars, translucent dark glass for unplayed bars, white-hot playhead flare). Supports direct pointer click and horizontal drag scrubbing plus 3 audio-light themes (neon, emerald, solar). Configure playing (true/false), theme, and progress (0–100), and listen for pg-audio-change events.",
+  "prompt_sections": {
+    "en": {
+      "goal": "Craft a cross-platform AI audio & synth playback capsule uniting obsidian glass optics, a spinning holographic aurora cover, and a tactile 28-bar scrubbable neon waveform.",
+      "layout": "312x196px stage floating a 296x142px 26px-radius obsidian glass card (corner subsurface bleed, 1px specular border, ambient floor shadow): 76px holographic cover + floating Play/Pause button on left, title + live 01:18 / 03:20 timestamp + 180x56px 28-bar high-DPR Canvas spectrum on right, and 3 theme capsules beneath.",
+      "states": "Defaults to Neon Pulse (violet #8B5CF6 → rose #EC4899) playing at 39% (01:18 / 03:20); clicking the cover toggles play/pause smoothly; clicking or horizontally dragging the 28-bar spectrum scrubs progress 0%–100% with real-time timestamp and parameter sync; bottom capsules swap Neon Pulse, Emerald Drift, and Solar Synth.",
+      "motion": "60fps high-DPR Canvas (Math.max(devicePixelRatio, 2)) drives harmonic bar modulation and smooth playhead glow; holographic cover rotates continuously when playing and rests smoothly on pause; honors prefers-reduced-motion."
+    },
+    "zh": {
+      "goal": "打造跨 Web 与移动端通用的 AI 空间音频胶囊，将暗曜石浮光玻璃、流光旋转全息封面与可跟手拖拽的 28 根霓虹频谱柱融为一体。",
+      "layout": "312×196px 舞台悬浮 296×142px、26px 圆角暗曜石玻璃卡（边角次表面透光、1px 镜面边框与底部霓虹投影）：左侧 76×76px 全息极光封面与悬浮播放/暂停键，右侧 Aurora Synth · AI 标题、01:18 / 03:20 等宽时间与 180×56px 高 DPR Canvas 28 柱频谱，底部配 3 套声光主题胶囊。",
+      "states": "默认 Neon Pulse（紫玫渐变 #8B5CF6 → #EC4899）播放态 39%（01:18 / 03:20）；点击封面键无缝切换播放/暂停；点击或水平拖拽 28 根频谱柱实时调整进度并同步时间戳与右侧控件面板；底部支持一键切换 Neon Pulse / Emerald Drift / Solar Synth。",
+      "motion": "60fps 高 DPR Canvas（Math.max(devicePixelRatio, 2)）驱动多谐波频谱柔顺律动与炽白播放头辉光，全息封面在播放态细腻流转、暂停时平滑静止，完整遵循 prefers-reduced-motion。"
+    }
+  },
+  "use_cases": {
+    "en": [
+      "AI music generation previews, spatial audio snippets, and voice synthesis playback cards",
+      "Podcast, ambient soundscape, and creator audio widgets requiring instant scrubbable waveform feedback",
+      "High-contrast obsidian glass audio controls designed to shine on both light and dark interfaces"
+    ],
+    "zh": [
+      "AI 音乐生成结果预览、空间音频片段与语音合成结果播放胶囊",
+      "播客、白噪音与创作者主页的轻量级可拖拽声波进度条播放器",
+      "在浅色与暗色画廊中均具高辨识度的黑曜石霓虹声光播放器组件"
+    ]
+  }
+}

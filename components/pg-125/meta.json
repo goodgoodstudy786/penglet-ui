@@ -1,0 +1,92 @@
+{
+  "id": "pg-125",
+  "name": "Tactile Keycap Shortcut Recorder",
+  "name_en": "Tactile Keycap Shortcut Recorder",
+  "name_zh": "3D 实体机械键帽快捷键录入器",
+  "slug": "tactile-keycap-shortcut-recorder",
+  "category": "Toggles",
+  "category_en": "Toggles",
+  "category_zh": "开关滑块",
+  "categories": [
+    "controls"
+  ],
+  "platforms": [
+    "web"
+  ],
+  "description": "PBT double-shot mechanical keyboard shortcut recorder featuring sculpted 3D keycaps with concave finger dishes, 5px extruded 3D skirts, and real 4px travel depression. Modifier keycaps sport high-saturation electric indigo (#4F46E5) or amber gold (#F59E0B) contrast against creamy ivory or warm-charcoal alpha caps (default ⌘ + K). Supports live keyboard capture (Ctrl/Alt/Shift/Cmd + any key) with emerald Saved feedback, tactile direct mouse clicking on individual keycaps, and quick preset pills (⌘ K, ⌘ ⇧ P, ⌥ Space) plus Reset.",
+  "description_en": "PBT double-shot mechanical keyboard shortcut recorder featuring sculpted 3D keycaps with concave finger dishes, 5px extruded 3D skirts, and real 4px travel depression. Modifier keycaps sport high-saturation electric indigo (#4F46E5) or amber gold (#F59E0B) contrast against creamy ivory or warm-charcoal alpha caps (default ⌘ + K). Supports live keyboard capture (Ctrl/Alt/Shift/Cmd + any key) with emerald Saved feedback, tactile direct mouse clicking on individual keycaps, and quick preset pills (⌘ K, ⌘ ⇧ P, ⌥ Space) plus Reset.",
+  "description_zh": "PBT 双色注塑机械键盘质感的 3D 实体键帽快捷键录入器：每枚键帽均带微内凹键面高光、清晰字符与 5px 立体键身厚度，修饰键提供电光靛蓝 #4F46E5 与琥珀黄 #F59E0B 高饱和撞色，主键采用温润奶油白/深炭灰（默认 ⌘ + K）。点击 Record 或键帽槽进入呼吸录音态即可真实监听电脑键盘组合键录入并触发 4px 物理下陷回弹与翡翠绿 Saved 提示；支持鼠标直接按压体验键帽回弹，底部提供 ⌘ K / ⌘ ⇧ P / ⌥ Space 三组快捷预设与 Reset 一键切换。",
+  "tags": [
+    "forms",
+    "keyboard",
+    "keycap",
+    "shortcut",
+    "recorder",
+    "3d",
+    "mechanical",
+    "pbt",
+    "tactile"
+  ],
+  "params": [
+    {
+      "name": "accent",
+      "label": "Modifier colorway",
+      "label_en": "Modifier colorway",
+      "label_zh": "修饰键撞色",
+      "type": "select",
+      "options": [
+        "indigo",
+        "amber"
+      ],
+      "default": "indigo"
+    },
+    {
+      "name": "preset",
+      "label": "Shortcut preset",
+      "label_en": "Shortcut preset",
+      "label_zh": "快捷组合预设",
+      "type": "select",
+      "options": [
+        "cmd-k",
+        "cmd-shift-p",
+        "opt-space"
+      ],
+      "default": "cmd-k"
+    },
+    {
+      "name": "recording",
+      "label": "Recording mode",
+      "label_en": "Recording mode",
+      "label_zh": "键盘监听录音态",
+      "type": "boolean",
+      "default": false
+    }
+  ],
+  "prompt": "Integrate the <pg-tactile-keycap-shortcut-recorder> Web Component from Peng Let for a PBT double-shot mechanical keycap shortcut recorder. Displays sculpted 3D keycaps with concave top dishes, 5px extruded skirts, and 4px physical depression travel, pairing electric indigo (#4F46E5) or amber gold (#F59E0B) modifier keys with cream/charcoal alpha keys (default ⌘ + K). Click Record or the recessed well to capture real keyboard combinations with emerald Saved confirmation, click individual caps for tactile bounce, or switch via ⌘ K / ⌘ ⇧ P / ⌥ Space presets and Reset. Configure accent (indigo/amber), preset, and recording, and listen for pg-shortcut-change events.",
+  "prompt_sections": {
+    "en": {
+      "goal": "Elevate standard keybinding inputs into a sculptural PBT mechanical keyboard tray that rewards both real keyboard recording and direct mouse clicking with physical key travel.",
+      "layout": "318px frosted ceramic/charcoal hardware card with a top SHORTCUT header, Emerald Saved badge, and Record pill; a 90px recessed switch-plate well centering 2–3 extruded 3D keycaps; and a compact bottom bar holding ⌘ K, ⌘ ⇧ P, ⌥ Space presets and Reset.",
+      "states": "Idle displays sculpted ⌘ + K caps; clicking Record or the well activates a pulsing coral LED and glowing well ring while capturing real keyboard combos (previewing held modifiers live, Esc cancels); committing a shortcut or clicking a preset rebounds every keycap and surfaces the Emerald Saved pill; clicking any idle cap depresses it 4px.",
+      "motion": "Keycaps depress 4px and rebound over 130ms cubic-bezier(0.22, 1.4, 0.36, 1) with skirt-shadow collapse (5px → 1px); combo updates cascade sequentially at 0ms / 52ms / 104ms beats; Saved pill enters over 240ms cubic-bezier(0.34, 1.45, 0.64, 1) and auto-dismisses at 2000ms; honors prefers-reduced-motion."
+    },
+    "zh": {
+      "goal": "将传统快捷键输入框升华为具有真实 PBT 机械键盘手感的 3D 键帽录制槽，同时兼顾真实键盘监听录入与鼠标直接点按的物理下陷乐趣。",
+      "layout": "318px 陶瓷浅色/暖炭黑硬件卡片：顶部排布 SHORTCUT 标题、翡翠绿 Saved 徽标与 Record 录制按钮；中部 90px 内凹定位板槽悬浮 2–3 枚 5px 立体键身键帽；底部对齐 ⌘ K / ⌘ ⇧ P / ⌥ Space 三组预设与 Reset。",
+      "states": "静止态展示高对比 ⌘ + K 实体键帽；点击 Record 或槽内进入呼吸脉冲录音态并实时监听任意键盘组合（按 Esc 取消），捕获后同步切换键帽并弹出 Saved；未录音时直接点击单枚键帽即可体验 4px 物理按压回弹。",
+      "motion": "键帽按压以 130ms cubic-bezier(0.22, 1.4, 0.36, 1) 执行 4px 下陷与 5px → 1px 立体键身压缩回弹；切换组合键以 0ms / 52ms / 104ms 错峰弹性依次敲下；Saved 提示以 240ms cubic-bezier(0.34, 1.45, 0.64, 1) 轻弹入场并于 2000ms 后淡出；完整适配 prefers-reduced-motion。"
+    }
+  },
+  "use_cases": {
+    "en": [
+      "Command palette hotkey settings, IDE keybinding panels, and desktop-class SaaS preferences",
+      "AI copilot trigger configuration and global capture shortcut pickers",
+      "Interactive onboarding widgets teaching users power-user keyboard shortcuts"
+    ],
+    "zh": [
+      "命令面板快捷键设置、IDE 与专业效率工具按键绑定面板",
+      "AI 副驾驶唤起热键配置与全局截图/录音快捷键录入器",
+      "产品新手引导中可亲自试用按压的高级快捷键教学模块"
+    ]
+  }
+}

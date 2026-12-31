@@ -1,0 +1,90 @@
+{
+  "id": "pg-119",
+  "name": "Tactile Vinyl Turntable",
+  "name_en": "Tactile Vinyl Turntable",
+  "name_zh": "3D 精密黑胶唱盘卡片",
+  "slug": "tactile-vinyl-turntable",
+  "category": "Cards",
+  "category_en": "Cards",
+  "category_zh": "卡片",
+  "categories": [
+    "cards"
+  ],
+  "platforms": [
+    "web",
+    "app"
+  ],
+  "description": "Dieter Rams–inspired Braun minimalist 224x224px brushed-aluminum square turntable deck (anodized titanium in dark mode) rendered in 60fps high-DPR Canvas 2D. Features a glossy obsidian vinyl record etched with concentric micro-grooves, dual diagonal anisotropic specular sheen cones, a minimalist emerald (#10B981) or coral center album label (PENG LET · 33⅓ RPM), machined tonearm gimbal, and a bottom-left hardware Play/Pause switch with emerald status LED. Clicking drops the tonearm with spring physics and accelerates the platter with real inertia; dragging the vinyl directly enables tactile clockwise/counter-clockwise scratching with momentum recovery and optional subtle needle-drop audio.",
+  "description_en": "Dieter Rams–inspired Braun minimalist 224x224px brushed-aluminum square turntable deck (anodized titanium in dark mode) rendered in 60fps high-DPR Canvas 2D. Features a glossy obsidian vinyl record etched with concentric micro-grooves, dual diagonal anisotropic specular sheen cones, a minimalist emerald (#10B981) or coral center album label (PENG LET · 33⅓ RPM), machined tonearm gimbal, and a bottom-left hardware Play/Pause switch with emerald status LED. Clicking drops the tonearm with spring physics and accelerates the platter with real inertia; dragging the vinyl directly enables tactile clockwise/counter-clockwise scratching with momentum recovery and optional subtle needle-drop audio.",
+  "description_zh": "致敬 Dieter Rams 博朗极简工业美学的 224×224px 拉丝暖银铝质方形黑胶唱盘（暗色模式自动切换阳极氧化钛灰机身），以 60fps 高 DPR Canvas 2D 精雕数十圈同心音轨微纹、双道斜向各向异性镜面反光带、高饱和翡翠绿 #10B981（可选珊瑚红/钴蓝）极简专辑圆标（PENG LET · 33⅓ RPM）与右上角拉丝银机械唱臂。点击左下角实体微键或黑胶唱片，唱臂优雅落针、翡翠绿微灯点亮并带真实转动惯性加速至 33⅓ RPM；按住唱片可直接顺/逆时针手动搓盘减速或倒转，松手凭惯性阻尼平滑恢复转速，内置可选轻柔落针与底噪微音效。",
+  "tags": [
+    "cards",
+    "vinyl",
+    "turntable",
+    "braun",
+    "dieter-rams",
+    "scratch",
+    "music",
+    "canvas",
+    "physics",
+    "audio"
+  ],
+  "params": [
+    {
+      "name": "playing",
+      "label": "Spinning playback",
+      "label_en": "Spinning playback",
+      "label_zh": "播放旋转态",
+      "type": "boolean",
+      "default": false
+    },
+    {
+      "name": "label-color",
+      "label": "Album label color",
+      "label_en": "Album label color",
+      "label_zh": "唱片圆标配色",
+      "type": "select",
+      "options": [
+        "emerald",
+        "coral",
+        "cobalt"
+      ],
+      "default": "emerald"
+    },
+    {
+      "name": "sound",
+      "label": "Vinyl needle audio",
+      "label_en": "Vinyl needle audio",
+      "label_zh": "黑胶落针微音效",
+      "type": "boolean",
+      "default": false
+    }
+  ],
+  "prompt": "Integrate the <pg-tactile-vinyl-turntable> Web Component from Peng Let for a Dieter Rams–inspired 60fps high-DPR Canvas 2D brushed-aluminum vinyl turntable (224x224px, anodized titanium in dark mode). Renders concentric micro-grooves, dual diagonal anisotropic specular sheen cones, an emerald #10B981 / coral / cobalt album label (PENG LET · 33⅓ RPM), machined chrome spindle, spring-articulated silver tonearm, and a bottom-left hardware Play/Pause micro-button with emerald LED. Supports click-to-play inertia spin-up, direct manual clockwise/counter-clockwise vinyl scratching with rotational momentum recovery, and optional quiet Web Audio needle drop & vinyl texture. Configure playing, label-color, and sound, and listen for pg-turntable-toggle and pg-turntable-scratch events.",
+  "prompt_sections": {
+    "en": {
+      "goal": "Distill Braun industrial design purity into an interactive museum-grade vinyl turntable that rewards both quiet visual appreciation at rest and tactile manual vinyl scratching.",
+      "layout": "238x238px high-DPR Canvas stage centering a 224x224px rounded brushed-aluminum square plinth with an asymmetric recessed platter well (r=83px vinyl disc, r=30px PENG LET · 33⅓ RPM label, machined chrome spindle), a top-right gimbal bearing and silver tonearm, and a bottom-left 26px hardware Play/Pause button beside a 6px emerald LED.",
+      "states": "Rests quietly with tonearm parked on its rest and LED dim; clicking the hardware button or vinyl swings the tonearm smoothly onto the grooves, lights the emerald LED, and accelerates the platter with real rotational inertia; grabbing and dragging the vinyl scratches directly clockwise or counter-clockwise before smoothly recovering speed upon release.",
+      "motion": "60fps Canvas solves tonearm spring articulation (k=76, damping=13.5), exponential motor torque/coast inertia, polar-angle 1:1 manual scratch momentum transfer, and subtle anisotropic groove-sheen wobble; zoom-safe pointer coordinates and honors prefers-reduced-motion."
+    },
+    "zh": {
+      "goal": "将博朗 Dieter Rams 极简工业设计提炼为一件静止即如博物馆藏品、触碰即可真实落针旋转与手动搓盘的掌上黑胶唱盘。",
+      "layout": "238×238px 高 DPR Canvas 舞台居中呈现 224×224px 拉丝暖银铝质方形机身（暗色态为阳极氧化钛灰），内嵌微偏置圆形唱盘槽（83px 半径黑胶、30px 极简 PENG LET · 33⅓ RPM 圆标与金属主轴）、右上角轴承与拉丝银唱臂、左下角 26px 实体播停键及 6px 翡翠绿状态微灯。",
+      "states": "静止态唱臂优雅停靠右侧、微灯熄灭；点击按钮或唱片，唱臂阻尼落针入槽、翡翠绿微灯点亮并带真实电机惯性加速旋转；按住唱片可任意顺/逆时针手动搓盘减速或倒转，松手凭转动惯性与阻尼自然回速。",
+      "motion": "60fps Canvas 实时求解唱臂落针弹簧（k=76, c=13.5）、电机加速/滑行转动惯量、极角 1:1 手动搓盘角动量衔接及随旋转微摆的各向异性镜面反光带；坐标兼容详情弹窗 CSS zoom，完整适配 prefers-reduced-motion。"
+    }
+  },
+  "use_cases": {
+    "en": [
+      "Interactive audio players, lo-fi ambient sound widgets, and album listening previews",
+      "Creative studio About pages and designer portfolio signature industrial showcase pieces",
+      "Podcast, radio, and vinyl collector storefront product cards"
+    ],
+    "zh": [
+      "网页音乐播放器、专注白噪音/Lo-Fi 播放小组件与专辑试听卡片",
+      "设计师/独立开发者官网及作品集中的工业美学招牌交互展品",
+      "播客、在线电台与黑胶唱片潮流电商的沉浸式商品预览卡"
+    ]
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "id": "pg-132",
+  "name": "Luminous Rim-Lit Segmented Bar",
+  "name_en": "Luminous Rim-Lit Segmented Bar",
+  "name_zh": "浮光镜面流光分段栏",
+  "slug": "luminous-rim-segmented-bar",
+  "category": "Navigation",
+  "category_en": "Navigation",
+  "category_zh": "导航",
+  "categories": [
+    "navigation"
+  ],
+  "platforms": [
+    "web",
+    "app"
+  ],
+  "description": "Deep obsidian glass segmented pill (300x60px, #0B0A10–#12101B) housing three 2026 AI creation modes (Vision, Motion, Audio) with a translucent silver-rimmed frosted lens and an embedded high-saturation volumetric light orb glowing beneath it. Click or drag horizontally to glide the lens and internal light orb with cubic-bezier(0.28, 1.18, 0.36, 1) spring motion and subtle stretch deformation; hovering sweeps a pointer-tracking specular glint along the 1px top glass rim. Includes four high-saturation light-source dots below (Violet #9333EA, Rose #EC4899, Cyan #06B6D4, Amber #F59E0B).",
+  "description_en": "Deep obsidian glass segmented pill (300x60px, #0B0A10–#12101B) housing three 2026 AI creation modes (Vision, Motion, Audio) with a translucent silver-rimmed frosted lens and an embedded high-saturation volumetric light orb glowing beneath it. Click or drag horizontally to glide the lens and internal light orb with cubic-bezier(0.28, 1.18, 0.36, 1) spring motion and subtle stretch deformation; hovering sweeps a pointer-tracking specular glint along the 1px top glass rim. Includes four high-saturation light-source dots below (Violet #9333EA, Rose #EC4899, Cyan #06B6D4, Amber #F59E0B).",
+  "description_zh": "厚润暗曜石半透玻璃胶囊底座（300×60px，#0B0A10–#12101B，浅/暗双主题皆保持深邃发光晶体质感），内置 Vision / Motion / Audio 三组 2026 AI 创作模式。选中项由亮银微边磨砂透镜覆盖，透镜正下方封存高饱和径向体积光团同步照亮胶囊内壁与底部环境投影；支持点击与水平拖拽沿 cubic-bezier(0.28, 1.18, 0.36, 1) 带轻柔横向拉伸滑移，悬停移动时顶边产生随光标漫反射高光；下方配备 4 色高饱和光源圆点（默认电光紫 Violet）。",
+  "tags": [
+    "navigation",
+    "tabs",
+    "segmented",
+    "glow",
+    "glass",
+    "浮光",
+    "分段",
+    "obsidian"
+  ],
+  "params": [
+    {
+      "name": "active",
+      "label": "Active mode",
+      "label_en": "Active mode",
+      "label_zh": "当前选中项",
+      "type": "select",
+      "options": [
+        "vision",
+        "motion",
+        "audio"
+      ],
+      "default": "vision"
+    },
+    {
+      "name": "hue",
+      "label": "Light source hue",
+      "label_en": "Light source hue",
+      "label_zh": "光源色相",
+      "type": "select",
+      "options": [
+        "violet",
+        "rose",
+        "cyan",
+        "amber"
+      ],
+      "default": "violet"
+    },
+    {
+      "name": "intensity",
+      "label": "Glow intensity (%)",
+      "label_en": "Glow intensity (%)",
+      "label_zh": "发光强度",
+      "type": "number",
+      "min": 40,
+      "max": 100,
+      "step": 5,
+      "default": 85
+    }
+  ],
+  "prompt": "Integrate the <pg-luminous-rim-segmented-bar> Web Component from Peng Let for a deep obsidian glass segmented pill (300x60px, #0B0A10–#12101B) featuring Vision, Motion, and Audio modes. A silver-rimmed frosted glass lens rides over an embedded high-saturation volumetric light orb and ambient floor glow; clicking or dragging glides them together via cubic-bezier(0.28, 1.18, 0.36, 1) with micro horizontal stretch, while hovering illuminates a pointer-tracking top rim specular reflection. Includes a 4-hue light switcher (violet #9333EA, rose #EC4899, cyan #06B6D4, amber #F59E0B), bidirectional controls for active, hue, and intensity (40–100%), and emits pg-segment-change events.",
+  "prompt_sections": {
+    "en": {
+      "goal": "Craft a luminous obsidian-crystal segmented navigation bar where an internal volumetric light orb sealed under frosted glass casts real chromatic illumination across the shell and floor.",
+      "layout": "320x136px stage floating a 300x60px #0B0A10–#12101B obsidian glass capsule (1px top specular rim, colored ambient floor shadow, 3 crisp icon+label mode tabs, translucent frosted lens + nested volumetric glow orb) above a centered 4-color light-source switcher pill.",
+      "states": "Defaults to Vision in Electric Violet (#9333EA/#A855F7) at 85% glow; clicking or horizontally dragging smoothly transitions the frosted lens, internal light bead, and cast floor glow across Vision/Motion/Audio; hovering sweeps a diffuse top-edge highlight; tapping any of the 4 hue dots synchronously recolors every optical layer.",
+      "motion": "Lens, embedded light orb, and cast glow glide over 390ms cubic-bezier(0.28, 1.18, 0.36, 1) with a 165ms horizontal stretch-squash beat (scale(1.1, 0.94) → scale(1, 1)); horizontal drag uses zoom-safe PointerEvents with 0.25x edge rubber-banding; honors prefers-reduced-motion."
+    },
+    "zh": {
+      "goal": "以封存在磨砂玻璃透镜下方的体积光团为核心光学语言，打造浅/暗双主题皆具强烈晶体冲击力的暗曜石浮光分段导航栏。",
+      "layout": "320×136px 舞台悬浮 300×60px #0B0A10–#12101B 暗曜石玻璃胶囊（1px 顶边高光、底部彩色环境投影、Vision / Motion / Audio 三档图标文字与磨砂透镜+体积光团），下方居中配 4 色高饱和光源切换点。",
+      "states": "默认电光紫（#9333EA/#A855F7）85% 亮度停驻 Vision；支持点击或水平拖拽实时带动磨砂透镜、内部光团与底部投影联动滑移；悬停移动触发顶边跟随漫反射高光；点击 4 色圆点同步重染全部内发光与边缘折射。",
+      "motion": "透镜、光团与底影以 390ms cubic-bezier(0.28, 1.18, 0.36, 1) 弹簧滑移，中途伴随 165ms 横向拉伸形变（scale(1.1, 0.94) → scale(1, 1)）；拖拽坐标兼容 CSS zoom 且边界带 0.25× 阻尼缓冲；完整适配 prefers-reduced-motion。"
+    }
+  },
+  "use_cases": {
+    "en": [
+      "Multimodal AI creative suites switching between Vision, Motion, and Audio pipelines",
+      "Dark-crystal media control bars, audio DAWs, and luxury product configurators",
+      "Hero showcase navigation pills needing rich chromatic depth on light or dark pages"
+    ],
+    "zh": [
+      "多模态 AI 创作工具（视觉/视频/音频）核心模式切换分段栏",
+      "影音工作站、调光控制台与高端硬件产品官网的主交互导航胶囊",
+      "在浅色或暗色页面中均需突出高饱和光学质感的招牌导航组件"
+    ]
+  }
+}

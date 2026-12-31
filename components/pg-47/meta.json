@@ -1,0 +1,98 @@
+{
+  "id": "pg-47",
+  "name": "Live AI Call Pill",
+  "name_en": "Live AI Call Pill",
+  "name_zh": "AI 实时语音与共享屏幕通话条",
+  "slug": "live-ai-call-pill",
+  "category": "AI & Voice",
+  "category_en": "AI & Voice",
+  "category_zh": "AI 语音",
+  "categories": [
+    "ai"
+  ],
+  "platforms": [
+    "app"
+  ],
+  "description": "Gemini Live-inspired floating ceramic/charcoal call capsule with a warm-amber liquid pulse orb, live tabular call timer, tactile Mic / Screen Share / End keys, and graceful barge-in Interrupt AI damping.",
+  "description_en": "Gemini Live-inspired floating ceramic/charcoal call capsule with a warm-amber liquid pulse orb, live tabular call timer, tactile Mic / Screen Share / End keys, and graceful barge-in Interrupt AI damping.",
+  "description_zh": "对标 Gemini Live / ChatGPT 实时通话体验的悬浮胶囊条：左侧配暖琥珀液态脉冲球、AI Live 状态与等宽计时器，右侧三枚 36px 物理圆键支持静音、屏幕共享（亮暖橙环并浮现 Sharing 标）与挂断；支持一键触发 Interrupt AI 打断收敛过渡。",
+  "tags": [
+    "voice",
+    "live",
+    "call",
+    "ai",
+    "screen-share",
+    "interrupt",
+    "capsule",
+    "multimodal"
+  ],
+  "params": [
+    {
+      "name": "state",
+      "label": "Call state",
+      "label_en": "Call state",
+      "label_zh": "通话状态",
+      "type": "select",
+      "options": [
+        "speaking",
+        "listening",
+        "muted"
+      ],
+      "default": "speaking"
+    },
+    {
+      "name": "sharing",
+      "label": "Screen sharing",
+      "label_en": "Screen sharing",
+      "label_zh": "屏幕共享",
+      "type": "boolean",
+      "default": false
+    },
+    {
+      "name": "glow",
+      "label": "Glow intensity",
+      "label_en": "Glow intensity",
+      "label_zh": "柔光强度",
+      "type": "number",
+      "min": 0.2,
+      "max": 1.6,
+      "step": 0.1,
+      "default": 1
+    },
+    {
+      "name": "compact",
+      "label": "Compact mode",
+      "label_en": "Compact mode",
+      "label_zh": "紧凑模式",
+      "type": "boolean",
+      "default": false
+    }
+  ],
+  "prompt": "Integrate the <pg-live-ai-call-pill> Web Component from Penglet for a floating Gemini Live-style voice and screen-share call capsule with tactile mute, share, end-call keys and barge-in interruption damping. Load component.js as an ES module with zero dependencies. Configure state (speaking/listening/muted), sharing, glow (0.2-1.6), and compact attributes, and listen to pg-call-state, pg-call-share, pg-call-interrupt, and pg-call-end events.",
+  "prompt_sections": {
+    "en": {
+      "goal": "Provide an always-on, sculptural floating voice and screen-share call pill for real-time AI conversations that clearly separates AI speaking, human listening, muted silence, and active screen sharing without clutter.",
+      "layout": "Borderless stage hosting a 60px (50px compact) frosted ceramic or warm anodized charcoal pill with a 1px top specular bevel and bottom-edge SVG acoustic ribbon. Left houses a 34px clipped warm-amber liquid pulse orb next to a 2-line lockup (AI Live + expandable Sharing micro-badge, and tabular-nums 02:18 timer). Right aligns three 36px tactile circular keys (Mic mute, Screen Share, muted crimson End Call), with a lightweight Speaking / Listening / Interrupt AI demo strip beneath.",
+      "states": "speaking pulses the amber orb and drives active twin-harmonic bottom waves; listening dims into calm ivory-amber breathing; muted desaturates the orb and flips the mic key to solid high-contrast ink; enabling sharing rings the share key in restrained warm coral and expands the Sharing micro-badge; clicking Interrupt AI triggers an instant barge-in convergence ring and eases waves down into listening; clicking End Call collapses cleanly to a Reconnect pill.",
+      "motion": "requestAnimationFrame exponential wave damping (7.5/s standard, 12/s on barge-in interrupt), 420ms cubic-bezier(0.22, 1, 0.36, 1) inward convergence ring on Interrupt AI, 260ms cubic-bezier(0.34, 1.32, 0.64, 1) compact height morph, 240ms Sharing badge width/opacity reveal, 140ms scale(0.91) tactile key press, and full prefers-reduced-motion compliance."
+    },
+    "zh": {
+      "goal": "打造对标 Gemini Live 的精工悬浮实时通话条，以雕塑感极简结构清晰区分 AI 播报、倾听、静音与屏幕共享状态，并优雅表现人类中途打断（Barge-in）的物理收敛反馈。",
+      "layout": "直接悬浮于微点阵展台的 60px（紧凑态 50px）陶瓷白/暖炭黑胶囊，顶部具 1px 高光边、底缘内嵌双谐波丝带声波；左侧由 34px 圆形裁切暖琥珀液态脉冲球与双行微状态（AI Live + 可滑出 Sharing 徽标、等宽 02:18 实时计时）组成；右侧排布三枚 36px 物理圆键（静音、屏幕共享、柔和暗红挂断键），下方衬极轻三键演示微条。",
+      "states": "speaking 态液态球高频脉动并驱动暖橙声波；listening 态收敛为柔和呼吸态；muted 态液态球去饱和并反白麦克风键；开启屏幕共享后共享键外圈亮起克制暖橙光环并在左侧滑出 Sharing 标；点击 Interrupt AI 触发内收光环与波形快速阻尼收敛，自然切回倾听态；点击挂断可收拢为 Reconnect 胶囊一键重连。",
+      "motion": "基于 requestAnimationFrame 的指数平滑声波插值（常规 7.5/s、Interrupt AI 打断瞬间 12/s 快速收敛），打断内收环 420ms cubic-bezier(0.22, 1, 0.36, 1)，紧凑尺寸切换 260ms cubic-bezier(0.34, 1.32, 0.64, 1)，Sharing 徽标展开 240ms，物理按键按压 140ms scale(0.91)，完整遵循 prefers-reduced-motion。"
+    }
+  },
+  "use_cases": {
+    "en": [
+      "Floating real-time multimodal voice and screen-share copilots like Gemini Live or ChatGPT Voice",
+      "In-app customer support or AI pair-programming live audio HUD overlays",
+      "Compact mobile and desktop call bars requiring instant mute, screen share, and barge-in controls"
+    ],
+    "zh": [
+      "Gemini Live / ChatGPT 实时语音与共享屏幕多模态助手的悬浮通话栏",
+      "AI 结对编程、设计评审或语音客服工作台的常驻低干扰通话浮条",
+      "需同时支持静音、共享屏幕提示与打断 AI 反馈的移动端及桌面端语音 HUD"
+    ]
+  }
+}

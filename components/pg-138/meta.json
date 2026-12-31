@@ -1,0 +1,87 @@
+{
+  "id": "pg-138",
+  "name": "Luminous Spotlight Tab Bar",
+  "name_en": "Luminous Spotlight Tab Bar",
+  "name_zh": "浮光探照灯底部导航栏",
+  "slug": "luminous-spotlight-tab-bar",
+  "category": "Navigation",
+  "category_en": "Navigation",
+  "category_zh": "导航",
+  "categories": [
+    "navigation"
+  ],
+  "platforms": [
+    "app"
+  ],
+  "description": "Floating obsidian glass mobile tab bar (296x66px, 24px radius) housing four crisp linear icon destinations (Home, Explore, Create, Profile). Above the active tab, a 22px high-saturation incandescent light bar casts a volumetric trapezoidal spotlight cone downward across a high-DPR Canvas 2D layer, illuminating the active icon and projecting a colored reflection puddle along the lower glass rim and external cast aura. Switching tabs glides the top lamp, volumetric beam, and floor glow with spring physics while briefly catching intermediate icons in light. Includes 4-hue light-source dots below (default Glacier Cyan #06B6D4, plus Violet, Rose, and Emerald).",
+  "description_en": "Floating obsidian glass mobile tab bar (296x66px, 24px radius) housing four crisp linear icon destinations (Home, Explore, Create, Profile). Above the active tab, a 22px high-saturation incandescent light bar casts a volumetric trapezoidal spotlight cone downward across a high-DPR Canvas 2D layer, illuminating the active icon and projecting a colored reflection puddle along the lower glass rim and external cast aura. Switching tabs glides the top lamp, volumetric beam, and floor glow with spring physics while briefly catching intermediate icons in light. Includes 4-hue light-source dots below (default Glacier Cyan #06B6D4, plus Violet, Rose, and Emerald).",
+  "description_zh": "296×66px 暗曜石玻璃悬浮底部导航胶囊（24px 圆角），内置 Home、Explore、Create、Profile 4 枚精致线性图标项。选中项顶部亮起一根 22px 高饱和发光灯条，通过高 DPR Canvas 2D 向下投射柔和的梯形体积探照光锥，照亮对应图标并在胶囊下缘与底部投射同色系彩色光晕。点击切换或方向键导航时，顶灯与体积光锥以阻尼弹簧丝滑横向滑移，扫过途经图标时同步产生细腻光学提亮；底部配 4 色光源圆点（默认冰川青 Cyan #06B6D4，可选 Violet / Rose / Emerald）。",
+  "tags": [
+    "navigation",
+    "tabbar",
+    "spotlight",
+    "glow",
+    "glass",
+    "底部导航",
+    "探照灯",
+    "浮光",
+    "obsidian"
+  ],
+  "params": [
+    {
+      "name": "active",
+      "label": "Active tab",
+      "label_en": "Active tab",
+      "label_zh": "当前激活项",
+      "type": "select",
+      "options": [
+        "home",
+        "explore",
+        "create",
+        "profile"
+      ],
+      "default": "home"
+    },
+    {
+      "name": "hue",
+      "label": "Light source hue",
+      "label_en": "Light source hue",
+      "label_zh": "光源色相",
+      "type": "select",
+      "options": [
+        "cyan",
+        "violet",
+        "rose",
+        "emerald"
+      ],
+      "default": "cyan"
+    }
+  ],
+  "prompt": "Integrate the <pg-luminous-spotlight-tab-bar> Web Component from Peng Let for a 296x66px obsidian glass mobile bottom navigation bar with a high-DPR Canvas 2D volumetric spotlight cone. Features four linear SVG destinations (Home, Explore, Create, Profile); a 22px incandescent top light bar projects a soft trapezoidal light cone downward onto the active icon and forms a glowing bottom-edge rim puddle and cast shadow beneath. Switching tabs drives the lamp and cone via 60fps damped spring physics, dynamically illuminating icons as the beam sweeps past. Includes 4-color light-source dots (cyan #06B6D4, violet #9333EA, rose #EC4899, emerald #10B981). Configure active and hue attributes, and listen for pg-tab-change events.",
+  "prompt_sections": {
+    "en": {
+      "goal": "Elevate mobile bottom navigation into an optical dark-glass stage where a physical top lamp casts a real volumetric spotlight cone that springs smoothly across destinations.",
+      "layout": "312x156px stage suspending a 296x66px 24px-radius obsidian glass pill (1px specular bevel, full-bleed high-DPR Canvas spotlight layer, dynamic floor neon cast shadow) over 4 evenly spaced linear SVG icon tabs and a 4-color light-source switcher rail underneath.",
+      "states": "Defaults to Home in Glacier Cyan (#06B6D4/#22D3EE); clicking any tab or using Left/Right arrow keys springs the 22px top bar and trapezoidal light cone horizontally, elevating and lighting icons by Gaussian beam proximity; bottom hue dots smoothly swap between Cyan, Violet, Rose, and Emerald.",
+      "motion": "60fps damped harmonic spring (k=260, c=23) drives horizontal beam physics with natural overshoot and zero-jitter mid-flight interruption; Canvas locked at Math.max(devicePixelRatio, 2); honors prefers-reduced-motion."
+    },
+    "zh": {
+      "goal": "将移动端底部导航栏升华为暗曜石光学舞台，通过顶部 22px 高亮微灯向下投射真实的梯形体积探照光锥与底部彩色光晕。",
+      "layout": "312×156px 舞台悬浮 296×66px、24px 圆角黑曜石玻璃胶囊（1px 高光边框、全幅高 DPR Canvas 体积光锥层与跟随光束位移的底部霓虹投影），内置 Home / Explore / Create / Profile 4 枚线性图标项与底部 4 色光源圆点条。",
+      "states": "默认冰川青（#06B6D4/#22D3EE）激活 Home；点击或键盘左右方向键切换时，22px 顶灯、梯形体积光锥与下缘光斑以弹簧物理横向滑移，并按高斯光距实时照亮及微抬途经图标；底部圆点支持一键切换 Cyan / Violet / Rose / Emerald。",
+      "motion": "60fps 阻尼谐振弹簧（k=260, c=23）驱动水平光束位移，支持连续快点零跳帧无缝打断；Canvas 强制 Math.max(devicePixelRatio, 2) 抗锯齿渲染；完整适配 prefers-reduced-motion。"
+    }
+  },
+  "use_cases": {
+    "en": [
+      "iOS and Android app floating bottom navigation capsules with unmistakable active-tab focus",
+      "Dark-glass media, AI assistant, and spatial mobile interfaces seeking high-contrast luminous wayfinding",
+      "Interactive mobile navigation showcase built to pop equally on light and dark gallery surfaces"
+    ],
+    "zh": [
+      "移动端 App 悬浮底部导航胶囊，以体积探照光束提供一眼锁定的当前页聚焦感",
+      "深色玻璃风 AI 应用、创意与影音客户端的高饱和光学导航底栏",
+      "在浅色与暗色展台均能瞬间吸引视线的黑曜石浮光导航组件"
+    ]
+  }
+}
